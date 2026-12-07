@@ -1,0 +1,19 @@
+User-agent: Googlebot
+Disallow: /cgi-bin/ 
+
+User-agent: Googlebot-Image
+Disallow: /cgi-bin/ 
+
+User-agent: Googlebot-Mobile
+Disallow: /cgi-bin/ 
+
+User-agent: *
+
+Disallow: /cgi-bin/
+Disallow: /waste/
+Disallow: /datasheets/
+Disallow: /pdfbrochure/
+Disallow: /certificate/
+Disallow: /assets/images/consumables/
+
+Sitemap: https://elitefurnaces.com/sitemap.xml

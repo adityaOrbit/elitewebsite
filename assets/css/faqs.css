@@ -1,0 +1,161 @@
+    /* FAQ Section Styles */
+.faq-section1 {
+  background-color: #f3f3f3 !important;
+  padding: 60px 0;
+}
+
+.faq-titles {
+  color: #e20118 !important;
+  text-transform: capitalize;
+  font-weight: 600;
+  margin-bottom: 25px;
+  font-size:21px;
+}
+
+.faq-question {
+  color: #183867 !important;
+  text-transform: none;
+  font-weight: 600; 
+}
+
+    /* FAQ Section Styles */
+.faq-section1 {
+  background-color: #f3f3f3 !important;
+  padding: 60px 0;
+}
+
+.faq-titles {
+  color: #e20118 !important;
+  text-transform: capitalize;
+  font-weight: 700;
+  margin-bottom: 25px;
+  font-size:24px;
+}
+
+.faq-question {
+  color: #31353b !important;
+  text-transform: none;
+  font-weight: 700; 
+  margin-bottom:0px;
+  font-size:20px;
+}
+
+
+ .faq-section .faq-answer a {
+  color: #e20118;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.faq-section .faq-answer a:hover {
+  color: #183867;
+  text-decoration: underline;
+}
+
+/* FAQs Below Section */
+.related-furnaces {
+    padding: 60px 0;
+    background: #f8f9fa;
+}
+
+.related-furnaces .container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.related-furnaces h2 {
+    font-size: 30px;
+    font-weight: 600;
+    color: #e20118;
+    text-align: center;
+    margin-bottom: 20px;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+
+
+.related-furnaces p { 
+    line-height: 1.8;
+    text-align: center; 
+    margin-bottom: 30px;
+}
+
+.related-furnaces ul {
+    list-style: none;
+    margin: 0;
+    padding: 0; 
+}
+
+.related-furnaces ul li {
+    background: #ffffff;
+    margin-bottom: 15px;
+    padding: 18px 20px;
+    border-left: 5px solid #e20118;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+    line-height: 1.7;
+}
+
+.related-furnaces ul li:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.10);
+}
+
+.related-furnaces ul li a {
+    color: #183867;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.related-furnaces ul li a:hover {
+    color: #e20118;
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    
+    .related-furnaces {
+        padding: 40px 0;
+    }
+
+    .related-furnaces h2 {
+        font-size: 28px;
+    }
+
+    .related-furnaces p {
+        font-size: 16px;
+    }
+
+    .related-furnaces ul li {
+        padding: 15px;
+    }
+}
+    .related-furnaces ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(320px,1fr)); 
+    gap: 20px;
+} 
+
+.related-furnaces ul li {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #e5e7eb;
+    border-top: 4px solid #9ea3ab;
+    border-radius: 10px; 
+    margin: 0;
+    box-shadow: 0 4px 15px rgba(0,0,0,.05);
+    transition: all .3s ease;
+}
+
+.related-furnaces ul li:hover {
+    transform: translateY(-5px);
+}
+
+
+/* FAQ questions moved from h5 to h3 (SEO): keep the old h5 look */
+h3.faq-question {
+  line-height: 2.0;
+  font-family: "Titillium Web", sans-serif;
+}

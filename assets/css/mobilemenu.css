@@ -1,0 +1,900 @@
+/* Start Mobile Css Menu Code 30 Aug 2026 */
+
+@media (max-width: 767px) {
+
+    .navbar .dropdown-menu.mega-dropdown-menu .nav-block-featured {
+        display: none !important;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE NAVIGATION
+   ========================================================= */
+
+.mobile-menu,
+.mobile-menu-overlay {
+    display: none;
+}
+
+
+/* =========================================================
+   MOBILE ONLY
+   ========================================================= */
+
+@media (max-width: 991px) {
+
+
+    /* =====================================================
+       HIDE DESKTOP NAVIGATION
+       ===================================================== */
+
+    .navbar .navbar-collapse {
+        display: none !important;
+    }
+
+    .navbar .nav-block-featured {
+        display: none !important;
+    }
+
+
+    /* =====================================================
+       HEADER
+       ===================================================== */
+
+    .sticky-navbar {
+        position: relative;
+        z-index: 9999;
+        background: #ffffff;
+        min-height: 82px;
+    }
+
+    .sticky-navbar .container-fluid {
+        height: 82px;
+        display: flex;
+        align-items: center;
+        padding: 0 15px;
+    }
+
+    .sticky-navbar .navbar-brand {
+        margin: 0;
+    }
+
+    .sticky-navbar .logo-dark {
+        width: 145px;
+        height: auto;
+    }
+
+    .sticky-navbar .sylablogo {
+        display: none;
+    }
+
+
+    /* =====================================================
+       MOBILE SEARCH ICON
+       ===================================================== */
+
+    /*
+    .sticky-navbar:after {
+        content: "\f002";
+        font-family: "Font Awesome 5 Free";
+        font-weight: 900;
+
+        position: absolute;
+        right: 63px;
+        top: 29px;
+
+        font-size: 19px;
+        color: #182b68;
+
+        cursor: pointer;
+    }
+    */
+
+
+    /* =====================================================
+       HAMBURGER BUTTON
+       ===================================================== */
+
+    .sticky-navbar .navbar-toggler {
+
+        display: flex !important;
+
+        position: absolute;
+
+        right: 15px;
+        top: 22px;
+
+        width: 36px;
+        height: 36px;
+
+        padding: 0 !important;
+        margin: 0 !important;
+
+        border: 0 !important;
+        outline: none !important;
+
+        background: transparent !important;
+
+        align-items: center;
+        justify-content: center;
+
+        z-index: 10000;
+    }
+
+
+    /* =====================================================
+       HAMBURGER
+       3 PERFECTLY EQUAL DARK BLUE BARS
+       ===================================================== */
+
+    .menu-lines {
+
+        position: relative !important;
+
+        display: block !important;
+
+        width: 34px !important;
+        height: 3px !important;
+
+        min-width: 34px !important;
+        max-width: 34px !important;
+
+        background: #172b68 !important;
+
+        border: 0 !important;
+        border-radius: 0 !important;
+    }
+
+
+    .menu-lines::before,
+    .menu-lines::after {
+
+        content: "" !important;
+
+        position: absolute !important;
+
+        left: 0 !important;
+
+        width: 34px !important;
+
+        min-width: 34px !important;
+        max-width: 34px !important;
+
+        height: 3px !important;
+
+        background: #172b68 !important;
+
+        border: 0 !important;
+        border-radius: 0 !important;
+    }
+
+
+    /* TOP BAR */
+
+    .menu-lines::before {
+        top: -9px !important;
+    }
+
+
+    /* BOTTOM BAR */
+
+    .menu-lines::after {
+        top: 9px !important;
+    }
+
+
+    /* =====================================================
+       DARK OVERLAY
+       ===================================================== */
+
+    .mobile-menu-overlay {
+
+        position: fixed;
+
+        inset: 0;
+
+        background: rgba(10, 19, 49, .52);
+
+        z-index: 99990;
+
+        opacity: 0;
+        visibility: hidden;
+
+        transition: all .3s ease;
+    }
+
+
+    /* =====================================================
+       MOBILE DRAWER
+       ===================================================== */
+
+    .mobile-menu {
+
+        display: block;
+
+        position: fixed;
+
+        top: 0;
+        right: 0;
+
+        width: min(390px, 88vw);
+
+        height: 100vh;
+
+        background: #fff;
+
+        z-index: 100000;
+
+        overflow-y: auto;
+        overflow-x: hidden;
+
+        transform: translateX(105%);
+
+        transition: transform .35s ease;
+
+        box-shadow: -8px 0 35px rgba(0,0,0,.15);
+    }
+
+
+    /* =====================================================
+       OPEN STATE
+       ===================================================== */
+
+    body.mobile-menu-open {
+        overflow: hidden;
+    }
+
+    body.mobile-menu-open .mobile-menu {
+        transform: translateX(0);
+    }
+
+    body.mobile-menu-open .mobile-menu-overlay {
+        opacity: 1;
+        visibility: visible;
+    }
+
+
+    /* =====================================================
+       MOBILE MENU HEADER
+       ===================================================== */
+
+    .mobile-menu-header {
+
+        height: 84px;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: space-between;
+
+        padding: 8px 15px;
+
+        border-bottom: 1px solid #eeeeee;
+
+        background: #fff;
+    }
+
+
+    .mobile-menu-logo img {
+
+        width: 137px;
+
+        height: auto;
+
+        display: block;
+    }
+
+
+    .mobile-menu-close {
+
+        width: 40px;
+        height: 40px;
+
+        border: 0;
+
+        background: transparent;
+
+        color: #182b68;
+
+        font-size: 20px;
+
+        cursor: pointer;
+    }
+
+
+    /* =====================================================
+       SEARCH
+       ===================================================== */
+
+    .mobile-search {
+
+        display: flex;
+
+        margin: 16px 14px;
+
+        height: 48px;
+
+        border: 1px solid #dddddd;
+
+        background: #fff;
+    }
+
+
+    .mobile-search input {
+
+        flex: 1;
+
+        min-width: 0;
+
+                border: 1px #ececec solid!important;
+
+        outline: none;
+
+        padding: 0 14px;
+
+        font-size: 13px;
+
+        color: #333;
+    }
+
+
+    .mobile-search button {
+
+        width: 53px;
+
+        border: 0;
+
+        background: #182b68;
+
+        color: #fff;
+
+        font-size: 17px;
+
+        cursor: pointer;
+    }
+
+
+    /* =====================================================
+       NAVIGATION LINKS
+       ===================================================== */
+
+    .mobile-nav {
+
+        border-top: 1px solid #eeeeee;
+    }
+
+
+    .mobile-nav-link {
+
+        width: 100%;
+
+        min-height: 58px;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: space-between;
+
+        padding: 0 18px;
+
+        border: 0;
+
+        border-bottom: 1px solid #eeeeee;
+
+        background: #fff;
+
+        color: #172b68;
+
+        text-decoration: none;
+
+        font-size: 13px;
+
+        font-weight: 600;
+
+        text-transform: capitalize !important;
+
+        cursor: pointer;
+
+        text-align: left;
+    }
+
+
+    .mobile-nav-link:hover,
+    .mobile-nav-link:focus {
+
+        color: #172b68;
+
+        background: #f7f8fb;
+
+        text-decoration: none;
+    }
+
+
+    /* =====================================================
+       NAVIGATION TEXT
+       ===================================================== */
+
+    .mobile-nav-link > span {
+
+        display: flex;
+
+        align-items: center;
+
+        gap: 0;
+    }
+
+
+    /* =====================================================
+       REMOVE MOBILE MENU ITEM ICONS
+       ===================================================== */
+
+    .mobile-nav-link > span i {
+
+        display: none !important;
+    }
+
+
+    /* Hide right-side icons */
+    .mobile-nav-link > i {
+
+        display: none !important;
+    }
+
+
+    /* =====================================================
+       PRODUCTS DROPDOWN ARROW
+       ===================================================== */
+
+    .mobile-dropdown-toggle .arrow {
+
+        display: block !important;
+
+        font-size: 11px;
+
+        color: #172b68;
+
+        transition: transform .25s ease;
+    }
+
+
+    /* =====================================================
+       PRODUCTS SUBMENU
+       ===================================================== */
+
+    .mobile-submenu {
+
+        display: none;
+
+        background: #fafafa;
+
+        border-bottom: 1px solid #eeeeee;
+    }
+
+
+    .mobile-nav-group.active .mobile-submenu {
+
+        display: block;
+    }
+
+
+    .mobile-nav-group.active
+    .mobile-dropdown-toggle {
+
+        color: #e51b2d;
+
+        background: #f8f9fc;
+    }
+
+
+    .mobile-nav-group.active
+    .mobile-dropdown-toggle .arrow {
+
+        transform: rotate(180deg);
+
+        color: #e51b2d;
+    }
+
+
+    .mobile-submenu a {
+
+        display: block;
+
+        padding: 13px 22px 13px 52px;
+
+        border-bottom: 1px solid #eeeeee;
+
+        color: #343a4a;
+
+        font-size: 12px;
+
+        line-height: 1.5;
+
+        text-decoration: none;
+    }
+
+
+    .mobile-submenu a:hover {
+
+        color: #e51b2d;
+
+        background: #fff;
+    }
+
+
+    /* =====================================================
+       CTA BUTTONS
+       ===================================================== */
+
+    .mobile-menu-cta {
+
+        padding: 18px 16px 10px;
+    }
+
+
+    .mobile-quote-btn,
+    .mobile-whatsapp-btn {
+
+        width: 100%;
+
+        min-height: 46px;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        gap: 10px;
+
+        border-radius: 4px;
+
+        text-decoration: none;
+
+        text-transform: uppercase;
+
+        font-size: 12px;
+
+        font-weight: 700;
+
+        letter-spacing: .2px;
+    }
+
+
+    .mobile-quote-btn {
+
+        color: #fff;
+
+        background: #e51b2d;
+
+        margin-bottom: 14px;
+    }
+
+
+    .mobile-quote-btn:hover {
+
+        color: #fff;
+
+        background: #c91427;
+
+        text-decoration: none;
+    }
+
+
+    .mobile-whatsapp-btn {
+
+        color: #25a95a;
+
+        background: #fff;
+
+        border: 1px solid #25a95a;
+    }
+
+
+    .mobile-whatsapp-btn i {
+
+        font-size: 18px;
+    }
+
+
+    .mobile-whatsapp-btn:hover {
+
+        color: #fff;
+
+        background: #25a95a;
+
+        text-decoration: none;
+    }
+
+
+    /* =====================================================
+       CONTACT DETAILS
+       ===================================================== */
+
+    .mobile-contact {
+
+        padding: 16px 20px 10px;
+    }
+
+
+    .mobile-contact > a,
+    .mobile-contact > div {
+
+        display: flex;
+
+        align-items: flex-start;
+
+        gap: 14px;
+
+        margin-bottom: 18px;
+
+        color: #303644;
+
+        font-size: 12px;
+
+        line-height: 1.65;
+
+        text-decoration: none;
+    }
+
+
+    .mobile-contact i {
+
+        width: 17px;
+
+        flex: 0 0 17px;
+
+        color: #172b68;
+
+        font-size: 15px;
+
+        text-align: center;
+
+        margin-top: 3px;
+    }
+
+
+    /* =====================================================
+       SOCIAL
+       ===================================================== */
+
+    .mobile-social {
+
+        display: flex;
+
+        gap: 12px;
+
+        padding: 12px 20px 35px;
+
+        margin-bottom: 30px;
+    }
+
+
+    .mobile-social a {
+
+        width: 37px;
+
+        height: 37px;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        border-radius: 50%;
+
+        background: #172b68;
+
+        color: #fff;
+
+        font-size: 14px;
+
+        text-decoration: none;
+    }
+
+
+    /* =====================================================
+       MOBILE BOTTOM BAR
+       ===================================================== */
+
+    .mobile-bottom-bar {
+
+        display: flex !important;
+
+        position: fixed;
+
+        left: 0;
+
+        right: 0;
+
+        bottom: 0;
+
+        height: 55px;
+
+        z-index: 99980;
+
+        background: #172b68;
+    }
+
+
+    .mobile-bottom-bar a {
+
+        flex: 1;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        gap: 7px;
+
+        color: #fff;
+
+        text-decoration: none;
+
+        font-size: 11px;
+
+        font-weight: 700;
+
+        text-transform: capitalize;
+    }
+
+
+    .mobile-bottom-bar a:first-child {
+
+        background: #172b68;
+    }
+
+
+    .mobile-bottom-bar a:last-child {
+
+        background: #e51b2d;
+    }
+
+
+    .mobile-bottom-bar i {
+
+        font-size: 15px;
+    }
+
+
+    /* =====================================================
+       WHATSAPP FLOAT
+       ===================================================== */
+
+    .whatsapp-float {
+
+        display: none;
+    }
+
+
+    /* =====================================================
+       MOBILE SEARCH FORM
+       ===================================================== */
+
+    .mobile-search form {
+
+        display: flex;
+
+        width: 100%;
+
+        height: 48px;
+    }
+
+
+    .mobile-search input {
+
+        flex: 1;
+
+        min-width: 0;
+
+        border: 0;
+
+        outline: none;
+
+        padding: 0 14px;
+
+        font-size: 13px;
+
+        color: #333;
+    }
+
+
+    .mobile-search button {
+
+        width: 53px;
+
+        flex: 0 0 53px;
+
+        border: 0;
+
+        background: #182b68;
+
+        color: #fff;
+
+        font-size: 17px;
+
+        cursor: pointer;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE HEADER EXTRA SETTINGS
+   ========================================================= */
+
+@media (max-width: 991px) {
+
+
+    .sticky-navbar:after {
+
+        display: none !important;
+
+        content: none !important;
+    }
+
+
+    .navbar-back {
+
+        display: block;
+
+        position: absolute;
+
+        right: 15px;
+
+        top: 20px;
+
+        z-index: 99999;
+
+        border: 0;
+
+        background: transparent;
+
+        padding: 8px 12px;
+
+        font-size: 22px;
+
+        color: #172b68;
+
+        cursor: pointer;
+
+        outline: none;
+    }
+
+
+    .navbar-back i {
+
+        pointer-events: none;
+    }
+    
+    .header .navbar .navbar-toggler .menu-lines span {
+        background: #fff!important;
+    }
+
+}
+
+
+/* =========================================================
+   DESKTOP - DON'T DISPLAY MOBILE ELEMENTS
+   ========================================================= */
+
+@media (min-width: 992px) {
+
+
+    .mobile-menu,
+    .mobile-menu-overlay,
+    .mobile-bottom-bar {
+
+        display: none !important;
+    }
+
+}
+
+
+/* Mobile Css Menu Ends 30 Aug */
