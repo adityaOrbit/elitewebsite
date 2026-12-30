@@ -55,7 +55,7 @@
                     <li><a href="advanced-thermal-analyzers">Thermal Analysers</a></li>
                     <li><a href="tailored-custom-furnace-solutions">Custom Designed Furnaces</a></li>
                     <li><a href="high-quality-ceramics-accessories">Ceramics & Accessories</a></li>
-                     <li><a href="advanced-coal-coke-testing-equipment">Coal, Coke & Testing Equipments</a></li>
+                     <li><a href="advanced-coal-coke-testing-equipment">Coal, Coke & Testing Equipment</a></li>
                   </ul>
                 </nav>
               </div> 

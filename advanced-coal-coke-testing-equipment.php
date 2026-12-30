@@ -10,7 +10,7 @@ require_once __DIR__ . '/includes/templates/parts.php';
 
 $category = [
     'name'          => 'Coal and Coke Testing Equipment',
-    'h1'            => 'Coal and Coke Testing Equipments',
+    'h1'            => 'Coal and Coke Testing Equipment',
     'intro'         => '<p>Coal and coke testing equipment includes specialist laboratory ovens, furnaces and analysers used to determine the physical and chemical properties of solid fuels. These instruments measure moisture, volatile matter and ash content, assess the coking and swelling characteristics of coal, and evaluate the reactivity of coke. The results help laboratories assess fuel quality, suitability for industrial applications and compliance with recognised testing standards.</p>
 <p>Elite Thermal Systems (Elite Furnaces) is a UK manufacturer of laboratory furnaces and ovens. Established in 1998, the company holds ISO 9001:2015 certification and supplies specialist thermal equipment to laboratories worldwide. Its coal and coke testing range includes instruments designed around recognised ISO, ASTM and national test methods, helping laboratories carry out consistent and repeatable fuel analysis.</p>',
     'image'         => 'assets/images/products/volatile-matter-furnace-VMF-ISO.webp',

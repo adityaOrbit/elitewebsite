@@ -117,7 +117,7 @@
                             </li>
                             </ul>
                           
-                          <a href="advanced-coal-coke-testing-equipment"> <span class="nav-title">Coal, Coke & Testing Equipments</span></a>
+                          <a href="advanced-coal-coke-testing-equipment"> <span class="nav-title">Coal, Coke & Testing Equipment</span></a>
                           
                         </div>
                         

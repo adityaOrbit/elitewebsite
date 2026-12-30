@@ -637,11 +637,11 @@ require __DIR__ . '/includes/header.php';
           <div class="col-sm-6 col-md-3 col-lg-3">
             <div class="member">
               <div class="member-img">
-               <a href="advanced-coal-coke-testing-equipment"> <img src="assets/images/advanced-coal-coke-testing-equipments.webp" alt="Coal, Coke & Mineral Testing Equipments" />  </a>
+               <a href="advanced-coal-coke-testing-equipment"> <img src="assets/images/advanced-coal-coke-testing-equipments.webp" alt="Coal, Coke & Mineral Testing Equipment" />  </a>
               </div>
               <div class="member-info">
                 <div><br />
-                  <h5 class="member-name text-center"><a href="advanced-coal-coke-testing-equipment" >Coal, Coke & Mineral Testing Equipments</a></h5>
+                  <h5 class="member-name text-center"><a href="advanced-coal-coke-testing-equipment" >Coal, Coke & Mineral Testing Equipment</a></h5>
                
                 </div>
               <!--   <ul class="social-icons list-unstyled mb-0">
