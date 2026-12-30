@@ -1,657 +1,154 @@
 <?php
 $page = [
-    'title'       => 'Vertical Tube Furnaces to 1800&deg;C | UK-Made | Elite Furnaces',
-    'description' => 'Vertical tube furnaces to 1800&deg;C for quenching, hanging samples and sintering: single-zone, three-zone, split, vacuum and multi-position models. UK-made.',
+    'title'       => 'Vertical Tube Furnaces to 1800&deg;C | UK Made | Elite Furnaces',
+    'description' => 'Vertical tube furnaces from 1100&deg;C to 1800&deg;C: single-zone, three-zone, split, multi-position and custom models for hanging, supported or quenched samples.',
     'keywords'    => 'High-temperature tube furnaces, Tube furnace, Precision tube furnaces, heating elements, types of heating, types of furnace, industrial furnace, industrial furnaces, heating furnace, heating systems, furnace and heating, heating and furnace, furnace for heating, heat and furnace, a heating system, furnace heating element, furnace manufacturer, furnace makers, heating element for a furnace, furnace heater coil, heating filaments, industrial heating elements, industrial heating coils, sealed quench furnace, furnace temperature, temp furnace, furnace price, furnace ceramic, heating equipment, types of heating elements, small furnace, types of industrial furnaces, furnace work, heating work, heater works, types of heat treatment furnaces, hardening furnace, vacuum heating, vertical furnace, calcination furnace, combustion furnace, sealed quench furnace process, horizontal tube furnace, high temperature heating element, horizontal tubular furnace, 1200 degree furnace, furnace in industry, high temperature furnace price, high temperature furnace manufacturers, 1600 degree furnace, heating furnace manufacturers, heating component, heat treat furnace for sale, Industrial tube furnaces, Multi-zone tube furnaces, Horizontal Tube furnace, Industrial furnace heating solutions',
-    'image'       => 'https://elitefurnaces.com/assets/images/products/single-zone-tube-furnaces-tsv-12.webp',
+    'image'       => 'https://elitefurnaces.com/assets/images/products/single-zone-tube-furnaces-tsv-17.webp',
 ];
-ob_start(); ?>
-<script type="application/ld+json">{
-    "@context": "https://schema.org",
-    "@type": "CollectionPage",
-    "name": "Vertical Tube Furnaces to 1800\u00b0C | UK-Made | Elite Furnaces",
-    "description": "Vertical tube furnaces to 1800\u00b0C for quenching, hanging samples and sintering: single-zone, three-zone, split, vacuum and multi-position models. UK-made.",
-    "url": "https://elitefurnaces.com/vertical-tube-furnaces",
-    "image": "https://elitefurnaces.com/assets/images/products/single-zone-tube-furnaces-tsv-12.webp",
-    "publisher": {
-        "@type": "Organization",
-        "name": "Elite Thermal Systems Ltd",
-        "url": "https://elitefurnaces.com/",
-        "telephone": "+44 (0)7955 405347",
-        "email": "contact@elitefurnaces.com",
-        "logo": "https://elitefurnaces.com/assets/images/logo/elitelogo.png",
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Units F1-F2 and F3, Welland Business Park, Valley Way",
-            "addressLocality": "Market Harborough",
-            "addressRegion": "Leicestershire",
-            "postalCode": "LE16 7PS",
-            "addressCountry": "GB"
-        }
-    },
-    "mainEntity": {
-        "@type": "ItemList",
-        "numberOfItems": 19,
-        "itemListElement": [
-            {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Single Zone Vertical Tube Furnaces - TSV12",
-                "url": "https://elitefurnaces.com/single-zone-tube-furnaces-tsv-12"
-            },
-            {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "Single Zone Vertical Tube Furnaces - TSV14",
-                "url": "https://elitefurnaces.com/single-zone-tube-furnaces-tsv-14"
-            },
-            {
-                "@type": "ListItem",
-                "position": 3,
-                "name": "Single Zone Vertical Tube Furnaces - TSV15",
-                "url": "https://elitefurnaces.com/single-zone-tube-furnaces-tsv-15"
-            },
-            {
-                "@type": "ListItem",
-                "position": 4,
-                "name": "Single Zone Vertical Tube Furnaces - TSV16",
-                "url": "https://elitefurnaces.com/single-zone-tube-furnaces-tsv-16"
-            },
-            {
-                "@type": "ListItem",
-                "position": 5,
-                "name": "Single Zone Vertical Tube Furnaces - TSV17",
-                "url": "https://elitefurnaces.com/single-zone-tube-furnaces-tsv-17"
-            },
-            {
-                "@type": "ListItem",
-                "position": 6,
-                "name": "Single Zone Vertical Tube Furnaces - TSV175",
-                "url": "https://elitefurnaces.com/single-zone-tube-furnaces-tsv-175"
-            },
-            {
-                "@type": "ListItem",
-                "position": 7,
-                "name": "Single Zone Vertical Tube Furnaces - TSV18",
-                "url": "https://elitefurnaces.com/single-zone-tube-furnaces-tsv-18"
-            },
-            {
-                "@type": "ListItem",
-                "position": 8,
-                "name": "Multi Zone Vertical Tube Furnaces - TMV12(Z3)",
-                "url": "https://elitefurnaces.com/multi-zone-tube-furnaces-tmv-12"
-            },
-            {
-                "@type": "ListItem",
-                "position": 9,
-                "name": "Multi Zone Vertical Tube Furnaces - TMV15(Z3)",
-                "url": "https://elitefurnaces.com/multi-zone-tube-furnaces-tmv-15"
-            },
-            {
-                "@type": "ListItem",
-                "position": 10,
-                "name": "Multi Zone Vertical Tube Furnaces - TMV16(Z3)",
-                "url": "https://elitefurnaces.com/multi-zone-tube-furnaces-tmv-16"
-            },
-            {
-                "@type": "ListItem",
-                "position": 11,
-                "name": "Multi Zone Vertical Tube Furnaces - TMV17(Z3)",
-                "url": "https://elitefurnaces.com/multi-zone-tube-furnaces-tmv-17"
-            },
-            {
-                "@type": "ListItem",
-                "position": 12,
-                "name": "Multi Zone Vertical Tube Furnaces - TMV18(Z3)",
-                "url": "https://elitefurnaces.com/multi-zone-tube-furnaces-tmv-18"
-            },
-            {
-                "@type": "ListItem",
-                "position": 13,
-                "name": "Vertical Split Tube Furnace - Single zone - TSVH11",
-                "url": "https://elitefurnaces.com/vertical-split-tube-furnaces-single-zone-tsvh-11"
-            },
-            {
-                "@type": "ListItem",
-                "position": 14,
-                "name": "Vertical Split Tube Furnace - Single zone - TSVH12",
-                "url": "https://elitefurnaces.com/vertical-split-tube-furnaces-single-zone-tsvh-12"
-            },
-            {
-                "@type": "ListItem",
-                "position": 15,
-                "name": "Vertical Split Tube Furnace - Single zone - TSVH17",
-                "url": "https://elitefurnaces.com/split-tube-furnaces-single-zone-tsvh-17"
-            },
-            {
-                "@type": "ListItem",
-                "position": 16,
-                "name": "Vacuum Tube Furnace - TSHvc12",
-                "url": "https://elitefurnaces.com/vacuum-tube-furnaces-tshvc-12"
-            },
-            {
-                "@type": "ListItem",
-                "position": 17,
-                "name": "Vacuum Tube Furnace - TSHvc15",
-                "url": "https://elitefurnaces.com/vacuum-tube-furnaces-tshvc-15"
-            },
-            {
-                "@type": "ListItem",
-                "position": 18,
-                "name": "Multi-Position Tube Furnace",
-                "url": "https://elitefurnaces.com/versatile-multi-position-tube-furnace"
-            },
-            {
-                "@type": "ListItem",
-                "position": 19,
-                "name": "Custom Tube Furnaces for Tailored Heating Solutions",
-                "url": "https://elitefurnaces.com/precision-custom-tube-furnaces"
-            }
-        ]
-    }
-}</script>
-<script type="application/ld+json">{
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-        {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://elitefurnaces.com"
-        },
-        {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Products",
-            "item": "https://elitefurnaces.com/furnace-products"
-        },
-        {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Tube Furnaces",
-            "item": "https://elitefurnaces.com/tube-furnaces"
-        },
-        {
-            "@type": "ListItem",
-            "position": 4,
-            "name": "Vertical Tube Furnaces",
-            "item": "https://elitefurnaces.com/vertical-tube-furnaces"
-        }
-    ]
-}</script>
-<!-- Product Schema End -->
-<?php
-$page['head'] = ob_get_clean();
-require __DIR__ . '/includes/header.php';
-?>
-    <!-- ========================
-       page title
-    =========================== -->
-    <section class="page-title-layout2 page-title-light text-center pb-0 bg-overlay bg-parallax">
-      <div class="bg-img"><img src="assets/images/page-titles/10.webp" alt="Vertical Tube Furnaces" /></div>
-      <div class="container">
-        <div class="row">
-          <div class="col-sm-12 col-md-12 col-lg-12 col-xl-6 offset-xl-3">
-            <h1 class="pagetitle-heading">Vertical Tube Furnaces</h1>
-          </div><!-- /.col-xl-6 -->
-        </div><!-- /.row -->
-      </div><!-- /.container -->
-      <div class="breadcrumb-area">
-        <div class="container">
-          <nav>
-            <ol class="breadcrumb justify-content-center mb-0">
-              <li class="breadcrumb-item">
-                <a href="./"><i class="icon-home"></i> <span>Home</span></a>
-              </li>
-              <li class="breadcrumb-item">
-                <a href="furnace-products"><i class="icon-home"></i> <span>Products</span></a>
-              </li>
-              <li class="breadcrumb-item">
-                <a href="tube-furnaces"><span>Tube Furnaces</span></a>
-              </li>
-              <li class="breadcrumb-item active" aria-current="page">Vertical Tube Furnaces</li>
-            </ol>
-          </nav>
-        </div><!-- /.container -->
-      </div><!-- /.breadcrumb-area -->
-    </section><!-- /.page-title -->
 
-    <!-- ========================
-        Services Layout 1
-    =========================== -->
-    <section class="services-layout1">
-      <div class="container">
-        <div class="row">
-          <div class="col-sm-12 col-md-12 col-lg-12 text-center">
-            <p class="mb-30" style="font-size:17px;">A vertical tube furnace heats a sample inside an upright work tube, so the sample can hang in the hot zone, stand on a support or drop straight down for quenching. Vertical tube furnaces from Elite Thermal (Elite Furnaces) reach 1100&deg;C to 1800&deg;C and come in single-zone, multi-zone, split and vacuum designs, plus a multi-position model that pivots between vertical and horizontal.</p>
-            <p class="mb-30" style="font-size:17px;">Like the rest of Elite Thermal&rsquo;s <a href="tube-furnaces">tube furnaces</a>, they are built in the UK, with work tubes from 25 mm to 110 mm inside diameter and heated lengths from 180 mm to 940 mm. Vertical models come with a separate control console on 2 m of cable, so the furnace can be mounted where the process needs it while the controls stay within reach. Custom builds include height-adjustable stands and tubes up to 150 mm outside diameter.</p>
-          </div>
-        </div>
+require_once __DIR__ . '/includes/templates/parts.php';
 
-        <div class="row mt-50">
-          <div class="col-12">
-            <h2 class="fw-bold mb-4 faq-titles">Vertical Tube Furnace Models</h2>
-          </div>
-        </div>
-        <div class="row mt-30">
-          <div class="col-12">
-            <h3 class="fw-bold mb-20" style="font-size:20px;"><a href="precision-single-zone-tube-furnaces">Single-Zone Tube Furnaces</a></h3>
-          </div>
-        </div>
-        <div class="row">
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="single-zone-tube-furnaces-tsv-12"><img src="assets/images/products/single-zone-tube-furnaces-tsv-12.webp" alt="Single Zone Vertical Tube Furnaces - TSV12" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="single-zone-tube-furnaces-tsv-12">Single Zone Vertical Tube Furnaces - TSV12</a>
-                </h3>
-                <p class="service-desc">Single zone vertical tube furnace, 1200&deg;C maximum.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="single-zone-tube-furnaces-tsv-14"><img src="assets/images/products/single-zone-tube-furnaces-tsv-14.webp" alt="Single Zone Vertical Tube Furnaces - TSV14" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="single-zone-tube-furnaces-tsv-14">Single Zone Vertical Tube Furnaces - TSV14</a>
-                </h3>
-                <p class="service-desc">Single zone vertical tube furnace, 1400&deg;C maximum.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="single-zone-tube-furnaces-tsv-15"><img src="assets/images/products/single-zone-tube-furnaces-tsv-15.webp" alt="Single Zone Vertical Tube Furnaces - TSV15" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="single-zone-tube-furnaces-tsv-15">Single Zone Vertical Tube Furnaces - TSV15</a>
-                </h3>
-                <p class="service-desc">Single zone vertical tube furnace, 1500&deg;C maximum.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="single-zone-tube-furnaces-tsv-16"><img src="assets/images/products/single-zone-tube-furnaces-tsv-16.webp" alt="Single Zone Vertical Tube Furnaces - TSV16" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="single-zone-tube-furnaces-tsv-16">Single Zone Vertical Tube Furnaces - TSV16</a>
-                </h3>
-                <p class="service-desc">Single zone vertical tube furnace, 1600&deg;C maximum.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="single-zone-tube-furnaces-tsv-17"><img src="assets/images/products/single-zone-tube-furnaces-tsv-17.webp" alt="Single Zone Vertical Tube Furnaces - TSV17" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="single-zone-tube-furnaces-tsv-17">Single Zone Vertical Tube Furnaces - TSV17</a>
-                </h3>
-                <p class="service-desc">Single zone vertical tube furnace, 1700&deg;C maximum.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="single-zone-tube-furnaces-tsv-175"><img src="assets/images/products/single-zone-tube-furnaces-tsv-17.webp" alt="Single Zone Vertical Tube Furnaces - TSV175" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="single-zone-tube-furnaces-tsv-175">Single Zone Vertical Tube Furnaces - TSV175</a>
-                </h3>
-                <p class="service-desc">Single zone vertical tube furnace, 1750&deg;C maximum.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="single-zone-tube-furnaces-tsv-18"><img src="assets/images/products/single-zone-tube-furnaces-tsv-18.webp" alt="Single Zone Vertical Tube Furnaces - TSV18" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="single-zone-tube-furnaces-tsv-18">Single Zone Vertical Tube Furnaces - TSV18</a>
-                </h3>
-                <p class="service-desc">Single zone vertical tube furnace, 1800&deg;C maximum.</p>
-              </div>
-            </div>
-          </div>
-        </div><!-- /.row -->
-        <div class="row mt-30">
-          <div class="col-12">
-            <h3 class="fw-bold mb-20" style="font-size:20px;"><a href="advanced-multi-zone-tube-furnaces">Multi-Zone Tube Furnaces</a></h3>
-          </div>
-        </div>
-        <div class="row">
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="multi-zone-tube-furnaces-tmv-12"><img src="assets/images/products/multi-zone-tube-furnaces-tmv-12.webp" alt="Multi Zone Vertical Tube Furnaces - TMV12(Z3)" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="multi-zone-tube-furnaces-tmv-12">Multi Zone Vertical Tube Furnaces - TMV12(Z3)</a>
-                </h3>
-                <p class="service-desc">Three-zone vertical tube furnace, 1200&deg;C maximum.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="multi-zone-tube-furnaces-tmv-15"><img src="assets/images/products/multi-zone-tube-furnaces-tmv-15.webp" alt="Multi Zone Vertical Tube Furnaces - TMV15(Z3)" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="multi-zone-tube-furnaces-tmv-15">Multi Zone Vertical Tube Furnaces - TMV15(Z3)</a>
-                </h3>
-                <p class="service-desc">Three-zone vertical tube furnace, 1500&deg;C maximum.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="multi-zone-tube-furnaces-tmv-16"><img src="assets/images/products/multi-zone-tube-furnaces-tmv16.webp" alt="Multi Zone Vertical Tube Furnaces - TMV16(Z3)" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="multi-zone-tube-furnaces-tmv-16">Multi Zone Vertical Tube Furnaces - TMV16(Z3)</a>
-                </h3>
-                <p class="service-desc">Three-zone vertical tube furnace, 1600&deg;C maximum.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="multi-zone-tube-furnaces-tmv-17"><img src="assets/images/products/multi-zone-tube-furnaces-tmv-17.webp" alt="Multi Zone Vertical Tube Furnaces - TMV17(Z3)" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="multi-zone-tube-furnaces-tmv-17">Multi Zone Vertical Tube Furnaces - TMV17(Z3)</a>
-                </h3>
-                <p class="service-desc">Three-zone vertical tube furnace, 1700&deg;C maximum.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="multi-zone-tube-furnaces-tmv-18"><img src="assets/images/products/multi-zone-tube-furnaces-tmv-18.webp" alt="Multi Zone Vertical Tube Furnaces - TMV18(Z3)" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="multi-zone-tube-furnaces-tmv-18">Multi Zone Vertical Tube Furnaces - TMV18(Z3)</a>
-                </h3>
-                <p class="service-desc">Three-zone vertical tube furnace, 1800&deg;C maximum.</p>
-              </div>
-            </div>
-          </div>
-        </div><!-- /.row -->
-        <div class="row mt-30">
-          <div class="col-12">
-            <h3 class="fw-bold mb-20" style="font-size:20px;"><a href="high-performance-split-tube-furnaces">Split Tube Furnaces</a></h3>
-          </div>
-        </div>
-        <div class="row">
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="vertical-split-tube-furnaces-single-zone-tsvh-11"><img src="assets/images/products/vertical-split-tube-furnaces-single-zone-tsvh-11.webp" alt="Vertical Split Tube Furnace - Single zone - TSVH11" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="vertical-split-tube-furnaces-single-zone-tsvh-11">Vertical Split Tube Furnace - Single zone - TSVH11</a>
-                </h3>
-                <p class="service-desc">Single zone vertical split tube furnace, 1100&deg;C maximum.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="vertical-split-tube-furnaces-single-zone-tsvh-12"><img src="assets/images/products/vertical-split-tube-furnaces-single-zone-tsvh-12.webp" alt="Vertical Split Tube Furnace - Single zone - TSVH12" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="vertical-split-tube-furnaces-single-zone-tsvh-12">Vertical Split Tube Furnace - Single zone - TSVH12</a>
-                </h3>
-                <p class="service-desc">Single zone vertical split tube furnace, 1200&deg;C maximum.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="split-tube-furnaces-single-zone-tsvh-17"><img src="assets/images/products/split-tube-furnaces-single-zone-tsvh-17.webp" alt="Vertical Split Tube Furnace - Single zone - TSVH17" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="split-tube-furnaces-single-zone-tsvh-17">Vertical Split Tube Furnace - Single zone - TSVH17</a>
-                </h3>
-                <p class="service-desc">Single zone vertical split tube furnace, 1700&deg;C maximum.</p>
-              </div>
-            </div>
-          </div>
-        </div><!-- /.row -->
-        <div class="row mt-30">
-          <div class="col-12">
-            <h3 class="fw-bold mb-20" style="font-size:20px;"><a href="advanced-vacuum-tube-furnaces">Vacuum Tube Furnaces</a></h3>
-          </div>
-        </div>
-        <div class="row">
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="vacuum-tube-furnaces-tshvc-12"><img src="assets/images/products/vacuum-tube-furnaces-tshvc-12.webp" alt="Vacuum Tube Furnace - TSHvc12" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="vacuum-tube-furnaces-tshvc-12">Vacuum Tube Furnace - TSHvc12</a>
-                </h3>
-                <p class="service-desc">Tube furnace with integral vacuum equipment, 1200&deg;C maximum. Vertical versions are available which have a separate console.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="vacuum-tube-furnaces-tshvc-15"><img src="assets/images/products/vacuum-tube-furnaces-tshvc-15.webp" alt="Vacuum Tube Furnace - TSHvc15" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="vacuum-tube-furnaces-tshvc-15">Vacuum Tube Furnace - TSHvc15</a>
-                </h3>
-                <p class="service-desc">Tube furnace with integral vacuum equipment, 1500&deg;C maximum. Vertical versions are available which have a separate console.</p>
-              </div>
-            </div>
-          </div>
-        </div><!-- /.row -->
-        <div class="row mt-30">
-          <div class="col-12">
-            <h3 class="fw-bold mb-20" style="font-size:20px;"><a href="versatile-multi-position-tube-furnace">Multi-Position Tube Furnace</a></h3>
-          </div>
-        </div>
-        <div class="row">
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="versatile-multi-position-tube-furnace"><img src="assets/images/products/multi-position-tube-furnace.webp" alt="Multi-Position Tube Furnace" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="versatile-multi-position-tube-furnace">Multi-Position Tube Furnace</a>
-                </h3>
-                <p class="service-desc">A universal tube furnace that can be configured in both horizontal and vertical positions. Available in temperature ranges from 1200&deg;C to 1600&deg;C.</p>
-              </div>
-            </div>
-          </div>
-        </div><!-- /.row -->
-        <div class="row mt-30">
-          <div class="col-12">
-            <h3 class="fw-bold mb-20" style="font-size:20px;"><a href="precision-custom-tube-furnaces">Custom Tube Furnaces</a></h3>
-          </div>
-        </div>
-        <div class="row">
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="precision-custom-tube-furnaces"><img src="assets/images/products/custom-tube-furnaces.webp" alt="Custom Tube Furnaces for Tailored Heating Solutions" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="precision-custom-tube-furnaces">Custom Tube Furnaces for Tailored Heating Solutions</a>
-                </h3>
-                <p class="service-desc">Built around your tube size, heated length, zones, atmosphere and loading arrangement.</p>
-              </div>
-            </div>
-          </div>
-        </div><!-- /.row -->
+$category = [
+    'name'          => 'Vertical Tube Furnaces',
+    'h1'            => 'Vertical Tube Furnaces',
+    'intro'         => '<p>A vertical tube furnace heats a sample inside an upright work tube, so the sample can hang in the hot zone, stand on a support or drop straight down for quenching. Elite Thermal Systems (Elite Furnaces) builds vertical models from 1100&deg;C to 1800&deg;C in single-zone, three-zone, split and multi-position designs.</p>
+<p>Each vertical model has a separate control console, and most single-zone and three-zone models are also built as horizontal <a href="tube-furnaces">tube furnaces</a>. Elite Thermal is an ISO 9001:2015 certified <a href="elitefurnaces-about">UK furnace manufacturer, established in 1998</a>.</p>',
+    'image'         => 'assets/images/products/single-zone-tube-furnaces-tsv-17.webp',
+    'crumbs'        => [
+        './'               => 'Home',
+        'furnace-products' => 'Products',
+        'tube-furnaces'    => 'Tube Furnaces',
+    ],
+    'facts'         => [
+        'Maximum temperature' => '1100 to 1800&deg;C',
+        'Tube bore'           => '25 to 110 mm',
+        'Heated height'       => '180 to 940 mm',
+    ],
+    'range_heading' => 'Vertical Tube Furnace Models',
+    'cards'         => [
+        [
+            'precision-single-zone-tube-furnaces',
+            'assets/images/products/single-zone-tube-furnaces-tsv-12.webp',
+            'Single-Zone Vertical Tube Furnaces (TSV)',
+            'Single-zone models have one uniform hot zone for annealing, sintering and everyday sample heating, in horizontal or vertical form.',
+            [
+                'Maximum temperature' => '1200 to 1800&deg;C',
+                'Tube diameter'       => '25 to 110 mm',
+                'Heated length'       => '180 to 940 mm',
+            ],
+        ],
+        [
+            'advanced-multi-zone-tube-furnaces',
+            'assets/images/products/multi-zone-tube-furnaces-tmv-12.webp',
+            'Three-Zone Vertical Tube Furnaces (TMV)',
+            'Multi-zone models have three zones. The centre controller sets the two end zones to give a longer uniform zone, and independent zone control is an option for a set temperature gradient.',
+            [
+                'Maximum temperature' => '1200 to 1800&deg;C',
+                'Tube diameter'       => '38 to 100 mm',
+                'Heated length'       => '450 to 940 mm',
+            ],
+        ],
+        [
+            'high-performance-split-tube-furnaces',
+            'assets/images/products/vertical-split-tube-furnaces-single-zone-tsvh-12.webp',
+            'Vertical Split Tube Furnaces (TSVH)',
+            'Split models have a hinged body that opens along its length for quick loading, easy tube changes and fast cooling.',
+            [
+                'Maximum temperature' => '1100 to 1700&deg;C',
+                'Furnace bore'        => '90 mm',
+                'Heated length'       => '250 to 940 mm',
+            ],
+        ],
+        [
+            'versatile-multi-position-tube-furnace',
+            'assets/images/products/multi-position-tube-furnace.webp',
+            'Multi-Position Tube Furnace (TSU)',
+            'A universal tube furnace that can be configured in both horizontal and vertical positions. Available in temperature ranges from 1200&deg;C to 1600&deg;C.',
+            [
+                'Maximum temperature' => '1200 or 1600&deg;C',
+                'Tube diameter'       => '38 or 50 mm',
+                'Heated length'       => '180 to 610 mm',
+            ],
+        ],
+        ['precision-custom-tube-furnaces', 'assets/images/products/custom-tube-furnaces.webp', 'Custom Vertical Tube Furnaces', 'Built around your tube size, heated length, zones, atmosphere and loading arrangement.'],
+    ],
+    'sections'      => [
+        [
+            'Vertical Tube Furnace Specifications',
+            '<p>Elite Thermal&rsquo;s vertical models reach 1100&deg;C to 1800&deg;C, with tube bores from 25 mm to 110 mm and heated heights from 180 mm to 940 mm.</p>'
+        . et_table(['Series', 'Max temperature', 'Max continuous', 'Tube ID or bore', 'Heated height', 'Heating elements'], [
+            ['<a href="single-zone-tube-furnaces-tsv-12">TSV12</a>', '1200&deg;C', '1150&deg;C', '25&ndash;100 mm', '250&ndash;940 mm', 'Wire wound on a built-in ceramic tube'],
+            ['<a href="single-zone-tube-furnaces-tsv-14">TSV14</a>, <a href="single-zone-tube-furnaces-tsv-15">TSV15</a>, <a href="single-zone-tube-furnaces-tsv-16">TSV16</a>', '1400&ndash;1600&deg;C', '1350&ndash;1550&deg;C', '25&ndash;75 mm', '180&ndash;610 mm', 'Silicon carbide'],
+            ['<a href="single-zone-tube-furnaces-tsv-17">TSV17</a>, <a href="single-zone-tube-furnaces-tsv-18">TSV18</a>', '1700&ndash;1800&deg;C', '1650&ndash;1750&deg;C', '75 mm', '300&ndash;600 mm', 'Molybdenum disilicide or molybdenum tungsten disilicide'],
+            ['<a href="single-zone-tube-furnaces-tsv-175">TSV175</a>', '1750&deg;C', '1700&deg;C', '50&ndash;110 mm', '200&ndash;350 mm', 'Lanthanum chromite'],
+            ['<a href="multi-zone-tube-furnaces-tmv-12">TMV12</a>, <a href="multi-zone-tube-furnaces-tmv-15">TMV15</a>, <a href="multi-zone-tube-furnaces-tmv-16">TMV16</a>, <a href="multi-zone-tube-furnaces-tmv-17">TMV17</a>, <a href="multi-zone-tube-furnaces-tmv-18">TMV18</a> (three-zone)', '1200&ndash;1800&deg;C', '1150&ndash;1750&deg;C', '38&ndash;100 mm', '450&ndash;940 mm', 'Wire wound on a built-in ceramic tube (TMV12), silicon carbide (TMV15, TMV16), molybdenum disilicide (TMV17), molybdenum tungsten disilicide (TMV18)'],
+            ['<a href="vertical-split-tube-furnaces-single-zone-tsvh-11">TSVH11</a>, <a href="vertical-split-tube-furnaces-single-zone-tsvh-12">TSVH12</a> (split)', '1100&ndash;1200&deg;C', '1050&ndash;1150&deg;C', '90 mm bore', '305&ndash;940 mm', 'Resistance wire on ceramic tubes'],
+            ['<a href="split-tube-furnaces-single-zone-tsvh-17">TSVH17</a> (split)', '1700&deg;C', '1650&deg;C', '90 mm bore', '250 mm', 'Molybdenum disilicide'],
+            ['<a href="versatile-multi-position-tube-furnace">TSU</a> (multi-position)', '1200&ndash;1600&deg;C (by version)', '1150&deg;C (TSU12), 1550&deg;C (TSU16)', '38 mm (TSU12/38/500), 50 mm (TSU16/50/450)', '500 mm (TSU12/38/500), 450 mm (TSU16/50/450)', 'Resistance wire (TSU12)'],
+        ])
+        . '<p>Every model has a microprocessor PID controller, with multi-segment programmers as an option. Each product page lists the full set of sizes, power ratings and dimensions.</p>',
+        ],
+        [
+            'When to Choose a Vertical Tube Furnace',
+            '<p>Choose a vertical model when gravity helps the process. A sample can hang on a wire in the hot zone, sit on a support in an upright tube, or drop straight into a quench bath. Choose a vertical split furnace when the work tube or test rig cannot be removed from its set-up: the furnace opens along its height and closes around it. A vertical model also needs room for its separate control console.</p>
+<p>Choose a <a href="horizontal-tube-furnaces">horizontal tube furnace</a> for gas flowing over samples in boats. Most single-zone and three-zone models come in both formats. The TSV175 and TSVH17 are built only as vertical furnaces.</p>',
+        ],
+        [
+            'Work Tubes for Vertical Use',
+            '<p>Most vertical tube furnaces require a separate work tube, which should be selected according to the operating temperature, atmosphere and furnace orientation. The TSV12 and TMV12 have a built-in ceramic tube, but gas or vacuum work still needs a separate inner tube. Elite Thermal rates its standard work tubes as below. A tube held upright has a higher rating in air than the same tube laid flat, and every tube has a lower rating under vacuum than upright in air:</p>'
+        . et_table(['Work tube', 'Vertical, in air', 'Horizontal, in air', 'Under vacuum'], [
+            ['Quartz', '1200&deg;C', '1150&deg;C', '1150&deg;C'],
+            ['Impervious aluminous', '1550&deg;C', '1450&deg;C', '1350&deg;C'],
+            ['Porous sillimanite', '1600&deg;C', '1500&deg;C', 'Not suitable'],
+            ['Recrystallised alumina', '1900&deg;C', '1800&deg;C', '1500&deg;C up to 75 mm diameter; 1450&deg;C from 75 to 88 mm'],
+        ])
+        . '<p>A work tube&rsquo;s rating never raises the furnace&rsquo;s own maximum temperature. With gas-tight end seals, a vertical furnace can work in inert gas or under vacuum. The highest vacuum rating is 1500&deg;C, for a recrystallised alumina tube up to 75 mm in diameter, and only in a furnace rated that high. Tubes, seals and gas controls are listed under <a href="tube-furnaces-options-and-accessories">tube furnace accessories</a>.</p>',
+        ],
+        [
+            'Vertical Tube Furnace Applications and Uses',
+            '<p>A vertical tube furnace is used for quenching, heating hanging samples, running upright reactors and heating test pieces in materials-testing rigs.</p>'
+        . et_table(['Application', 'Typical set-up'], [
+            ['Quenching tests', 'Multi-position TSU'],
+            ['Sintering', 'Multi-position TSU in the vertical position'],
+            ['Annealing fine precious metal wire', 'Twin three-zone vertical furnaces with a wire winding rig (custom)'],
+            ['Catalyst research in an existing quartz reactor', 'Custom three-zone vertical furnace (1200&deg;C, 40 mm tube ID, 400 mm heated height)'],
+            ['Tensile, fatigue and creep tests', 'Custom three-zone vertical split furnace (1200&deg;C) fitted to the test equipment'],
+            ['General high-temperature research', 'Single-zone (TSV) or split (TSVH) vertical furnace'],
+        ]),
+        ],
+    ],
+    'send'          => ['Maximum temperature', 'Tube size', 'Heated length', 'Atmosphere'],
+    'faq_heading'   => 'FAQs &ndash; Vertical Tube Furnaces',
+    'faqs'          => [
+        [
+            'What Is a Vertical Tube Furnace?',
+            '<p>A vertical tube furnace is a tube furnace that stands upright, sometimes called a vertical tubular furnace. The sample sits in a vertical work tube, so it can hang in the hot zone, rest on a support or drop out for quenching. Elite Thermal builds single-zone, three-zone, split and multi-position vertical models up to 1800&deg;C.</p>',
+        ],
+        [
+            'What Temperature Can a Vertical Tube Furnace Reach?',
+            '<p>Elite Thermal&rsquo;s vertical furnaces reach 1100&deg;C to 1800&deg;C. The heating elements set the limit. Wire-wound TSV12 models reach 1200&deg;C, and silicon carbide TSV14 to TSV16 models reach 1400&deg;C to 1600&deg;C. TSV17 and TSV18 models reach 1700&deg;C and 1800&deg;C. The lanthanum chromite TSV175 reaches 1750&deg;C. Split TSVH models reach 1100&deg;C to 1700&deg;C.</p>',
+        ],
+        [
+            'Can a Vertical Tube Furnace Be Used for Quenching?',
+            '<p>Yes. In a vertical furnace, the sample can drop from the hot zone straight into a quench bath below. Elite Thermal&rsquo;s multi-position TSU is used for quenching tests. For other vertical models, describe your quench set-up when you request a quote.</p>',
+        ],
+        [
+            'Can a Vertical Furnace Run Under Vacuum or Inert Gas?',
+            '<p>Yes. An impervious work tube with triple-flange gas-tight end seals allows work in inert gas, or under vacuum up to 1500&deg;C with a suitable tube. Elite Thermal&rsquo;s standard vacuum tube furnace systems (TSHvc) are supplied only in horizontal format. Ask us about a vertical build if you need a full vacuum system.</p>',
+        ],
+        [
+            'How Are Vertical Tube Furnaces Mounted?',
+            '<p>Most single-zone vertical furnaces up to 1600&deg;C are bench mounted. The TSV12, TSVH11, TSVH12 and TSVH17 come in bench or floor-standing versions. The TSV17, TSV175 and TSV18 stand on the floor, as do most 1700&deg;C and 1800&deg;C three-zone models. Each has a separate control console. The TSU comes on its own pivoting stand, and custom stands are available.</p>',
+        ],
+        [
+            'How Much Does a Vertical Tube Furnace Cost?',
+            '<p>The price of a vertical model depends on the maximum temperature, tube size, heated height, number of zones and options such as gas systems. Send your requirements through the <a href="contactus">quote form</a> for a price.</p>',
+        ],
+        [
+            'How Does a Split Model Differ from a Standard Vertical Furnace?',
+            '<p>A standard vertical model has a solid body, so the work tube slides in from one end. A vertical split tube furnace opens along its height, so it can close around a tube or test rig that is already fixed in place. Elite Thermal&rsquo;s split models are listed under <a href="high-performance-split-tube-furnaces">split tube furnaces</a>.</p>',
+        ],
+    ],
+];
 
-        <div class="row mt-50">
-          <div class="col-12">
-            <h2 class="fw-bold mb-4 faq-titles">Vertical or Horizontal Tube Furnace?</h2>
-<p class="mb-20" style="font-size:16px;">Choose a vertical tube furnace when the sample has to hang, drop or stand upright, or when bench space is short. A <a href="horizontal-tube-furnaces">horizontal tube furnace</a> is the better fit when gas has to flow over a sample lying in a boat.</p>
-<p class="mb-20" style="font-size:16px;">Because the tube stands upright, a vertical furnace is the usual choice for:</p>
-<ul class="list-items list-unstyled mb-30" style="font-size:16px;">
-  <li>quenching tests, where the sample drops from the hot zone into a quench bath below</li>
-  <li>heating hanging samples, or samples on a support in the centre of the hot zone</li>
-  <li>sintering, which the TSU multi-position furnace does in its upright position</li>
-  <li>in-line processes, where a split furnace opens around a fixed vertical tube</li>
-</ul>
-<p class="mb-20" style="font-size:16px;">Elite Thermal has built vertical furnaces on height-adjustable stands, and compact 1200&deg;C models with a 38 mm tube for teaching labs.</p>
-          </div>
-        </div>
-        <div class="row mt-50">
-          <div class="col-12">
-            <h2 class="fw-bold mb-4 faq-titles">Work Tubes for Vertical Use</h2>
-<p class="mb-20" style="font-size:16px;">A tube standing upright does not have to carry its own weight across the hot zone, so work tubes are rated higher for vertical use. Quartz, for example, is rated to 1200&deg;C in a vertical furnace against 1150&deg;C lying flat.</p>
-<p class="mb-20" style="font-size:16px;">The 1200&deg;C TSV12 and TMV12 have the heating wire wound onto a built-in ceramic tube. Higher-temperature and split models need a separate work tube, ordered with the furnace. Gas-tight end seals, insulation end plugs, radiation shields and furnace stands are listed under <a href="tube-furnaces-options-and-accessories">tube furnace accessories</a>.</p>
-          </div>
-        </div>
-
-        <div class="row mt-30">
-          <div class="col-12 text-center">
-            <a href="contactus" class="btn btn-primary"><span>Request a Quote</span> <i class="icon-arrow-right"></i></a>
-          </div>
-        </div>
-      </div><!-- /.container -->
-    </section><!-- /.Services Layout 1 -->
-
-<link rel="stylesheet" href="assets/css/faqs.css">
- <section class="py-7 faq-section1">
-  <div class="container">
-    <div class="row">
-      <div class="col-lg-12">
-        <h2 class="fw-bold mb-4 faq-titles">FAQs &ndash; Vertical Tube Furnaces</h2>
-<div class="mb-4">
-  <h3 class="fw-bold faq-question">What is a vertical tube furnace?</h3>
-  <p class="faq-answer">A vertical tube furnace is an electric furnace with an upright cylindrical heating chamber, holding a work tube that runs from top to bottom. The sample hangs in the tube, sits on a support or drops through it, and gas or a vacuum can be applied through sealed end fittings. It is used for quenching tests, sintering and materials research.</p>
-</div>
-
-<div class="mb-4">
-  <h3 class="fw-bold faq-question">What temperature can a vertical tube furnace reach?</h3>
-  <p class="faq-answer">Elite Thermal vertical tube furnaces reach up to 1800&deg;C, depending on the heating elements. Resistance wire models go to 1200&deg;C, silicon carbide models to 1400&deg;C&ndash;1600&deg;C and molybdenum disilicide to 1700&deg;C. The TSV175 uses lanthanum chromite elements to reach 1750&deg;C, and the TSV18 and TMV18 use molybdenum tungsten disilicide to reach 1800&deg;C.</p>
-</div>
-
-<div class="mb-4">
-  <h3 class="fw-bold faq-question">Can a vertical tube furnace be used for quenching?</h3>
-  <p class="faq-answer">Yes. For a quench test, the sample is held in the hot zone and then dropped through the bottom of the tube into a quench bath below. Elite Thermal&rsquo;s TSU multi-position furnace lists quenching tests among its uses; for other vertical models, ask about a quench set-up when you request a quote.</p>
-</div>
-
-<div class="mb-4">
-  <h3 class="fw-bold faq-question">Can a vertical tube furnace run under vacuum or inert gas?</h3>
-  <p class="faq-answer">Yes. With an impervious work tube and gas-tight end seals, the furnace can run under an inert gas such as argon or nitrogen. For vacuum work, the TSHvc12 and TSHvc15 come in vertical versions with built-in vacuum equipment: the low-vacuum version reaches 5 &times; 10<sup>&minus;2</sup> mbar, and the high-vacuum version reaches 5 &times; 10<sup>&minus;5</sup> mbar or better with a clean, empty tube.</p>
-</div>
-
-<div class="mb-4">
-  <h3 class="fw-bold faq-question">How is a vertical tube furnace mounted?</h3>
-  <p class="faq-answer">A vertical tube furnace usually stands upright on a bench or a stand, with the controls in a separate console on 2 m of flexible cable. The TSV175 stands on the floor, and the TSVH17 can be bench- or floor-mounted. Vertical and universal furnace stands are available, and custom builds can include a height-adjustable stand.</p>
-</div>
-
-<div class="mb-4">
-  <h3 class="fw-bold faq-question">How much does a vertical tube furnace cost?</h3>
-  <p class="faq-answer">The price depends on the top temperature, tube size, number of zones and options such as gas-tight end seals, a stand or vacuum equipment. Send your requirements and Elite Thermal will reply with a quote within 24 hours.</p>
-</div>
-
-        </div>
-      </div>
-   </div>
-</section>
-
-<script type="application/ld+json">{
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-        {
-            "@type": "Question",
-            "name": "What is a vertical tube furnace?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A vertical tube furnace is an electric furnace with an upright cylindrical heating chamber, holding a work tube that runs from top to bottom. The sample hangs in the tube, sits on a support or drops through it, and gas or a vacuum can be applied through sealed end fittings. It is used for quenching tests, sintering and materials research."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "What temperature can a vertical tube furnace reach?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Elite Thermal vertical tube furnaces reach up to 1800\u00b0C, depending on the heating elements. Resistance wire models go to 1200\u00b0C, silicon carbide models to 1400\u00b0C\u20131600\u00b0C and molybdenum disilicide to 1700\u00b0C. The TSV175 uses lanthanum chromite elements to reach 1750\u00b0C, and the TSV18 and TMV18 use molybdenum tungsten disilicide to reach 1800\u00b0C."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "Can a vertical tube furnace be used for quenching?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. For a quench test, the sample is held in the hot zone and then dropped through the bottom of the tube into a quench bath below. Elite Thermal\u2019s TSU multi-position furnace lists quenching tests among its uses; for other vertical models, ask about a quench set-up when you request a quote."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "Can a vertical tube furnace run under vacuum or inert gas?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. With an impervious work tube and gas-tight end seals, the furnace can run under an inert gas such as argon or nitrogen. For vacuum work, the TSHvc12 and TSHvc15 come in vertical versions with built-in vacuum equipment: the low-vacuum version reaches 5 \u00d7 10\u22122 mbar, and the high-vacuum version reaches 5 \u00d7 10\u22125 mbar or better with a clean, empty tube."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "How is a vertical tube furnace mounted?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A vertical tube furnace usually stands upright on a bench or a stand, with the controls in a separate console on 2 m of flexible cable. The TSV175 stands on the floor, and the TSVH17 can be bench- or floor-mounted. Vertical and universal furnace stands are available, and custom builds can include a height-adjustable stand."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "How much does a vertical tube furnace cost?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "The price depends on the top temperature, tube size, number of zones and options such as gas-tight end seals, a stand or vacuum equipment. Send your requirements and Elite Thermal will reply with a quote within 24 hours."
-            }
-        }
-    ]
-}</script>
-
- <!-- ========================
-      Footer
-    ========================== -->
-    
-<?php require __DIR__ . '/includes/footer.php'; ?>
+require __DIR__ . '/includes/templates/category.php';

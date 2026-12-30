@@ -1,460 +1,136 @@
 <?php
 $page = [
-    'title'               => 'Multi-Position Tube Furnace|Laboratory tube furnace|Elite',
-    'description'         => 'Multi-Position Tube Furnace for versatile heating up to 1200°C with PID control, safety mesh, and gas-tight seals. Contact Elite Furnace for custom solutions!',
-    'keywords'            => 'Multi-position tube furnaces, Versatile heating applications, Durable multi-position tube furnaces, Superior precision tube furnaces',
-    'image'               => 'https://elitefurnaces.com/assets/images/products/versatile-multi-position-tube-furnace.webp',
-    'og_title'            => 'Multi-Position Tube Furnace | High-Precision Heating Solutions',
-    'og_description'      => 'Explore Elite Furnaces\' multi-position tube furnaces, designed for versatile heating applications, offering superior precision and efficiency for industrial use.',
-    'twitter_title'       => 'Multi-Position Tube Furnace | High-Precision Heating Solutions',
-    'twitter_description' => 'Explore Elite Furnaces\' multi-position tube furnaces, designed for versatile heating applications, offering superior precision and efficiency for industrial use.',
+    'title'       => 'Multi Position Tube Furnace up to 1600&deg;C | Elite Furnaces',
+    'description' => 'Multi position tube furnace that works at any angle from horizontal to vertical. TSU models reach 1200&deg;C or 1600&deg;C, with a stand supplied. Request a quote.',
+    'keywords'    => 'Multi-position tube furnaces, Versatile heating applications, Durable multi-position tube furnaces, Superior precision tube furnaces',
+    'image'       => 'https://elitefurnaces.com/assets/images/products/multi-position-tube-furnace.webp',
 ];
-ob_start(); ?>
-<script type="application/ld+json">{
-    "@context": "https://schema.org",
-    "@type": "Product",
-    "name": "Multi Position Tube Furnace",
-    "description": "Multi-position tube furnaces designed for flexible sample orientation and advanced laboratory research.",
-    "image": [
-        "https://elitefurnaces.com/assets/images/products/versatile-multi-position-tube-furnace.webp"
+
+require_once __DIR__ . '/includes/templates/parts.php';
+
+$product = [
+    'code'        => 'TSU',
+    'h1'          => 'Multi Position Tube Furnace, TSU Series',
+    'intro'       => '<p>A multi position tube furnace is a tube furnace on a pivot, so it can work flat, upright or at any angle between. One furnace can then do jobs that would otherwise need a horizontal and a vertical model.</p>
+<p>These multi position tube furnaces are manufactured and supplied by Elite Thermal Systems (Elite Furnaces), an ISO 9001:2015 certified UK furnace manufacturer. The TSU12 reaches 1200&deg;C and the TSU16 reaches 1600&deg;C. Both come with a stand for horizontal and vertical use. This design is also called a universal tube furnace or a tilting tube furnace.</p>',
+    'image'       => 'assets/images/products/multi-position-tube-furnace.webp',
+    'crumbs'      => [
+        './'            => 'Home',
+        'tube-furnaces' => 'Tube Furnaces',
     ],
-    "url": "https://elitefurnaces.com/versatile-multi-position-tube-furnace",
-    "category": "Tube Furnaces",
-    "brand": {
-        "@type": "Brand",
-        "name": "Elite Thermal Systems Ltd"
-    },
-    "manufacturer": {
-        "@type": "Organization",
-        "name": "Elite Thermal Systems Ltd",
-        "url": "https://elitefurnaces.com/",
-        "telephone": "+44 (0)7955 405347",
-        "email": "contact@elitefurnaces.com",
-        "logo": "https://elitefurnaces.com/assets/images/logo/elitelogo.png",
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Units F1-F2 and F3, Welland Business Park, Valley Way",
-            "addressLocality": "Market Harborough",
-            "addressRegion": "Leicestershire",
-            "postalCode": "LE16 7PS",
-            "addressCountry": "GB"
-        },
-        "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "52.4825352",
-            "longitude": "-0.90331"
-        },
-        "openingHoursSpecification": [
-            {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": [
-                    "Monday",
-                    "Tuesday",
-                    "Wednesday",
-                    "Thursday",
-                    "Friday",
-                    "Saturday"
-                ],
-                "opens": "08:30",
-                "closes": "17:00"
-            }
-        ]
-    }
-}</script>
-<script type="application/ld+json">{
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-        {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://elitefurnaces.com"
-        },
-        {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Tube Furnaces",
-            "item": "https://elitefurnaces.com/tube-furnaces"
-        },
-        {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Multi Position Tube Furnace",
-            "item": "https://elitefurnaces.com/versatile-multi-position-tube-furnace"
-        }
-    ]
-}</script>
-<!-- Product Schema End -->
-<link rel="stylesheet" href="assets/css/faqs.css">
-<style>
-     .table td, .table th {
-    text-align: left !important;
-}
- </style>
-<?php
-$page['head'] = ob_get_clean();
-require __DIR__ . '/includes/header.php';
-?>
-<section class="page-title-layout2 page-title-light text-center pb-0 bg-overlay bg-parallax">
-      <div class="bg-img"><img src="assets/images/page-titles/10.webp" alt="Multi Position Tube Furnace" /></div>
-      <div class="container">
-        <div class="row">
-           <div class="col-sm-12 col-md-12 col-lg-6 col-xl-6"> <!--  offset-xl-2 -->
-            <h1 class="pagetitle-heading text-center">Multi-Position Tube Furnace</h1>
-             
-          </div> 
-            <div class="col-sm-12 col-md-12 col-lg-6 col-xl-6">
-            <h5>1200&deg;C</h5>
-             
-          </div> 
-        </div> 
-      </div> 
-      <div class="breadcrumb-area">
-        <div class="container">
-          <nav>
-            <ol class="breadcrumb justify-content-center mb-0">
-              <li class="breadcrumb-item"><a href="./"><i class="icon-home"></i> <span>Home</span></a></li>
-              <li class="breadcrumb-item"><a href="tube-furnaces"><i class="icon-home"></i> <span>Tube Furnaces</span></a></li>
-              <li class="breadcrumb-item active" aria-current="page">Multi Position Tube Furnace</li>
-            </ol>
-          </nav>
-        </div> 
-      </div> 
-    </section>
-    <!-- /.page-title -->
-  
-
-  <section class="pb-80">
-   <div class="container">
-    <div class="row">
-      
-      
-      
-     <div class="col-sm-12 col-md-12 col-lg-8">
-      <div class="text-block mb-50">
- <h4 class="text-block-title">Overview</h4>
-<p class="mb-20">The TSU furnace is a versatile Universal Tube Furnace that can be configured in both horizontal and vertical positions. This flexibility makes it suitable for a range of applications, including sample firing, chemical vapor deposition (CVD), and quenching tests. Position the furnace horizontally or at an angle for growing electronic crystals used in the semiconductor industry, or rotate it vertically for sintering applications.</p>
-
-<p>Available in temperature ranges from 1200&deg;C to 1600&deg;C.</p>
- 
-
-        <img src="assets/images/products/multi-position-tube-furnace.webp" alt="Multi Position Tube Furnace" loading="lazy" />  
-       
-   
-      </div> 
-     
-     </div>
-     
-     
-     <div class="col-sm-12 col-md-12 col-lg-4">
-      <aside class="sidebar has-marign-right sticky-top mb-50">
-        <style>
-    .widget:last-child {
-    margin-bottom: 0;
-    display: block;
-    margin-top: 0px;
-    padding-top: 26px;
-    text-align: center;
-    padding-bottom:26px;
-}
-.sidebarul {
-list-style:none; margin:0px; padding:5px; line-height:36px; font-size:16px;font-weight:500; text-align:left;
-}
-
-
-/* Video Css */
-/* Elite Side Panel Video */
-.elite-video-panel {
-  width: 100%;
-  max-width: 100%;
-  margin: 0 auto;
-}
-
-.elite-video-wrapper {
-  position: relative;
-  width: 100%;
-  padding-bottom: 56.25%; /* 16:9 */
-  height: 0;
-  overflow: hidden;
-  border-radius: 8px;
-  background: #000;
-}
-
-.elite-video-wrapper iframe {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  border: 0;
-  display: block;
-}
-
-/* Tablet */
-@media (max-width: 991px) {
-  .elite-video-panel {
-    margin-top: 20px;
-  }
-}
-
-/* Mobile */
-@media (max-width: 576px) {
-  .elite-video-wrapper {
-    border-radius: 6px;
-  }
-}
-
-
-</style>
-
-<div class="widget widget-banner bg-overlay " style="background:#1c3867;"> 
-        <!--<div class="bg-img"><img src="assets/images/banners/4.webp" alt="background"></div> -->
-        <div class="widget-content  text-center">
-         <h4 class="widget-title">Our Team is here to answer all your questions.</h4>
-         
-         <a href="contactus" class="btn btn-white btn-white-style2 btn-block mb-30">
-          <span>Enquire Now</span>
-         <!-- <i class="icon-arrow-right"></i> -->
-         </a>
-         <a href="tel:+441858469834" class="phone-number d-flex align-items-center">
-          <i class="icon-phone mr-20"></i> <span>+44(0)1858 469834</span>
-         </a>
-        </div><!--/.widget-content -->
-       </div>
-
-<div class="widget widget-download">
-       <!--<h5 class="widget-title">Download Brochure</h5> 
-         
-        <a href="#" target="_blank" class="btn btn-primary btn-block">
-         <i class="icon-pdf-file btn-icon"></i>
-         <span class="btn-text">Download Datasheet</span>
-        </a>-->
-        
-   
- 
-
- 
-<h4 class="widget-title mb-20" style="color:#fe293d;">Downloads</h4>
- <ul class="sidebarul">
-<li><a href="https://elitefurnaces.com/datasheets/versatile-multi-position-tube-furnace-tsu-12-38-500.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">TSU12/38/500</span></a></li>
-<li><a href="https://elitefurnaces.com/datasheets/versatile-multi-position-tube-furnace-tsu-16-50-450.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">TSU16/50/450</span></a></li>
-</ul>
-
-      
-        
- </div>        
-        
-      </aside> 
-     </div>
-     </div> 
-    
-    <div class="row">
-    <div class="col-sm-12 col-md-12 col-lg-12">
-        
-       
-       
-      <div id="accordion" class="mb-70">
-        
-       <div class="accordion-item opened">
-        <div class="accordion-header" data-toggle="collapse" data-target="#collapse1">
-         <a class="accordion-title" href="#">Standard Features</a>
-        </div> 
-        <div id="collapse1" class="collapse show" data-parent="#accordion">
-         <div class="accordion-body">
+    'facts'       => [
+        'Maximum temperature' => '1200 or 1600&deg;C',
+        'Tube diameter'       => '38 or 50 mm',
+        'Heated length'       => '180 to 610 mm',
+    ],
+    'tables'      => [
+        [
+            'TSU12 and TSU16 Tube Furnace Specifications',
+            et_table(['Specification', 'TSU12/38/500', 'TSU16/50/450'], [
+            ['Maximum temperature', '1200&deg;C', '1600&deg;C'],
+            ['Maximum continuous temperature', '1150&deg;C', '1550&deg;C'],
+            ['Tube inside diameter', '38 mm, tube built in', '50 mm, work tube bought separately'],
+            ['Heated length', '500 mm', '450 mm'],
+            ['Other heated lengths in the range', '250 mm', '180 and 610 mm'],
+            ['Heating elements', 'Resistance wire', 'Silicon carbide rods'],
+            ['Thermocouple', 'Type N', 'Type R'],
+            ['Power', '1.7 kW', '5 kW average; ask us about peak load'],
+            ['Supply', '230 V, 1-phase', '400 V, 3-phase'],
+            ['Working angle', 'Any, from horizontal to vertical', 'Any, from horizontal to vertical'],
+            ['Datasheet', '<a href="https://elitefurnaces.com/datasheets/versatile-multi-position-tube-furnace-tsu-12-38-500.pdf" target="_blank" rel="noopener" aria-label="TSU12/38/500 datasheet, PDF">PDF</a>', '<a href="https://elitefurnaces.com/datasheets/versatile-multi-position-tube-furnace-tsu-16-50-450.pdf" target="_blank" rel="noopener" aria-label="TSU16/50/450 datasheet, PDF">PDF</a>'],
+            ['Quote', '<a href="contactus?product=TSU12%2F38%2F500">Get a quote</a>', '<a href="contactus?product=TSU16%2F50%2F450">Get a quote</a>'],
+        ]),
+        ],
+    ],
+    'sections'    => [
+        [
+            'Which Position for Which Job?',
+            '<p>The best position depends on how the sample must sit and how it goes in and out of the furnace.</p>'
+        . et_table(['Position', 'Typical work'], [
+            ['Horizontal or at an angle', 'Growing electronic crystals for semiconductor work'],
+            ['Vertical', 'Sintering'],
+            ['Set to suit the experiment', 'Sample firing, chemical vapour deposition (CVD), quenching tests'],
+        ])
+        . '<p>A solid stop holds the TSU furnace at the angle you set.</p>',
+            'Which one',
+        ],
+        [
+            'Multi Position, Multi Zone or Multi Tube?',
+            '<p>These three names sound alike but describe different furnaces.</p>
 <ul>
-<li>The furnace includes an elemental tube designed for use up to 1200&deg;C.</li>
-<li>The TSU is a vertical-mounted universal tube furnace with a separate control console.</li>
-<li>For temperatures above 1200&deg;C, a work tube is not included with the furnace and must be purchased separately as it is an essential accessory.</li>
-<li>A modified standard and specially designed tube furnace mounted on a pivoting mechanism allowing positioning of the furnace at any angle from horizontal to vertical with a solid stop mechanism.</li>
-<li>Furnace supplied with a special stand for use in both horizontal and vertical mode.</li>
-<li>Protective outer mesh covers for improved operator safety.</li>
-<li>For aggressive processes, a separate work tube is recommended to minimise the risk of contaminating the elemental work tube.</li>
-<li>High end microprocessor PID temperature controller to maintain the required temperature.</li>
+<li><strong>Multi position:</strong> one furnace that changes its angle. This is the TSU.</li>
+<li><strong>Multi zone:</strong> one tube heated in several zones along its length, to give a longer even temperature. See <a href="advanced-multi-zone-tube-furnaces">multi zone tube furnaces</a>.</li>
+<li><strong>Multi tube:</strong> one furnace that holds several tubes at once. See <a href="advanced-multi-tube-furnaces">multi tube furnaces</a>.</li>
 </ul>
-         </div> 
-        </div>
-       </div> 
-       
-       <div class="accordion-item opened">
-        <div class="accordion-header" data-toggle="collapse" data-target="#collapse2">
-         <a class="accordion-title" href="#">Options</a>
-        </div>
-        <div id="collapse2" class="collapse show" data-parent="#accordion">
-         <div class="accordion-body">
+<p>The TSU12 and TSU16 are single zone furnaces with one tube. If you only work in one position, a fixed model from our <a href="tube-furnaces">tube furnace range</a> may suit you better.</p>',
+            '',
+        ],
+        [
+            'Do You Need a Work Tube?',
+            '<p>The TSU12 can run without a separate work tube for simple work in air, but the TSU16 cannot.</p>
 <ul>
-<li> Additional Work tubes of various materials, lengths and diameters for use in the furnace.</li>
-<li> The work tubes are available for containment of atmosphere or protection against process contaminants.</li>
-<li> A variety of triple flange gas tight end seals for work tubes to allow processing under vacuum or gas atmospheres.</li>
-<li> The system can be equipped with an electrically driven rocking device for applications requiring constant motion of a loaded sample, with full guarding provided for the moving parts.</li>
-<li> Multi segment, multi program storage controllers.</li>
-<li> Over temperature protection controllers.</li>
+<li><strong>TSU12:</strong> the element is wound on a tube that is part of the furnace. Add a separate work tube for aggressive processes, so that they do not contaminate the element tube.</li>
+<li><strong>TSU16:</strong> the furnace is heated by rods around the tube, so a work tube is essential. It is not included, so order it with the furnace.</li>
 </ul>
-     </div>
-       </div>
-       </div> 
-       
-       
-       
-       <div class="accordion-item opened" style="display:none;">
-        <div class="accordion-header" data-toggle="collapse" data-target="#collapse3">
-         <a class="accordion-title" href="#">Technical Details</a>
-        </div>
-        <div id="collapse3" class="collapse show" data-parent="#accordion">
-         <div class="accordion-body">
-      <table cellspacing="0" cellpadding="5" class="table table-bordered table-responsive">
- 
-<tbody>  
- 
-  <tr>
-<td>Working range of sample heating</td>
-<td>200 to 600&deg;C</td>
-</tr>
-<tr>
-<td>Setting of temperature alarm</td>
-<td>500 to 600&deg;C</td>
-</tr>
-<tr>
-<td>Accuracy of temperature control</td>
-<td>&plusmn;1&deg;C / 10 min</td>
-</tr>
-<tr>
-<td>Power supply</td>
-<td>230 V, 50 Hz</td>
-</tr>
-<tr>
-<td>Measurement of pistons' shifts</td>
-<td>Contactless</td>
-</tr>
-<tr>
-<td>Manipulation with measuring tubes</td>
-<td>Fully automated</td>
-</tr>
-<tr>
-<td>Temperature gradient:</td>
-<td>Up to 10&deg;C /min</td>
-</tr>
-<tr>
-<td>Duration of one measuring cycle</td>
-<td>120 minutes</td>
-</tr>
-<tr>
-<td>Dimensions</td>
-<td>700 x 250 x 900 mm (with tubes up 1450 mm)</td>
-</tr>
+<p>A work tube also holds a vacuum or gas around the sample when it is fitted with gas-tight end seals. Our <a href="tube-furnaces-options-and-accessories">tube furnace accessories</a> page covers tubes and seals.</p>',
+            '',
+        ],
+        [
+            'Standard Features',
+            '<p>Every TSU multi position tube furnace has:</p>
+<ul>
+<li>a pivot that sets the furnace at any angle from horizontal to vertical</li>
+<li>a solid stop to hold that angle</li>
+<li>a stand for horizontal and vertical use</li>
+<li>a separate control console with a PID temperature controller</li>
+<li>mesh covers over the outside to help protect the operator</li>
+<li>low thermal mass insulation that saves energy</li>
+</ul>',
+            '',
+        ],
+        [
+            'Options',
+            '<ul>
+<li><strong>Work tubes:</strong> other materials, lengths and diameters.</li>
+<li><strong>End seals:</strong> triple flange gas-tight seals, for work under vacuum or gas.</li>
+<li><strong>Rocking device:</strong> an electric drive that keeps the sample moving, with full guards.</li>
+<li><strong>Radiation plugs:</strong> for the TSU16.</li>
+<li><strong>Over-temperature protection:</strong> a separate controller.</li>
+<li><strong>Programmable controllers:</strong> store several programs, each with several steps.</li>
+<li><strong>Stands and mounts:</strong> tripod stands, L-stands, wall brackets and adjustable stands.</li>
+</ul>
+<p>If none of these sizes fits, we also build <a href="precision-custom-tube-furnaces">custom tube furnaces</a>.</p>',
+            'Options',
+        ],
+    ],
+    'faq_heading' => 'FAQs &ndash; Multi Position Tube Furnaces',
+    'faqs'        => [
+        [
+            'What Is a Multi Position Tube Furnace?',
+            '<p>A multi position tube furnace is a tube furnace that can be used horizontally, vertically or at an angle. The heated body turns on a pivot, and a solid stop holds it at the angle you set. It suits laboratories that run different experiments and do not want to buy two furnaces.</p>',
+        ],
+        [
+            'What Temperature Can a Multi Position Tube Furnace Reach?',
+            '<p>Our TSU multi position tube furnaces reach 1200&deg;C or 1600&deg;C. The TSU12 has a continuous limit of 1150&deg;C, and the TSU16 has a continuous limit of 1550&deg;C. Use the continuous figure when you plan long runs.</p>',
+        ],
+        [
+            'Can It Run Under Vacuum or Gas?',
+            '<p>Yes, with a work tube and gas-tight end seals, which are both options. The work tube keeps the vacuum or gas around the sample. Tell us the gas or vacuum level you need, so that we can suggest the right tube material and seals.</p>',
+        ],
+        [
+            'Is a Work Tube Included?',
+            '<p>A separate work tube is not included with either model. The TSU12 has a built-in tube and can run without one for simple work in air. The TSU16 cannot run without a work tube, so order it at the same time as the furnace.</p>',
+        ],
+        [
+            'How Is It Different From a Standard Tube Furnace?',
+            '<p>A standard tube furnace is made for one position, either horizontal or vertical. A multi position tube furnace turns on a pivot and can be fixed at any angle between the two. The heating works in the same way.</p>',
+        ],
+        [
+            'Is Multi Position the Same as Multi Zone?',
+            '<p>No. Multi position means the furnace can change its angle. Multi zone means the tube is heated in several zones along its length, to give a longer even temperature. The TSU12 and TSU16 are single zone, multi position furnaces.</p>',
+        ],
+    ],
+    'send'        => ['Model or heated length', 'Maximum temperature', 'Work tube material', 'Atmosphere'],
+];
 
-
-
-  </tbody>
-</table>
-
-
-
-     </div>
-       </div>
-       </div>
-       
-       
-    <p style="background:#ffbebe; color:#000000; padding:5px; display:inline;"><b style="color: #e10019;">Note:</b> For all Multi-Position furnaces, Elite Thermal manufactures custom-built solutions. Please contact us with your specific requirements.</p>   
-       
-       
-      </div> 
-
-       
-     </div>
-    
-    </div>
-    
-     
-  
-   <div class="row mt-30"><div class="col-12 text-center"><p class="mb-0" style="font-size:16px;"><a href="vertical-tube-furnaces">See all vertical tube furnaces</a></p></div></div>
-   </div><!-- /.container -->
-  </section>
- 
- 
-  <section class="py-7 faq-section1">
-  <div class="container">
-    <div class="row">
-      <div class="col-lg-12">
-        <h2 class="fw-bold mb-4 faq-titles">FAQ's - Multi-Position Tube Furnaces</h2>
-        
- <div class="mb-4">
-  <h5 class="fw-bold faq-question">1. What is a multi-position tube furnace?</h5>
-  <p class="faq-answer">
-    A <a href="versatile-multi-position-tube-furnace" target="_blank">multi-position tube furnace</a> is a flexible thermal processing system designed to accommodate different orientations - horizontal, vertical, or angled - to suit various sample handling and research needs. This versatility makes it ideal for labs and R&amp;D facilities handling diverse applications.
-    
-  </p>
-</div>
-
-<div class="mb-4">
-  <h5 class="fw-bold faq-question">2. What are the benefits of a multi-position tube furnace?</h5>
-  <p class="faq-answer">
-    Multi-position tube furnaces provide:
-    <br>• Flexible sample orientation (horizontal/vertical/tilt)
-    <br>• Enhanced workflow efficiency for varying experiment types
-    <br>• Greater accessibility for loading and unloading samples
-    <br>
-    They are especially useful where process adaptability and ergonomic handling are important.
-  </p>
-</div>
-
-<div class="mb-4">
-  <h5 class="fw-bold faq-question">3. What temperature range can multi-position tube furnaces achieve?</h5>
-  <p class="faq-answer">
-    Elite Thermal’s multi-position tube furnaces are designed for high-temperature performance, typically supporting maximum temperatures from <a href="versatile-multi-position-tube-furnace" target="_blank">1100&deg;C up to 1600&deg;C</a>, depending on the model configuration.
-    
-  </p>
-</div>
-
-<div class="mb-4">
-  <h5 class="fw-bold faq-question">4. What applications are multi-position tube furnaces best for?</h5>
-  <p class="faq-answer">
-    Typical applications include:
-    <br>• Heat treatment in variable orientations
-    <br>• Material synthesis and sintering
-    <br>• Controlled atmosphere experiments
-    <br>• Thermal testing where sample access matters
-  </p>
-</div>
-
-<div class="mb-4">
-  <h5 class="fw-bold faq-question">5. Can multi-position tube furnaces operate under controlled atmospheres?</h5>
-  <p class="faq-answer">
-    Yes. Multi-position <a href="tube-furnaces" target="_blank">tube furnaces</a> can be supplied with optional gas flow systems or vacuum arrangements to enable processing under inert, reducing, or specialised atmospheres.
-     
-  </p>
-</div>
-
-<div class="mb-4">
-  <h5 class="fw-bold faq-question">6. How do multi-position tube furnaces differ from standard tube furnaces?</h5>
-  <p class="faq-answer">
-    Unlike traditional fixed-orientation furnaces, multi-position designs allow sample chambers to be adjusted or rotated. This flexibility improves sample handling and enables a wider range of application setups.
-  </p>
-</div>
-
-        
-      </div> 
-      </div> 
-   </div> 
-</section>
-         
- 
- 
-  
- 
- 
- 
-
-
-
-
-
-
-
- 
-
- <!-- ========================
-      Footer
-    ========================== -->
-    
-<?php require __DIR__ . '/includes/footer.php'; ?>
+require __DIR__ . '/includes/templates/product.php';

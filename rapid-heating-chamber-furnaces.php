@@ -1,559 +1,143 @@
 <?php
 $page = [
-    'title'               => 'Rapid Thermal Chamber Furnace | Lab Use | BCFR | Elite',
-    'description'         => 'Rapid Heating Chamber Furnaces BCFR12 & BCFR13 offer fast heating/cooling, low thermal mass insulation, and versatile controls for light to medium duty.',
-    'keywords'            => 'Rapid Heating Furnaces, Fast heating furnace, Muffle furnace, RAPID HEATING, RAPID HEATING CHAMBER FURNACE, BCFR12, BCFR13',
-    'image'               => 'https://elitefurnaces.com/assets/images/products/rapid-heating-chamber-furnaces.webp',
-    'og_title'            => 'Rapid Heating Chamber Furnaces - BCFR12 & BCFR13 | Elite Furnaces',
-    'og_description'      => 'The BCFR rapid heating chamber furnace is engineered for quick heating and cooling, making it perfect for light to medium-duty applications. Contact us with your specific requirements.',
-    'twitter_title'       => 'Rapid Heating Chamber Furnaces - BCFR12 & BCFR13 | Elite Furnaces',
-    'twitter_description' => 'The BCFR rapid heating chamber furnace is engineered for quick heating and cooling, making it perfect for light to medium-duty applications. Contact us with your specific requirements.',
+    'title'       => 'Rapid Heating Chamber Furnaces to 1300&deg;C | Elite Furnaces',
+    'description' => 'Rapid heating chamber furnaces for small, light loads. BCFR12 to 1200&deg;C and BCFR13 to 1300&deg;C in 5, 15 and 25 litres, with 8-program control. Get a quote.',
+    'keywords'    => 'Rapid Heating Furnaces, Fast heating furnace, Muffle furnace, RAPID HEATING, RAPID HEATING CHAMBER FURNACE, BCFR12, BCFR13',
+    'image'       => 'https://elitefurnaces.com/assets/images/products/rapid-heating-chamber-furnaces.webp',
 ];
-ob_start(); ?>
-<script type="application/ld+json">{
-    "@context": "https://schema.org",
-    "@type": "Product",
-    "name": "Rapid Heating Laboratory Chamber Furnaces",
-    "description": "Rapid heating Laboratory Chamber Furnaces engineered for fast temperature ramp-up, productivity improvement and advanced thermal processing.",
-    "image": [
-        "https://elitefurnaces.com/assets/images/products/rapid-heating-chamber-furnaces.webp"
+
+require_once __DIR__ . '/includes/templates/parts.php';
+
+$product = [
+    'code'        => 'BCFR12 and BCFR13',
+    'h1'          => 'Rapid Heating Chamber Furnaces BCFR12 and BCFR13',
+    'intro'       => '<p>A rapid heating chamber furnace is a laboratory box furnace built to heat and cool quickly. It has light insulation and open wire elements, so little of the heat goes into warming the furnace itself.</p>
+<p>These rapid heating chamber furnaces are manufactured and supplied by Elite Thermal Systems (Elite Furnaces), an ISO 9001:2015 certified UK furnace manufacturer. The BCFR12 reaches 1200&deg;C and the BCFR13 reaches 1300&deg;C. Both suit light and medium loads. They are not suitable for large samples with a high mass.</p>',
+    'image'       => 'assets/images/products/rapid-heating-chamber-furnaces.webp',
+    'crumbs'      => [
+        './'                           => 'Home',
+        'chamber-heating-solutions'    => 'Chamber Furnaces',
+        'laboratory-heating-solutions' => 'Laboratory Furnaces',
     ],
-    "url": "https://elitefurnaces.com/rapid-heating-chamber-furnaces",
-    "category": "Laboratory Chamber Furnaces",
-    "brand": {
-        "@type": "Brand",
-        "name": "Elite Thermal Systems Ltd"
-    },
-    "manufacturer": {
-        "@type": "Organization",
-        "name": "Elite Thermal Systems Ltd",
-        "url": "https://elitefurnaces.com/",
-        "telephone": "+44 (0)7955 405347",
-        "email": "contact@elitefurnaces.com",
-        "logo": "https://elitefurnaces.com/assets/images/logo/elitelogo.png",
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Units F1-F2 and F3, Welland Business Park, Valley Way",
-            "addressLocality": "Market Harborough",
-            "addressRegion": "Leicestershire",
-            "postalCode": "LE16 7PS",
-            "addressCountry": "GB"
-        },
-        "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "52.4825352",
-            "longitude": "-0.90331"
-        },
-        "openingHoursSpecification": [
-            {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": [
-                    "Monday",
-                    "Tuesday",
-                    "Wednesday",
-                    "Thursday",
-                    "Friday",
-                    "Saturday"
-                ],
-                "opens": "08:30",
-                "closes": "17:00"
-            }
-        ]
-    }
-}</script>
-<script type="application/ld+json">{
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-        {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://elitefurnaces.com"
-        },
-        {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Laboratory Chamber Furnaces",
-            "item": "https://elitefurnaces.com/laboratory-heating-solutions"
-        },
-        {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Rapid Heating Laboratory Chamber Furnaces",
-            "item": "https://elitefurnaces.com/rapid-heating-chamber-furnaces"
-        }
-    ]
-}</script>
-<!-- Product Schema End -->
-<?php
-$page['head'] = ob_get_clean();
-require __DIR__ . '/includes/header.php';
-?>
-<section class="page-title-layout2 page-title-light text-center pb-0 bg-overlay bg-parallax">
-      <div class="bg-img"><img src="assets/images/page-titles/10.webp" alt="Rapid Heating Chamber Furnace" /></div>
-      <div class="container">
-        <div class="row">
-          <div class="col-sm-12 col-md-12 col-lg-6 col-xl-6"> <!--  offset-xl-2 -->
-            <h1 class="pagetitle-heading">Rapid Heating Chamber Furnaces - BCFR12 & BCFR13</h1>
-             
-          </div> 
-          <div class="col-sm-12 col-md-12 col-lg-6 col-xl-6">
-            <h5>1200&deg;C - 1300&deg;C Maximum</h5>
-             
-          </div> 
-        </div> 
-      </div> 
-      <div class="breadcrumb-area">
-        <div class="container">
-          <nav>
-            <ol class="breadcrumb justify-content-center mb-0">
-              <li class="breadcrumb-item"><a href="./"><i class="icon-home"></i> <span>Home</span></a></li>
-              <li class="breadcrumb-item"><a href="https://elitefurnaces.com/laboratory-chamber-furnaces"><i class="icon-home"></i> <span>Laboratory Chamber Furnaces</span></a></li>
-              <li class="breadcrumb-item active" aria-current="page">Rapid Heating Chamber Furnaces - 1200&deg;C - 1300&deg;C Maximum</li>
-            </ol>
-          </nav>
-        </div> 
-      </div> 
-    </section>
-    <!-- /.page-title -->
-  
-
-  <section class="pb-80">
-   <div class="container">
-    <div class="row">
-      
-      
-      
-     <div class="col-sm-12 col-md-12 col-lg-8">
-      <div class="text-block mb-50">
-       <h4 class="text-block-title">Overview</h4>
- <p class="mb-20">BCFR12 and BCFR13 models have been developed for applications when rapid heating/cooling are required. This design is ideal for light/medium duty applications, but is not suitable for applications where the sample is large with a high mass.</p>
-       
-       
-        <img src="assets/images/products/rapid-heating-chamber-furnaces.webp" alt="Rapid Heating Chamber Furnaces" loading="lazy" />
-       
-      </div> 
-     
-     </div>
-     
-     
-     <div class="col-sm-12 col-md-12 col-lg-4">
-      <aside class="sidebar has-marign-right sticky-top mb-50">
-        <style>
-    .widget:last-child {
-    margin-bottom: 0;
-    display: block;
-    margin-top: 0px;
-    padding-top: 26px;
-    text-align: center;
-    padding-bottom:26px;
-}
-.sidebarul {
-list-style:none; margin:0px; padding:5px; line-height:36px; font-size:16px;font-weight:500; text-align:left;
-}
-
-
-/* Video Css */
-/* Elite Side Panel Video */
-.elite-video-panel {
-  width: 100%;
-  max-width: 100%;
-  margin: 0 auto;
-}
-
-.elite-video-wrapper {
-  position: relative;
-  width: 100%;
-  padding-bottom: 56.25%; /* 16:9 */
-  height: 0;
-  overflow: hidden;
-  border-radius: 8px;
-  background: #000;
-}
-
-.elite-video-wrapper iframe {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  border: 0;
-  display: block;
-}
-
-/* Tablet */
-@media (max-width: 991px) {
-  .elite-video-panel {
-    margin-top: 20px;
-  }
-}
-
-/* Mobile */
-@media (max-width: 576px) {
-  .elite-video-wrapper {
-    border-radius: 6px;
-  }
-}
-
-
-</style>
-
-<div class="widget widget-banner bg-overlay " style="background:#1c3867;"> 
-        <!--<div class="bg-img"><img src="assets/images/banners/4.webp" alt="background"></div> -->
-        <div class="widget-content  text-center">
-         <h4 class="widget-title">Our Team is here to answer all your questions.</h4>
-         
-         <a href="contactus" class="btn btn-white btn-white-style2 btn-block mb-30">
-          <span>Enquire Now</span>
-         <!-- <i class="icon-arrow-right"></i> -->
-         </a>
-         <a href="tel:+441858469834" class="phone-number d-flex align-items-center">
-          <i class="icon-phone mr-20"></i> <span>+44(0)1858 469834</span>
-         </a>
-        </div><!--/.widget-content -->
-       </div>
-
-<div class="widget widget-download">
-       <!--<h5 class="widget-title">Download Brochure</h5> 
-         
-        <a href="#" target="_blank" class="btn btn-primary btn-block">
-         <i class="icon-pdf-file btn-icon"></i>
-         <span class="btn-text">Download Datasheet</span>
-        </a>-->
-        
-   
- 
-
- 
- <h4 class="widget-title mb-20" style="color:#fe293d;">Downloads</h4>
- <ul class="sidebarul">
-<li><a href="https://elitefurnaces.com/datasheets/rapid-heating-chamber-furnaces-bcfr-12-5.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BCFR12/5</span></a></li>
-<li><a href="https://elitefurnaces.com/datasheets/rapid-heating-chamber-furnaces-bcfr-12-15.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BCFR12/15</span></a></li>
-<li><a href="https://elitefurnaces.com/datasheets/rapid-heating-chamber-furnaces-bcfr-12-25.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BCFR12/25</span></a></li>
-
-<li><a href="https://elitefurnaces.com/datasheets/rapid-heating-chamber-furnaces-bcfr-13-5.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BCFR13/5</span></a></li>
-<li><a href="https://elitefurnaces.com/datasheets/rapid-heating-chamber-furnaces-bcfr-13-15.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BCFR13/15</span></a></li>
-<li><a href="https://elitefurnaces.com/datasheets/rapid-heating-chamber-furnaces-bcfr-13-25.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BCFR13/25</span></a></li>
-</ul>
-      
-        
- </div>        
-        
-      </aside> 
-     </div>
-     </div> 
-    
-    <div class="row">
-    <div class="col-sm-12 col-md-12 col-lg-12">
-        
-       
-       
-      <div id="accordion" class="mb-70">
-        
-       <div class="accordion-item opened">
-        <div class="accordion-header" data-toggle="collapse" data-target="#collapse1">
-         <a class="accordion-title" href="#">Standard Features</a>
-        </div> 
-        <div id="collapse1" class="collapse show" data-parent="#accordion">
-         <div class="accordion-body">
+    'facts'       => [
+        'Maximum temperature'    => '1200 or 1300&deg;C',
+        'Continuous temperature' => '1100 or 1200&deg;C',
+        'Chamber capacity'       => '5 to 25 litres',
+    ],
+    'tables'      => [
+        [
+            'Rapid Heating Chamber Furnace Specifications',
+            '<p>The BCFR12 and BCFR13 differ in their temperature limits. At each capacity, the two models have the same case size, power and weight.</p>'
+        . et_table(['Specification', 'BCFR12', 'BCFR13'], [
+            ['Maximum temperature', '1200&deg;C', '1300&deg;C'],
+            ['Maximum continuous temperature', '1100&deg;C', '1200&deg;C'],
+            ['Capacities', '5, 15 and 25 litres', '5, 15 and 25 litres'],
+            ['Thermocouple', 'Type R', 'Type R'],
+            ['Datasheet', '&ndash;', '&ndash;'],
+            ['Quote', '<a href="contactus?product=BCFR12">Get a quote</a>', '<a href="contactus?product=BCFR13">Get a quote</a>'],
+        ]),
+        ],
+        [
+            'Models and sizes',
+            ['Chamber<br>(H x W x D, mm)', 'Outside<br>(H x W x D, mm)', 'Maximum power', 'Supply', 'Weight'],
+            [
+                ['BCFR12/5', 'https://elitefurnaces.com/datasheets/rapid-heating-chamber-furnaces-bcfr-12-5.pdf', '150 &times; 150 &times; 255', '680 &times; 535 &times; 520', '2.75 kW', '230 V, 1-phase', '45 kg'],
+                ['BCFR12/15', 'https://elitefurnaces.com/datasheets/rapid-heating-chamber-furnaces-bcfr-12-15.pdf', '230 &times; 230 &times; 300', '730 &times; 585 &times; 645', '5.0 kW', '230 V, 1-phase', '58 kg'],
+                ['BCFR12/25', 'https://elitefurnaces.com/datasheets/rapid-heating-chamber-furnaces-bcfr-12-25.pdf', '250 &times; 250 &times; 400', '780 &times; 635 &times; 695', '9.0 kW', '400 V, 3-phase', '72 kg'],
+                ['BCFR13/5', 'https://elitefurnaces.com/datasheets/rapid-heating-chamber-furnaces-bcfr-13-5.pdf', 'On request', '680 &times; 535 &times; 520', '2.75 kW', '230 V, 1-phase', '45 kg'],
+                ['BCFR13/15', 'https://elitefurnaces.com/datasheets/rapid-heating-chamber-furnaces-bcfr-13-15.pdf', '230 &times; 230 &times; 300', '730 &times; 585 &times; 645', '5.0 kW', '230 V, 1-phase', '58 kg'],
+                ['BCFR13/25', 'https://elitefurnaces.com/datasheets/rapid-heating-chamber-furnaces-bcfr-13-25.pdf', '250 &times; 250 &times; 400', '780 &times; 635 &times; 695', '9.0 kW', '400 V, 3-phase', '72 kg'],
+            ],
+        ],
+    ],
+    'note'        => '<p>Outside sizes are indicative.</p>',
+    'sections'    => [
+        [
+            'How Does a Rapid Heating Chamber Furnace Heat So Quickly?',
+            '<p>A rapid heating chamber furnace heats quickly because its walls hold little heat and its elements face the load directly.</p>
 <ul>
-<li> Heating is by free radiating wire elements located on 2 sides and roof of the chamber.</li>
-<li> Low thermal mass insulation permits rapid heating and cooling.</li>
-<li> Insulated door opens upwards and outwards keeping the hot face away from the operator</li>
-<li> Outer case manufactured from standard steel sheet finished with a tough yet attractive blue epoxy powder paint.</li>
-<li> Rapid thermal response from free radiating coiled wire elements.</li>
-<li> Type 'R' thermocouple</li>
-<li> Vertically lifting door keeps the hot surface away from the user.</li>
-<li> Positive break door safety switch that isolates heating elements from power supply when door is open</li>
-<li> Chimney is fitted as standard on this model.</li>
-<li> These furnaces are equipped with an Elite controller, which includes 8 programs, each with 8 segments as standard. In addition, furnaces with Eurotherm controllers are also available. </li>
+<li><strong>Low thermal mass insulation.</strong> Light insulation takes less energy to warm than heavy brick. It also has less heat to give up when the cycle ends, so the chamber cools faster.</li>
+<li><strong>Open elements on three faces.</strong> Coiled wire elements sit on two sides and the roof of the chamber. They radiate heat straight to the load.</li>
 </ul>
-         </div> 
-        </div>
-       </div> 
-       
-       <div class="accordion-item opened">
-        <div class="accordion-header" data-toggle="collapse" data-target="#collapse2">
-         <a class="accordion-title" href="#">Options</a>
-        </div>
-        <div id="collapse2" class="collapse show" data-parent="#accordion">
-         <div class="accordion-body">
+<p>Heat-up time still depends on the load. A heavy sample takes longer to heat right through, even in a fast furnace.</p>',
+            'How it works',
+        ],
+        [
+            'BCFR12 or BCFR13?',
+            '<p>Check two figures: the highest temperature you need, and the temperature you hold for long periods. The BCFR12 has a maximum of 1200&deg;C and runs continuously at up to 1100&deg;C. The BCFR13 has a maximum of 1300&deg;C and runs continuously at up to 1200&deg;C. If you hold samples between 1100 and 1200&deg;C, choose the BCFR13.</p>',
+            '',
+        ],
+        [
+            'When Should You Choose a Different Furnace?',
+            '<p>Choose a different furnace if your load is heavy, your work is simple, or you need more than 1300&deg;C.</p>'
+        . et_table(['Your need', 'Furnace to choose'], [
+            ['Light, general firing up to 1100&deg;C', '<a href="economy-chamber-furnaces">Economy chamber furnace BCF11</a>'],
+            ['General heat treatment up to 1200 or 1300&deg;C', '<a href="general-purpose-chamber-furnaces-bcf">General purpose BCF12 and BCF13</a>'],
+            ['Heavier loads up to 1200&deg;C', '<a href="chamber-furnaces-with-embedded-slab-heating-elements">Chamber furnaces with slab heating elements</a>'],
+            ['Work at 1400 to 1600&deg;C', '<a href="high-temperature-chamber-furnaces">High temperature chamber furnaces</a>'],
+        ])
+        . '<p>You can also compare all <a href="laboratory-heating-solutions">laboratory chamber furnaces</a> or the full <a href="chamber-heating-solutions">chamber furnace range</a>.</p>',
+            '',
+        ],
+        [
+            'Standard Features',
+            '<p>Every BCFR rapid heating furnace has:</p>
 <ul>
-<li> Other multi-segment, multi-program storage controllers are available as an option.</li> 
-<li> Powered exhaust &amp; Chimney / Chimney with fan.</li> 
-<li> Temperature Indicator, Overtemperature protection system.</li> 
-<li> Gas Inlet, Flowmeter.</li> 
-<li> Time Switch.</li> 
-<li> Ceramic Liners.</li> 
-<li> Access/ Viewing Port.</li> 
-<li> Communications Software (I-Tools).</li> 
-</ul>
+<li>open wire elements on two sides and the roof</li>
+<li>low thermal mass insulation for fast heating and cooling</li>
+<li>an insulated door that opens upwards and outwards, with its hot face away from the operator</li>
+<li>a safety switch that cuts power to the elements when the door is opened</li>
+<li>an Elite controller that stores 8 programs, each with 8 segments</li>
+<li>a chimney</li>
+<li>a steel case with a blue epoxy powder finish</li>
+</ul>',
+            '',
+        ],
+        [
+            'Options',
+            '<ul>
+<li><strong>Over-temperature protection:</strong> a separate system that guards the furnace and the load.</li>
+<li><strong>Timer:</strong> a 7-day, 24-hour timer.</li>
+<li><strong>Controllers:</strong> Eurotherm controllers, or others that store more programs.</li>
+<li><strong>Fume removal:</strong> a powered exhaust, or a chimney with a fan.</li>
+<li><strong>Gas:</strong> a gas inlet and a flowmeter.</li>
+<li><strong>Chamber:</strong> ceramic liners, or an access or viewing port.</li>
+<li><strong>Monitoring:</strong> a temperature indicator and i-Tools software.</li>
+<li><strong>Other sizes:</strong> larger chambers are made to order. See <a href="custom-chamber-furnaces">custom chamber furnaces</a>.</li>
+</ul>',
+            'Options',
+        ],
+    ],
+    'faq_heading' => 'FAQs &ndash; Rapid Heating Chamber Furnaces',
+    'faqs'        => [
+        [
+            'What Is a Rapid Heating Chamber Furnace?',
+            '<p>A rapid heating chamber furnace is a box furnace made for fast heating and cooling cycles. Its light insulation stores little heat, and its wire elements face the load. Our BCFR12 and BCFR13 models do this at up to 1200 and 1300&deg;C, with chambers from 5 to 25 litres.</p>',
+        ],
+        [
+            'What Is the Difference Between the BCFR12 and BCFR13?',
+            '<p>The BCFR12 has a maximum of 1200&deg;C and a continuous limit of 1100&deg;C. The BCFR13 has a maximum of 1300&deg;C and a continuous limit of 1200&deg;C. Both come in 5, 15 and 25 litre sizes, with the same power and outside size for each capacity.</p>',
+        ],
+        [
+            'Can It Take a Heavy Load?',
+            '<p>No. The BCFR12 and BCFR13 are made for light and medium loads. They are not suitable for a large sample with a high mass. For heavier loads up to 1200&deg;C, look at our chamber furnaces with slab heating elements, or send us the weight for advice.</p>',
+        ],
+        [
+            'Which Sizes Need a Three-Phase Supply?',
+            '<p>The 25 litre models need a three-phase supply. The BCFR12/25 and BCFR13/25 use 9.0 kW at 400 V. The 5 and 15 litre models run on 230 V, single-phase. The 15 litre models use 5.0 kW, which is about 22 A, so they need more than a 13 A plug.</p>',
+        ],
+        [
+            'Does the Furnace Also Cool Quickly?',
+            '<p>Yes. The BCFR furnaces are designed for fast cooling as well as fast heating. The insulation has a low thermal mass, so it stores less heat to lose when the cycle ends. How long cooling takes depends on the load and the starting temperature.</p>',
+        ],
+    ],
+    'send'        => ['Model or chamber size', 'Maximum temperature', 'What you will heat', 'Atmosphere'],
+    'related'     => [
+        ['air-re-circulating-furnace-750-c-maximum', 'assets/images/products/air-re-circulating-furnaces.webp', 'Air re-circulating furnace, 750&deg;C', ''],
+        ['high-temperature-chamber-furnaces-1700-c-to-1800-c-maximum', 'assets/images/products/high-temperature-chamber-furnaces-1700-c-to-1800-c-maximum.webp', 'Chamber furnaces to 1800&deg;C', ''],
+        ['top-loading-chamber-furnaces', 'assets/images/products/top-loading-chamber-furnaces.webp', 'Top loading furnaces', ''],
+        ['bottom-loading-chamber-furnaces', 'assets/images/products/bottom-loading-chamber-furnaces.webp', 'Bottom loading furnaces', ''],
+    ],
+];
 
-     </div>
-       </div>
-       </div> 
-       
-       
-       
-       <div class="accordion-item opened">
-        <div class="accordion-header" data-toggle="collapse" data-target="#collapse3">
-         <a class="accordion-title" href="#">Technical Details</a>
-        </div>
-        <div id="collapse3" class="collapse show" data-parent="#accordion">
-         <div class="accordion-body">
-         
-         <h5 class="mt-20 mb-20">BCFR12</h5>
-         
-<table cellspacing="0" cellpadding="5" class="table table-bordered table-responsive">
-<thead>
-<tr>
- <td><strong>Model</strong></td>
- <td><strong>Max Temp (&deg;C)</strong></td>
- <td><strong>Max Cont (&deg;C)</strong></td>
- <td><strong>Internal Chamber<br/>Dimensions (mm)<br/>HxWxD</strong></td>
- <td><strong>External Case<br/>Dimensions (mm)<br/>HxWxD</strong></td>
- <td><strong>Chamber <br/>Capacity<br/> (Litres)</strong></td>
- <td><strong>Max<br/> Power<br/> (kW)</strong></td>
- <td><strong>Volts</strong></td>
- <td><strong>Phase</strong></td>
- <td><strong>Net Wt. (kg)</strong></td>
-  </tr>
-  </thead>
-<tbody>  
-  <tr>
-    <td>BCFR12/5</td>
-    <td>1200</td>
-    <td>1100</td>
-    <td>150x150x255</td>
-    <td>680x535x520</td>
-    <td>5</td>
-    <td>2.75</td>
-    <td>230</td>
-    <td>1</td>
-    <td>45</td>
-  </tr>
-  <tr>
-    <td>BCFR12/15</td>
-    <td>1200</td>
-    <td>1100</td>
-    <td>230x230x300</td>
-    <td>730x585x645</td>
-    <td>15</td>
-    <td>5.0</td>
-    <td>230</td>
-    <td>1</td>
-    <td>58</td>
-  </tr>
-  <tr>
-    <td>BCFR12/25</td>
-    <td>1200</td>
-    <td>1100</td>
-    <td>250x250x400</td>
-    <td>780x635x695</td>
-    <td>25</td>
-    <td>9.0</td>
-    <td>400</td>
-    <td>3</td>
-    <td>72</td>
-  </tr>
-  </tbody>
-</table>
-<p style="background:#ffbebe; color:#000000; padding:5px; display:inline;"><b style="color: #e10019;">Custom Designed</b> For all Chamber furnaces, Elite Thermal manufactures custom-built furnaces. Please contact us with your requirement.</p>
-<h5 class="mt-40 mb-20">BCFR13</h5>
-
-<table cellspacing="0" cellpadding="5" class="table table-bordered table-responsive">
-<thead>
-<tr>
- <td><strong>Model</strong></td>
- <td><strong>Max Temp (&deg;C)</strong></td>
- <td><strong>Max Cont (&deg;C)</strong></td>
- <td><strong>Internal Chamber<br/>Dimensions (mm)<br/>HxWxD</strong></td>
- <td><strong>External Case<br/>Dimensions (mm)<br/>HxWxD</strong></td>
- <td><strong>Chamber <br/>Capacity<br/> (Litres)</strong></td>
- <td><strong>Max<br/> Power<br/> (kW)</strong></td>
- <td><strong>Volts</strong></td>
- <td><strong>Phase</strong></td>
- <td><strong>Net Wt. (kg)</strong></td>
-  </tr>
-  </thead>
-<tbody>  
-  <tr>
-    <td>BCFR13/5</td>
-    <td>1300</td>
-    <td>1200</td>
-    <td>150x150x150</td>
-    <td>680x535x520</td>
-    <td>5</td>
-    <td>2.75</td>
-    <td>230</td>
-    <td>1</td>
-    <td>45</td>
-  </tr>
-  <tr>
-    <td>BCFR13/15</td>
-    <td>1300</td>
-    <td>1200</td>
-    <td>230x230x300</td>
-    <td>730x585x645</td>
-    <td>15</td>
-    <td>5.0</td>
-    <td>230</td>
-    <td>1</td>
-    <td>58</td>
-  </tr>
-  <tr>
-    <td>BCFR13/25</td>
-    <td>1300</td>
-    <td>1200</td>
-    <td>250x250x400</td>
-    <td>780x635x695</td>
-    <td>25</td>
-    <td>9.0</td>
-    <td>400</td>
-    <td>3</td>
-    <td>72</td>
-  </tr>
-  </tbody>
-</table>
-<p style="background:#ffbebe; color:#000000; padding:5px; display:inline;"><b style="color: #e10019;">Custom Designed</b> For all Chamber furnaces, Elite Thermal manufactures custom-built furnaces. Please contact us with your requirement.</p>
-     </div>
-       </div>
-       </div>
-       
-       
-       
-       
-       
-      </div> 
-
-       
-     </div>
-    
-    </div>
-    
-      <h6 class="related-products-title text-center-xs mb-25">Related Products</h6>
-       
-       <div class="row">
-     <div class="col-12">
-      <div class="slick-carousel mb-70"
-       data-slick='{"slidesToShow": 3, "slidesToScroll": 1, "autoplay": true, "arrows": true, "dots": false, "responsive": [ {"breakpoint": 992, "settings": {"slidesToShow": 2}}, {"breakpoint": 767, "settings": {"slidesToShow": 1}}, {"breakpoint": 480, "settings": {"slidesToShow": 1}}]}'>
-       
-              <div class="col-sm-6 col-md-6 col-lg-3">
-        <div class="product-item">
-         <div class="product-img">
-          <a href="air-re-circulating-furnace-750-c-maximum"><img src="assets/images/products/air-re-circulating-furnaces.webp" alt="Air Re-circulating Furnaces" loading="lazy" /></a>
-           
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="air-re-circulating-furnace-750-c-maximum">Air Re-circulating Furnaces</a></h4>
-           
-         </div> 
-        </div> 
-       </div>
-                      <div class="col-sm-6 col-md-6 col-lg-3">
-        <div class="product-item">
-         <div class="product-img">
-         <a href="economy-chamber-furnaces"><img src="assets/images/products/economy-chamber-furnaces.webp" alt="Economy Chamber Furnaces" loading="lazy" /></a>
-           
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="economy-chamber-furnaces">Economy Chamber Furnaces</a></h4>
-           
-         </div> 
-        </div> 
-       </div>
-                            <div class="col-sm-6 col-md-6 col-lg-3">
-        <div class="product-item">
-         <div class="product-img">
-        <a href="chamber-furnaces-with-embedded-slab-heating-elements"><img src="assets/images/products/general-purpose-chamber-furnaces.webp" alt="General Purpose Chamber Furnaces" /></a>
-           
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="chamber-furnaces-with-embedded-slab-heating-elements">General Purpose Chamber Furnaces</a></h4>
-           
-         </div> 
-        </div> 
-       </div>
-                     <div class="col-sm-6 col-md-6 col-lg-3">
-        <div class="product-item">
-         <div class="product-img">
-         <a href="high-temperature-chamber-furnaces"><img src="assets/images/products/high-temperature-chamber-furnaces.webp" alt="High Temperature Chamber Furnaces" /></a>
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="high-temperature-chamber-furnaces">High Temperature Chamber Furnaces</a></h4>
-           
-         </div> 
-        </div> 
-       </div>
-               
-                <div class="col-sm-6 col-md-6 col-lg-3">
-        <div class="product-item">
-         <div class="product-img">
-         <a href="high-temperature-chamber-furnaces-1700-c-to-1800-c-maximum"><img src="assets/images/products/high-temperature-chamber-furnaces-1700-c-to-1800-c-maximum.webp" alt="High Temperature Chamber Furnaces" /></a>
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="high-temperature-chamber-furnaces-1700-c-to-1800-c-maximum">High Temperature Chamber Furnaces</a></h4>
-           
-         </div> 
-        </div> 
-       </div>
-           
-              <div class="col-sm-6 col-md-6 col-lg-6">
-        <div class="product-item">
-         <div class="product-img">
-          <a href="top-loading-chamber-furnaces"><img src="assets/images/products/top-loading-chamber-furnaces.webp" alt="Top Loading Chamber Furnaces" loading="lazy" /></a>
-           
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="top-loading-chamber-furnaces">Top Loading Chamber Furnaces</a></h4>
-           
-         </div> 
-        </div> 
-       </div>
-                     <div class="col-sm-6 col-md-6 col-lg-6">
-        <div class="product-item">
-         <div class="product-img">
-          <a href="bottom-loading-chamber-furnaces"><img src="assets/images/products/bottom-loading-chamber-furnaces.webp" alt="Bottom Loading Chamber Furnaces" loading="lazy" /></a>
-           
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="bottom-loading-chamber-furnaces">Bottom Loading Chamber Furnaces</a></h4>
-           
-         </div> 
-        </div> 
-       </div>
-            
-       
-       
-       
-      
-      </div><!-- /.carousel -->
-     </div><!-- /.col-12 -->
-    </div>    
-  
-   </div><!-- /.container -->
-  </section>
- 
- 
- 
- 
- 
-  
- 
- 
- 
-
-
-
-
-
-
-
- 
-
- <!-- ========================
-      Footer
-    ========================== -->
-    
-<?php require __DIR__ . '/includes/footer.php'; ?>
+require __DIR__ . '/includes/templates/product.php';

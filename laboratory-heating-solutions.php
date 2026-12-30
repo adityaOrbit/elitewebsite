@@ -1,479 +1,207 @@
 <?php
 $page = [
-    'title'       => 'Laboratory Chamber Furnaces 750&ndash;1800&deg;C | Elite Furnaces',
-    'description' => 'UK-made laboratory chamber furnaces, 750&ndash;1800&deg;C, 4&ndash;125 litres, front, top or bottom loading. ISO 9001. Supplied worldwide. Quote in 24 hours.',
+    'title'       => 'Laboratory Furnaces UK 750&ndash;1800&deg;C | Elite Furnaces',
+    'description' => 'UK laboratory furnace manufacturer. Chamber furnaces 750&ndash;1800&deg;C, 4&ndash;125 litres, with front, top or bottom loading. ISO 9001:2015. Supplied worldwide.',
     'keywords'    => 'Laboratory chamber furnaces, Laboratory chamber furnaces, box furnace, heating furnace, furnace price, industrial furnace, new furnace cost, electric furnace, gas furnace, best furnace, gas furnace prices, gas furnace for sale, high efficiency furnace, furnace service, gas furnace service, buy furnace, floor furnace, gas furnace service near me, best gas furnace, furnace costs, types of furnace, heat treat furnace for sale, heating elements, cleaning furnace, gas furnace for sale near me, buy furnace online, small furnace, used furnace, gas furnace installation, 1800 furnace, furnace price range, heating furnace price, industrial furnaces, best high efficiency furnace, furnace purchase and installation, furnace manufacturers, muffle furnace specifications, top rated furnaces, cheap furnace for sale, industrial heating elements, used furnaces for sale near me, most efficient furnace, used gas furnace for sale near me, furnace estimate, high temperature furnace price, Scientific furnace solutions, Industrial chamber furnaces',
-    'image'       => 'https://elitefurnaces.com/assets/images/products/laboratory-heating-solutions.webp',
+    'image'       => 'https://elitefurnaces.com/assets/images/products/high-temperature-chamber-furnaces.webp',
 ];
-ob_start(); ?>
-<script type="application/ld+json">{
-    "@context": "https://schema.org",
-    "@type": "CollectionPage",
-    "name": "Laboratory Chamber Furnaces 750\u20131800\u00b0C | Elite Furnaces",
-    "description": "UK-made laboratory chamber furnaces, 750\u20131800\u00b0C, 4\u2013125 litres, front, top or bottom loading. ISO 9001. Supplied worldwide. Quote in 24 hours.",
-    "url": "https://elitefurnaces.com/laboratory-heating-solutions",
-    "image": "https://elitefurnaces.com/assets/images/products/laboratory-heating-solutions.webp",
-    "publisher": {
-        "@type": "Organization",
-        "name": "Elite Thermal Systems Ltd",
-        "url": "https://elitefurnaces.com/",
-        "logo": "https://elitefurnaces.com/assets/images/logo/elitelogo.png"
-    },
-    "mainEntity": {
-        "@type": "ItemList",
-        "numberOfItems": 9,
-        "itemListElement": [
-            {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "Air Re-circulating Furnaces",
-                "url": "https://elitefurnaces.com/air-re-circulating-furnace-750-c-maximum"
-            },
-            {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "Economy Chamber Furnaces",
-                "url": "https://elitefurnaces.com/economy-chamber-furnaces"
-            },
-            {
-                "@type": "ListItem",
-                "position": 3,
-                "name": "General Purpose Chamber Furnaces",
-                "url": "https://elitefurnaces.com/general-purpose-chamber-furnaces-bcf"
-            },
-            {
-                "@type": "ListItem",
-                "position": 4,
-                "name": "Rapid Heating Chamber Furnaces",
-                "url": "https://elitefurnaces.com/rapid-heating-chamber-furnaces"
-            },
-            {
-                "@type": "ListItem",
-                "position": 5,
-                "name": "Chamber Furnaces with Slab Heating Elements",
-                "url": "https://elitefurnaces.com/chamber-furnaces-with-embedded-slab-heating-elements"
-            },
-            {
-                "@type": "ListItem",
-                "position": 6,
-                "name": "High Temperature Chamber Furnaces (1400\u20131600\u00b0C)",
-                "url": "https://elitefurnaces.com/high-temperature-chamber-furnaces"
-            },
-            {
-                "@type": "ListItem",
-                "position": 7,
-                "name": "1700\u20131800\u00b0C Chamber Furnaces",
-                "url": "https://elitefurnaces.com/high-temperature-chamber-furnaces-1700-c-to-1800-c-maximum"
-            },
-            {
-                "@type": "ListItem",
-                "position": 8,
-                "name": "Top Loading Chamber Furnaces",
-                "url": "https://elitefurnaces.com/top-loading-chamber-furnaces"
-            },
-            {
-                "@type": "ListItem",
-                "position": 9,
-                "name": "Bottom Loading Chamber Furnaces",
-                "url": "https://elitefurnaces.com/bottom-loading-chamber-furnaces"
-            }
-        ]
-    }
-}</script>
-<script type="application/ld+json">{
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-        {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://elitefurnaces.com"
-        },
-        {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Chamber Furnaces",
-            "item": "https://elitefurnaces.com/chamber-heating-solutions"
-        },
-        {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Laboratory Chamber Furnaces",
-            "item": "https://elitefurnaces.com/laboratory-heating-solutions"
-        }
-    ]
-}</script>
-<!-- CollectionPage Schema End -->
-<link rel="stylesheet" href="assets/css/faqs.css">
-<?php
-$page['head'] = ob_get_clean();
-require __DIR__ . '/includes/header.php';
-?>
-    <!-- ========================
-       page title 
-    =========================== -->
-    <section class="page-title-layout2 page-title-light text-center pb-0 bg-overlay bg-parallax">
-      <div class="bg-img"><img src="assets/images/page-titles/10.webp" alt="background"></div>
-      <div class="container">
-        <div class="row">
-          <div class="col-sm-12 col-md-12 col-lg-12 col-xl-8 offset-xl-2">
-            <h1 class="pagetitle-heading">Laboratory Chamber Furnaces up to 1800&deg;C</h1>
-             
-          </div><!-- /.col-xl-6 -->
-        </div><!-- /.row -->
-      </div><!-- /.container -->
-      <div class="breadcrumb-area">
-        <div class="container">
-          <nav>
-            <ol class="breadcrumb justify-content-center mb-0">
-              <li class="breadcrumb-item">
-                <a href="./"><i class="icon-home"></i> <span>Home</span></a>
-              </li>
-              <li class="breadcrumb-item">
-                <a href="chamber-heating-solutions"><i class="icon-home"></i> <span>Chamber Furnaces</span></a>
-              </li>
-              <li class="breadcrumb-item active" aria-current="page">Laboratory Chamber Furnaces</li>
-            </ol>
-          </nav>
-        </div><!-- /.container -->
-      </div><!-- /.breadcrumb-area -->
-    </section><!-- /.page-title -->
 
-    <!-- ========================
-        Services Layout 1
-    =========================== -->
-    <section class="services-layout1">
-      <div class="container">
-        <div class="row">
-          <div class="col-sm-12 col-md-12 col-lg-12 text-center">
-            <p class="mb-30" style="font-size:17px;">A laboratory chamber furnace heats samples in an insulated chamber to a controlled temperature. Labs use one to ash, anneal, sinter, calcine or heat-treat materials and to prepare samples for analysis. The right model comes down to three things: maximum temperature, chamber size and how it loads. Laboratory chamber furnaces from Elite Thermal (Elite Furnaces) have maximum temperatures from 750&deg;C to 1800&deg;C, with chambers from 4 to 125 litres.</p>
-            <p class="mb-30" style="font-size:17px;">Front-loading benchtop models handle most laboratory heat treatment, ashing and sample preparation. Top-loading and bottom-loading furnaces take heavy loads and crucibles. Wire elements reach 1300&deg;C, silicon carbide 1600&deg;C and molybdenum disilicide 1800&deg;C. Each furnace has a programmable PID controller, so a lab can set heating ramps and hold times.</p>
-            <p class="mb-30" style="font-size:17px;">Each one is made in the UK under an ISO 9001:2015 quality system and supplied to laboratories in the UK and worldwide. For production-scale work, see the full range of <a href="chamber-heating-solutions">chamber furnaces</a>.</p>
-          </div>
-        </div>
+require_once __DIR__ . '/includes/templates/parts.php';
 
-        <!-- Laboratory Chamber Furnace Range -->
-        <div class="row mt-50">
-          <div class="col-12">
-            <h2 class="fw-bold mb-4 faq-titles">Laboratory Chamber Furnace Range</h2>
-          </div>
-        </div>
+$category = [
+    'name'          => 'Laboratory Furnaces',
+    'h1'            => 'Laboratory Chamber Furnaces up to 1800&deg;C',
+    'intro'         => '<p>A laboratory furnace heats samples in an insulated chamber to a controlled temperature. Laboratories use a laboratory chamber furnace, or laboratory heat chamber, to ash, calcine, anneal, sinter or heat-treat materials and to prepare samples for analysis.</p>
+<p>Elite Thermal Systems (Elite Furnaces) builds nine standard ranges of laboratory chamber furnaces with maximum temperatures from 750&deg;C to 1800&deg;C. They have chambers from 4 to 125 litres, and front, top or bottom loading. Elite Thermal&rsquo;s laboratory furnace customers include Cranfield University, Sheffield Hallam University and the National Physical Laboratory.</p>',
+    'image'         => 'assets/images/products/high-temperature-chamber-furnaces.webp',
+    'crumbs'        => [
+        './'                        => 'Home',
+        'chamber-heating-solutions' => 'Chamber Furnaces',
+    ],
+    'facts'         => [
+        'Maximum temperature' => '750 to 1800&deg;C',
+        'Chamber capacity'    => '4 to 125 litres',
+        'Standard ranges'     => 'Nine',
+    ],
+    'range_heading' => 'Laboratory Furnace Range',
+    'cards'         => [
+        [
+            'air-re-circulating-furnace-750-c-maximum',
+            'assets/images/products/air-re-circulating-furnaces.webp',
+            'Air Re-circulating Furnaces',
+            'BAF7 &#183; 750&deg;C &#183; 15&ndash;45 L',
+            [
+                'Maximum temperature'    => '750&deg;C',
+                'Continuous temperature' => '700&deg;C',
+                'Chamber capacity'       => '15 to 45 litres',
+            ],
+        ],
+        [
+            'economy-chamber-furnaces',
+            'assets/images/products/economy-chamber-furnaces.webp',
+            'Economy Chamber Furnaces',
+            'BCF11 &#183; 1100&deg;C &#183; 5 &amp; 8 L',
+            [
+                'Maximum temperature'    => '1100&deg;C',
+                'Continuous temperature' => '1050&deg;C',
+                'Chamber capacity'       => '5 or 8 litres',
+            ],
+        ],
+        [
+            'general-purpose-chamber-furnaces-bcf',
+            'assets/images/products/general-purpose-chamber-furnaces-1200-c-to-1300-c-maximum.webp',
+            'General Purpose Chamber Furnaces',
+            'BCF12, BCF13 &#183; 1200&ndash;1300&deg;C &#183; 5&ndash;45 L',
+            [
+                'Maximum temperature'    => '1200 to 1300&deg;C',
+                'Continuous temperature' => '1150 to 1250&deg;C',
+                'Chamber capacity'       => '5 to 45 litres',
+            ],
+        ],
+        [
+            'rapid-heating-chamber-furnaces',
+            'assets/images/products/rapid-heating-chamber-furnaces.webp',
+            'Rapid Heating Chamber Furnaces',
+            'BCFR &#183; 1200&ndash;1300&deg;C &#183; 5&ndash;25 L',
+            [
+                'Maximum temperature'    => '1200 or 1300&deg;C',
+                'Continuous temperature' => '1100 or 1200&deg;C',
+                'Chamber capacity'       => '5 to 25 litres',
+            ],
+        ],
+        [
+            'chamber-furnaces-with-embedded-slab-heating-elements',
+            'assets/images/products/general-purpose-chamber-furnaces.webp',
+            'Chamber Furnaces with Slab Heating Elements',
+            'BSF &#183; 1200&deg;C &#183; 4&ndash;45 L',
+            [
+                'Maximum temperature'    => '1200&deg;C',
+                'Continuous temperature' => '1150&deg;C',
+                'Chamber capacity'       => '4 to 45 litres',
+            ],
+        ],
+        [
+            'high-temperature-chamber-furnaces',
+            'assets/images/products/high-temperature-chamber-furnaces.webp',
+            'High Temperature Chamber Furnaces (1400&ndash;1600&deg;C)',
+            'BRF &#183; 1400&ndash;1600&deg;C &#183; 5&ndash;35 L',
+            [
+                'Maximum temperature'    => '1400 to 1600&deg;C',
+                'Continuous temperature' => '1350 to 1550&deg;C',
+                'Chamber capacity'       => '5 to 35 litres',
+            ],
+        ],
+        [
+            'high-temperature-chamber-furnaces-1700-c-to-1800-c-maximum',
+            'assets/images/products/high-temperature-chamber-furnaces-1700-c-to-1800-c-maximum.webp',
+            'High Temperature Chamber Furnaces (1700&ndash;1800&deg;C)',
+            'BRF &#183; 1700&ndash;1800&deg;C &#183; 5&ndash;27 L',
+            [
+                'Maximum temperature'    => '1700 to 1800&deg;C',
+                'Continuous temperature' => '1650 to 1750&deg;C',
+                'Chamber capacity'       => '5 to 27 litres',
+            ],
+        ],
+        [
+            'top-loading-chamber-furnaces',
+            'assets/images/products/top-loading-chamber-furnaces.webp',
+            'Top Loading Chamber Furnaces',
+            'TLCF &#183; 1200&deg;C &#183; 5&ndash;125 L',
+            [
+                'Maximum temperature'    => '1200&deg;C',
+                'Continuous temperature' => '1150&deg;C',
+                'Chamber capacity'       => '5 to 125 litres',
+            ],
+        ],
+        [
+            'bottom-loading-chamber-furnaces',
+            'assets/images/products/bottom-loading-chamber-furnaces.webp',
+            'Bottom Loading Chamber Furnaces',
+            'BEB &#183; 1700&ndash;1800&deg;C &#183; 5 L',
+            [
+                'Maximum temperature'    => '1700 to 1800&deg;C',
+                'Continuous temperature' => '1650 to 1750&deg;C',
+                'Chamber capacity'       => '5 litres',
+            ],
+        ],
+    ],
+    'sections'      => [
+        [
+            'Which Laboratory Furnace Do I Need?',
+            '<p>The right laboratory furnace depends on the process, its temperature and the load. This table matches common laboratory work to the usual temperature and the Elite Thermal range built for it.</p>'
+        . et_table(['Laboratory work', 'Usual temperature', 'Elite Thermal range'], [
+            ['Annealing, stress relieving, tempering and normalising', 'Up to 750&deg;C', 'Air re-circulating furnaces (BAF7)'],
+            ['Ashing and loss on ignition', 'Set by the test method', '<a href="precision-ashing-furnaces">Ashing furnaces</a> (BMF, BSF/A)'],
+            ['Light-duty heat treatment on a tight budget', 'Up to 1100&deg;C', 'Economy chamber furnaces (BCF11)'],
+            ['Laboratory heat treatment, annealing and sample preparation', '1200&ndash;1300&deg;C', 'General purpose chamber furnaces (BCF12, BCF13); rapid heating chamber furnaces (BCFR) when fast heat-up matters'],
+            ['Heavier loads, or material that could spill onto floor-mounted elements', 'Up to 1200&deg;C', 'Chamber furnaces with slab heating elements (BSF)'],
+            ['Heavy loads and tall crucibles loaded from above', 'Up to 1200&deg;C; chambers up to 125 litres', 'Top loading chamber furnaces (TLCF12)'],
+            ['Fire assay (cupellation)', 'Up to 1200&deg;C', '<a href="cupellation-furnace-brf12">Cupellation furnaces</a> (BRF12-17-CF)'],
+            ['High-temperature work above 1300&deg;C (silicon carbide elements)', '1400&ndash;1600&deg;C', 'High temperature chamber furnaces (BRF14, BRF15, BRF16)'],
+            ['Work at 1700&ndash;1800&deg;C; glass melting and firing of advanced ceramics with rapid load transfer', '1700&ndash;1800&deg;C', '1700&ndash;1800&deg;C chamber furnaces (BRF17, BRF18); bottom loading chamber furnaces (BEB17, BEB18) for rapid load transfer, which raise the load into the chamber on a motor-driven hearth'],
+        ]),
+        ],
+        [
+            'Other Laboratory Furnaces and Ovens',
+            '<p>Elite Thermal also builds laboratory furnaces and ovens for specific tests and processes:</p>
+<ul>
+<li><a href="muffle-furnaces">Muffle furnaces</a>: ashing, heat treatment and general laboratory use; benchtop and floor-standing models</li>
+<li><a href="precision-ashing-furnaces">Precision ashing furnaces</a>: controlled ashing for analytical testing</li>
+<li><a href="laboratory-ashing-furnaces-bsfa">BSF/A ashing furnaces</a>: ashing of foods, plastics, coal, coke and other hydrocarbon materials, including heavier loads</li>
+<li><a href="laboratory-ashing-furnaces-bmf">BMF ashing furnaces</a>: compact 1100&deg;C ashing furnaces, 3 and 7 litres, for coal and coke samples</li>
+<li><a href="cupellation-furnace-brf12">Cupellation furnaces</a>: fire assay of precious metals such as gold and silver</li>
+<li><a href="free-swelling-index-furnace">Free swelling index (FSI) furnaces</a>: coal characterisation to ISO 501 and ASTM D720</li>
+<li><a href="volatile-matter-furnace-VMF-ISO">Volatile matter furnaces</a>: volatile matter determination for coal and coke to ISO 562</li>
+<li><a href="fusion-furnace">Fusion furnace</a> (TLCF14/37x2): melting fire assay charges in crucibles</li>
+<li><a href="high-temperature-ovens">High temperature ovens</a> (BAF400, BAF500 and BAF600): maximum 400&deg;C, 500&deg;C and 600&deg;C; 30 to 120 litres</li>
+<li><a href="tube-furnaces">Tube furnaces</a> (up to 1850&deg;C): heating samples in inert gas or vacuum</li>
+</ul>',
+        ],
+    ],
+    'send'          => ['Maximum temperature', 'Chamber size', 'What you will heat', 'Atmosphere'],
+    'faq_heading'   => 'FAQs &ndash; Laboratory Chamber Furnaces',
+    'faqs'          => [
+        [
+            'What Is a Laboratory Chamber Furnace?',
+            '<p>A laboratory chamber furnace is an insulated, box-shaped electric furnace that heats samples to a set temperature. Laboratories use it for ashing, annealing, sintering, heat treatment and sample preparation. A laboratory chamber furnace is also called a box furnace or laboratory heat chamber, and compact laboratory models are often called <a href="muffle-furnaces">muffle furnaces</a>. Elite Thermal laboratory chamber furnaces have maximum temperatures from 750&deg;C to 1800&deg;C.</p>',
+        ],
+        [
+            'How Does a Laboratory Furnace Work?',
+            '<p>A laboratory furnace heats its chamber with electric heating elements set in insulation. A thermocouple measures the temperature, and a PID controller adjusts the power to follow the set point. The user loads the samples and sets a temperature or a programme of ramps and dwells. The furnace then keeps the samples at temperature within the chamber&rsquo;s uniform working volume. On the BCF, BCFR and BMF VRP models, the Elite controller stores 8 programs of 8 segments each.</p>',
+        ],
+        [
+            'What Temperature Can a Laboratory Chamber Furnace Reach?',
+            '<p>The heating element sets the limit. Wire elements reach 1100&ndash;1300&deg;C, silicon carbide elements 1400&ndash;1600&deg;C and molybdenum disilicide elements 1700&ndash;1800&deg;C, with molybdenum tungsten disilicide on the 1800&deg;C models. Elite Thermal covers all three element types, from the BCF11 at 1100&deg;C to the BRF18 and BEB18 at 1800&deg;C. The maximum continuous working temperature is 50&deg;C below the maximum on most models and 100&deg;C below on the BCFR. For example, it is 1750&deg;C on the BRF18 (1800&deg;C maximum) and 1100&deg;C on the BCFR12 (1200&deg;C maximum).</p>',
+        ],
+        [
+            'What Is a Laboratory Furnace Used For?',
+            '<p>Laboratory furnaces are used for ashing and loss on ignition, annealing and heat treatment of metals, sintering of technical ceramics, glass melting, fire assay and sample preparation for analysis. Elite Thermal also builds laboratory furnaces for specific coal and coke tests, such as free swelling index and volatile matter determination.</p>',
+        ],
+        [
+            'What Chamber Size Do I Need for a Laboratory Furnace?',
+            '<p>Size the chamber by its uniform working volume, the zone held within the stated temperature tolerance, rather than its total volume. Your largest load should fit inside that zone, so ask for the uniform working volume when comparing models. Elite Thermal laboratory chamber furnaces range from 4 to 125 litres, and the BMF ashing furnaces start at 3 litres.</p>',
+        ],
+        [
+            'How Much Does a Laboratory Furnace Cost?',
+            '<p>The price of a lab furnace depends on its maximum temperature, heating element type, chamber size, loading style and controller. Elite Thermal quotes each laboratory furnace to the customer&rsquo;s specification, so the quickest route to a price is an enquiry giving the samples, process, temperature and chamber size needed.</p>',
+        ],
+        [
+            'Is a Laboratory Chamber Furnace the Same as a Muffle Furnace or a Tube Furnace?',
+            '<p>A <a href="chamber-heating-solutions">chamber furnace</a> heats samples in a box-shaped chamber loaded from the front, top or bottom. A muffle furnace is usually the same type of furnace. The term comes from a ceramic inner box that once kept fuel and fumes off the load. Today it is used for most electric box furnaces, especially compact laboratory models. A tube furnace heats the sample inside a work tube, which makes it easier to work in inert gas or vacuum; Elite Thermal <a href="tube-furnaces">tube furnaces</a> reach up to 1850&deg;C.</p>',
+        ],
+        [
+            'What Safety Features Do Elite Thermal Laboratory Furnaces Have?',
+            '<p>On the BAF7, BCF, BCFR, BSF and BMF ranges, a positive break door safety switch isolates the heating elements when the door opens. BRF models have a door switch that does the same. The BEB elevator hearth has upper and lower limit switches. Over-temperature protection is standard on the 1700&deg;C and 1800&deg;C models (BRF17, BRF18, BEB17, BEB18) and on the BRF12-17-CF cupellation furnace. On the other ranges it is an option.</p>',
+        ],
+        [
+            'What Is the Difference between a Laboratory Furnace and a Laboratory Oven?',
+            '<p>A laboratory oven runs at lower temperatures than a laboratory furnace. Elite Thermal high temperature ovens reach 600&deg;C (BAF600), while Elite Thermal laboratory chamber furnaces start at 750&deg;C. For drying and lower-temperature work, see <a href="general-purpose-ovens">laboratory ovens</a>.</p>',
+        ],
+        [
+            'Where Are Elite Thermal Laboratory Furnaces Made?',
+            '<p>Elite Thermal designs and builds its laboratory furnaces in Market Harborough, UK, and supplies them to laboratories in the UK and worldwide.</p>',
+        ],
+    ],
+];
 
-        <div class="row">
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="air-re-circulating-furnace-750-c-maximum"><img src="assets/images/products/air-re-circulating-furnaces.webp" alt="Air Re-circulating Furnaces" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="air-re-circulating-furnace-750-c-maximum">Air Re-circulating Furnaces</a>
-                </h3>
-                <p class="service-desc">BAF7 &middot; 750&deg;C &middot; 15&ndash;45 L</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="economy-chamber-furnaces"><img src="assets/images/products/economy-chamber-furnaces.webp" alt="Economy Chamber Furnaces" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="economy-chamber-furnaces">Economy Chamber Furnaces</a>
-                </h3>
-                <p class="service-desc">BCF11 &middot; 1100&deg;C &middot; 5 &amp; 8 L</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="general-purpose-chamber-furnaces-bcf"><img src="assets/images/products/general-purpose-chamber-furnaces-1200-c-to-1300-c-maximum.webp" alt="General Purpose Chamber Furnaces" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="general-purpose-chamber-furnaces-bcf">General Purpose Chamber Furnaces</a>
-                </h3>
-                <p class="service-desc">BCF12, BCF13 &middot; 1200&ndash;1300&deg;C &middot; 5&ndash;45 L</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="rapid-heating-chamber-furnaces"><img src="assets/images/products/rapid-heating-chamber-furnaces.webp" alt="Rapid Heating Chamber Furnaces" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="rapid-heating-chamber-furnaces">Rapid Heating Chamber Furnaces</a>
-                </h3>
-                <p class="service-desc">BCFR &middot; 1200&ndash;1300&deg;C &middot; 5&ndash;25 L</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="chamber-furnaces-with-embedded-slab-heating-elements"><img src="assets/images/products/general-purpose-chamber-furnaces.webp" alt="Chamber Furnaces with Slab Heating Elements" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="chamber-furnaces-with-embedded-slab-heating-elements">Chamber Furnaces with Slab Heating Elements</a>
-                </h3>
-                <p class="service-desc">BSF &middot; 1200&deg;C &middot; 4&ndash;45 L</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="high-temperature-chamber-furnaces"><img src="assets/images/products/high-temperature-chamber-furnaces.webp" alt="High Temperature Chamber Furnaces (1400&ndash;1600&deg;C)" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="high-temperature-chamber-furnaces">High Temperature Chamber Furnaces (1400&ndash;1600&deg;C)</a>
-                </h3>
-                <p class="service-desc">BRF &middot; 1400&ndash;1600&deg;C &middot; 5&ndash;35 L</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="high-temperature-chamber-furnaces-1700-c-to-1800-c-maximum"><img src="assets/images/products/high-temperature-chamber-furnaces-1700-c-to-1800-c-maximum.webp" alt="1700&ndash;1800&deg;C Chamber Furnaces" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="high-temperature-chamber-furnaces-1700-c-to-1800-c-maximum">1700&ndash;1800&deg;C Chamber Furnaces</a>
-                </h3>
-                <p class="service-desc">BRF &middot; 1700&ndash;1800&deg;C &middot; 5&ndash;27 L</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="top-loading-chamber-furnaces"><img src="assets/images/products/top-loading-chamber-furnaces.webp" alt="Top Loading Chamber Furnaces" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="top-loading-chamber-furnaces">Top Loading Chamber Furnaces</a>
-                </h3>
-                <p class="service-desc">TLCF &middot; 1200&deg;C &middot; 5&ndash;125 L</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="bottom-loading-chamber-furnaces"><img src="assets/images/products/bottom-loading-chamber-furnaces.webp" alt="Bottom Loading Chamber Furnaces" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="bottom-loading-chamber-furnaces">Bottom Loading Chamber Furnaces</a>
-                </h3>
-                <p class="service-desc">BEB &middot; 1700&ndash;1800&deg;C &middot; 5 L</p>
-              </div>
-            </div>
-          </div>
-        </div><!-- /.row -->
-
-        <!-- Which Laboratory Chamber Furnace Do I Need? -->
-        <div class="row mt-50">
-          <div class="col-12">
-            <h2 class="fw-bold mb-4 faq-titles">Which Laboratory Chamber Furnace Do I Need?</h2>
-            <p class="mb-20" style="font-size:16px;">Labs usually choose a chamber furnace by the work it will run. This table matches common lab work, from drying and ashing to sintering at 1800&deg;C, with the range built for it.</p>
-            <div class="table-responsive">
-              <table cellspacing="0" cellpadding="5" class="table table-bordered">
-                <thead>
-                  <tr>
-                    <th>Lab work</th>
-                    <th>Usual temperature</th>
-                    <th>Range</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td><strong>Drying, curing, ageing and tempering</strong></td>
-                    <td>Up to 750&deg;C</td>
-                    <td>Air re-circulating furnaces (BAF7)</td>
-                  </tr>
-                  <tr>
-                    <td><strong>Ashing and loss on ignition</strong></td>
-                    <td>550&ndash;900&deg;C</td>
-                    <td>Ashing furnaces (BMF, BSF/A)</td>
-                  </tr>
-                  <tr>
-                    <td><strong>Light-duty heat treatment on a tight budget</strong></td>
-                    <td>Up to 1100&deg;C</td>
-                    <td>Economy chamber furnaces (BCF11)</td>
-                  </tr>
-                  <tr>
-                    <td><strong>Laboratory heat treatment, annealing and sample preparation</strong></td>
-                    <td>Up to 1200&ndash;1300&deg;C</td>
-                    <td>General purpose chamber furnaces (BCF12, BCF13); rapid heating chamber furnaces (BCFR) when fast heat-up matters</td>
-                  </tr>
-                  <tr>
-                    <td><strong>Work that exposes elements to fumes or knocks</strong></td>
-                    <td>Up to 1200&deg;C</td>
-                    <td>Chamber furnaces with slab heating elements (BSF)</td>
-                  </tr>
-                  <tr>
-                    <td><strong>Heavy or bulky loads lowered in from above</strong></td>
-                    <td>Up to 1200&deg;C, up to 125 L</td>
-                    <td>Top loading chamber furnaces (TLCF)</td>
-                  </tr>
-                  <tr>
-                    <td><strong>Fire assay (cupellation)</strong></td>
-                    <td>Up to 1200&deg;C</td>
-                    <td>Cupellation furnaces (BRF12-17-CF)</td>
-                  </tr>
-                  <tr>
-                    <td><strong>Sintering technical ceramics, calcination</strong></td>
-                    <td>1400&ndash;1600&deg;C</td>
-                    <td>High temperature chamber furnaces (BRF)</td>
-                  </tr>
-                  <tr>
-                    <td><strong>Advanced ceramics, glass and high-temperature sintering</strong></td>
-                    <td>1700&ndash;1800&deg;C</td>
-                    <td>1700&ndash;1800&deg;C chamber furnaces (BRF); bottom loading chamber furnaces (BEB) when the load is raised into the chamber on a hearth</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </div>
-      </div><!-- /.container -->
-    </section><!-- /.Services Layout 1 -->
-
- <section class="py-7 faq-section1">
-  <div class="container">
-    <div class="row">
-      <div class="col-lg-12">
-        <h2 class="fw-bold mb-4 faq-titles">FAQs &ndash; Laboratory Chamber Furnaces</h2>
-<div class="mb-4">
-  <h3 class="fw-bold faq-question">What is a laboratory chamber furnace?</h3>
-  <p class="faq-answer">A laboratory chamber furnace is an insulated, box-shaped electric furnace that heats samples to a set temperature. Elite Thermal models have maximum temperatures from 750&deg;C to 1800&deg;C. Laboratories use it for ashing, annealing, calcination, sintering, heat treatment and sample preparation. It is also called a box furnace, and compact models working at 1100&deg;C to 1300&deg;C are often called muffle furnaces.</p>
-</div>
-<div class="mb-4">
-  <h3 class="fw-bold faq-question">What temperature can a laboratory chamber furnace reach?</h3>
-  <p class="faq-answer">The heating element sets the limit. Wire elements reach 1100&ndash;1300&deg;C, silicon carbide elements 1400&ndash;1600&deg;C and molybdenum disilicide elements 1700&ndash;1800&deg;C. Elite Thermal covers all three, from the BCF11 at 1100&deg;C to high-temperature laboratory furnaces (BRF, BEB) at 1800&deg;C.</p>
-</div>
-<div class="mb-4">
-  <h3 class="fw-bold faq-question">What chamber size do I need?</h3>
-  <p class="faq-answer">Size the chamber by its uniform working volume, the zone held within the stated temperature tolerance, rather than its total volume. Your largest load should fit inside that zone. Elite Thermal lab models run from 4 to 125 litres, and the uniform volume of any model is available on request.</p>
-</div>
-<div class="mb-4">
-  <h3 class="fw-bold faq-question">How much does a laboratory furnace cost?</h3>
-  <p class="faq-answer">The price depends on maximum temperature, chamber size, loading style and controller. A 1100&deg;C benchtop furnace costs far less than an 1800&deg;C model with molybdenum disilicide elements. Elite Thermal quotes within 24 hours.</p>
-</div>
-<div class="mb-4">
-  <h3 class="fw-bold faq-question">What is the difference between a chamber furnace, a muffle furnace and a tube furnace?</h3>
-  <p class="faq-answer">A chamber furnace heats samples in a box-shaped chamber loaded through a front, top or bottom door. A muffle furnace is usually the same type of furnace: the name comes from a ceramic inner box that once kept fuel and fumes off the load, and today it mostly means a compact lab model working at 1100&deg;C to 1300&deg;C. A tube furnace heats the sample inside a work tube, which makes inert gas or vacuum easier to run.</p>
-</div>
-<div class="mb-4">
-  <h3 class="fw-bold faq-question">What safety features do Elite Thermal laboratory furnaces have?</h3>
-  <p class="faq-answer">On the BCF, BCFR and BRF lab ranges, opening the door cuts power to the elements. The 1700&deg;C and 1800&deg;C models have over-temperature protection fitted as standard; on lower-temperature models it is an option, useful for runs left unattended. The furnaces are CE marked, and Elite Thermal&rsquo;s quality system is certified to ISO 9001:2015.</p>
-</div>
-<div class="mb-4">
-  <h3 class="fw-bold faq-question">Where are Elite Thermal laboratory furnaces made?</h3>
-  <p class="faq-answer">Elite Thermal designs and builds its laboratory furnaces in the UK and supplies them to laboratories in the UK and worldwide.</p>
-</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<script type="application/ld+json">{
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-        {
-            "@type": "Question",
-            "name": "What is a laboratory chamber furnace?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A laboratory chamber furnace is an insulated, box-shaped electric furnace that heats samples to a set temperature. Elite Thermal models have maximum temperatures from 750\u00b0C to 1800\u00b0C. Laboratories use it for ashing, annealing, calcination, sintering, heat treatment and sample preparation. It is also called a box furnace, and compact models working at 1100\u00b0C to 1300\u00b0C are often called muffle furnaces."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "What temperature can a laboratory chamber furnace reach?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "The heating element sets the limit. Wire elements reach 1100\u20131300\u00b0C, silicon carbide elements 1400\u20131600\u00b0C and molybdenum disilicide elements 1700\u20131800\u00b0C. Elite Thermal covers all three, from the BCF11 at 1100\u00b0C to high-temperature laboratory furnaces (BRF, BEB) at 1800\u00b0C."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "What chamber size do I need?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Size the chamber by its uniform working volume, the zone held within the stated temperature tolerance, rather than its total volume. Your largest load should fit inside that zone. Elite Thermal lab models run from 4 to 125 litres, and the uniform volume of any model is available on request."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "How much does a laboratory furnace cost?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "The price depends on maximum temperature, chamber size, loading style and controller. A 1100\u00b0C benchtop furnace costs far less than an 1800\u00b0C model with molybdenum disilicide elements. Elite Thermal quotes within 24 hours."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "What is the difference between a chamber furnace, a muffle furnace and a tube furnace?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A chamber furnace heats samples in a box-shaped chamber loaded through a front, top or bottom door. A muffle furnace is usually the same type of furnace: the name comes from a ceramic inner box that once kept fuel and fumes off the load, and today it mostly means a compact lab model working at 1100\u00b0C to 1300\u00b0C. A tube furnace heats the sample inside a work tube, which makes inert gas or vacuum easier to run."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "What safety features do Elite Thermal laboratory furnaces have?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "On the BCF, BCFR and BRF lab ranges, opening the door cuts power to the elements. The 1700\u00b0C and 1800\u00b0C models have over-temperature protection fitted as standard; on lower-temperature models it is an option, useful for runs left unattended. The furnaces are CE marked, and Elite Thermal\u2019s quality system is certified to ISO 9001:2015."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "Where are Elite Thermal laboratory furnaces made?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Elite Thermal designs and builds its laboratory furnaces in the UK and supplies them to laboratories in the UK and worldwide."
-            }
-        }
-    ]
-}</script>
-
-    <!-- Other Laboratory Furnaces and Ovens -->
-    <section class="services-layout1 pt-60">
-      <div class="container">
-        <div class="row">
-          <div class="col-12">
-            <h2 class="fw-bold mb-4 faq-titles">Other Laboratory Furnaces and Ovens</h2>
-            <p class="mb-20" style="font-size:16px;">Elite Thermal also builds laboratory furnaces for specific tests and processes:</p>
-            <ul class="list-items list-unstyled mb-30" style="font-size:16px;">
-              <li><a href="muffle-furnaces">Muffle furnaces</a> (1100&ndash;1300&deg;C) &ndash; ashing, heat treatment and general laboratory use; benchtop models</li>
-              <li><a href="precision-ashing-furnaces">Precision ashing furnaces</a> &ndash; controlled ashing for analytical testing</li>
-              <li><a href="laboratory-ashing-furnaces-bsfa">BSF/A ashing furnaces</a> &ndash; British Standard fuel ash determination</li>
-              <li><a href="laboratory-ashing-furnaces-bmf">BMF ashing furnaces</a> &ndash; biomass and mineral ash analysis</li>
-              <li><a href="cupellation-furnace-brf12">Cupellation furnaces</a> &ndash; fire assay of gold, silver and platinum-group metals</li>
-              <li><a href="free-swelling-index-furnace">Free Swelling Index (FSI) furnaces</a> &ndash; coal characterisation to ISO 501 / ASTM D720</li>
-              <li><a href="volatile-matter-furnace-VMF-ISO">Volatile matter furnaces</a> &ndash; VM determination for coal and coke to ISO</li>
-              <li><a href="high-temperature-ovens">High-temperature ovens</a> (200&ndash;600&deg;C) &ndash; drying, curing, heat treatment</li>
-              <li><a href="tube-furnaces">Tube furnaces</a> (up to 1850&deg;C) &ndash; heating samples in inert gas or vacuum</li>
-            </ul>
-          </div>
-        </div>
-      </div><!-- /.container -->
-    </section>
-
- <!-- ========================
-      Footer
-    ========================== -->
-    
-<?php require __DIR__ . '/includes/footer.php'; ?>
+require __DIR__ . '/includes/templates/category.php';

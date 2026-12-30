@@ -88,505 +88,66 @@ ob_start(); ?>
 <!-- Product Schema End -->
 <?php
 $page['head'] = ob_get_clean();
-require __DIR__ . '/includes/header.php';
-?>
-<section class="page-title-layout2 page-title-light text-center pb-0 bg-overlay bg-parallax">
-      <div class="bg-img"><img src="assets/images/page-titles/10.webp" alt="TSV16" /></div>
-      <div class="container">
-        <div class="row">
-          <div class="col-sm-12 col-md-12 col-lg-6 col-xl-6"> <!--  offset-xl-2 -->
-            <h1 class="pagetitle-heading">Single Zone Vertical Tube Furnaces - TSV16</h1>
-             
-          </div> 
-          <div class="col-sm-12 col-md-12 col-lg-6 col-xl-6">
-            <h5>1600&deg;C Maximum</h5>
-             
-          </div> 
-        </div> 
-      </div> 
-      <div class="breadcrumb-area">
-        <div class="container">
-          <nav>
-            <ol class="breadcrumb justify-content-center mb-0">
-              <li class="breadcrumb-item"><a href="./"><i class="icon-home"></i> <span>Home</span></a></li>
-              <li class="breadcrumb-item"><a href="precision-single-zone-tube-furnaces"><i class="icon-home"></i> <span>Single Zone Vertical Tube Furnaces</span></a></li>
-              <li class="breadcrumb-item active" aria-current="page">TSV16</li>
-            </ol>
-          </nav>
-        </div> 
-      </div> 
-    </section>
-    <!-- /.page-title -->
-  
 
-  <section class="pb-80">
-   <div class="container">
-    <div class="row">
-      
-      
-      
-     <div class="col-sm-12 col-md-12 col-lg-8">
-      <div class="text-block mb-50">
-       <h4 class="text-block-title">Overview</h4>
- <p class="mb-20">The TSV16 furnace is a vertical-mounted tube furnace with a separate control console, ideal for most general laboratory thermal processing applications.</p>
-       
-       
-        <img src="assets/images/products/single-zone-tube-furnaces-tsv-16.webp" alt="Single Zone Tube Furnaces TSV16" loading="lazy" />
-<h5 class="mt-20">Heating Elements</h5>
-<p class="mb-20">High grade silicon carbide rods mounted parallel to the worktube provide an excellent temperature uniformity.</p>
- 
-      </div> 
-     
-     </div>
-     
-     
-     <div class="col-sm-12 col-md-12 col-lg-4">
-      <aside class="sidebar has-marign-right sticky-top mb-50">
-        <style>
-    .widget:last-child {
-    margin-bottom: 0;
-    display: block;
-    margin-top: 0px;
-    padding-top: 26px;
-    text-align: center;
-    padding-bottom:26px;
-}
-.sidebarul {
-list-style:none; margin:0px; padding:5px; line-height:36px; font-size:16px;font-weight:500; text-align:left;
-}
+require_once __DIR__ . '/includes/templates/parts.php';
 
+$product = [
+    'code'     => 'TSV16',
+    'h1'       => 'TSV16 Single Zone Vertical Tube Furnace, 1600&deg;C',
+    'intro'    => '<p>The TSV16 furnace is a vertical-mounted tube furnace with a separate control console, ideal for most general laboratory thermal processing applications.</p>',
+    'image'    => 'assets/images/products/single-zone-tube-furnaces-tsv-16.webp',
+    'crumbs'   => [
+        './'                                  => 'Home',
+        'tube-furnaces'                       => 'Tube Furnaces',
+        'precision-single-zone-tube-furnaces' => 'Single Zone',
+    ],
+    'facts'    => [
+        'Maximum temperature'    => '1600&deg;C',
+        'Continuous temperature' => '1550&deg;C',
+        'Tube diameter'          => '25 to 75 mm',
+        'Heated length'          => '180 to 610 mm',
+    ],
+    'tables'   => [
+        [
+            'TSV16 sizes and specifications',
+            ['Tube diameter<br>ID (mm)', 'Heated length<br>(mm)', 'Nominal power<br>(kW)', 'Volts', 'Phase', 'External<br>H &times; W &times; D (mm)', 'Weight<br>(kg)', 'Short work tube<br>ID &times; length (mm)', 'Long work tube<br>ID &times; length (mm)'],
+            [
+                ['TSV16/25/180', 'https://elitefurnaces.com/datasheets/single-zone-tube-furnaces-tsv-16-25-180.pdf', '25', '180', '1.5', '230', '1', '610 &times; 585 &times; 415', '22', '25 &times; 600', '25 &times; 750'],
+                ['TSV16/50/180', 'https://elitefurnaces.com/datasheets/single-zone-tube-furnaces-tsv-16-50-180.pdf', '50', '180', '1.5', '230', '1', '610 &times; 585 &times; 415', '22', '50 &times; 600', '50 &times; 900'],
+                ['TSV16/25/450', 'https://elitefurnaces.com/datasheets/single-zone-tube-furnaces-tsv-16-25-450.pdf', '25', '450', '5.0', '400', '3', '715 &times; 1000 &times; 460', '70', '25 &times; 1050', '25 &times; 1200'],
+                ['TSV16/50/450', 'https://elitefurnaces.com/datasheets/single-zone-tube-furnaces-tsv-16-50-450.pdf', '50', '450', '5.0', '400', '3', '715 &times; 1000 &times; 460', '70', '50 &times; 1050', '50 &times; 1350'],
+                ['TSV16/75/450', 'https://elitefurnaces.com/datasheets/single-zone-tube-furnaces-tsv-16-75-450.pdf', '75', '450', '5.0', '400', '3', '715 &times; 1000 &times; 460', '70', '75 &times; 1050', '75 &times; 1350'],
+                ['TSV16/25/610', 'https://elitefurnaces.com/datasheets/single-zone-tube-furnaces-tsv-16-25-610.pdf', '25', '610', '7.0', '400', '3', '825 &times; 1150 &times; 562', '75', '25 &times; 1200', '25 &times; 1350'],
+                ['TSV16/50/610', 'https://elitefurnaces.com/datasheets/single-zone-tube-furnaces-tsv-16-50-610.pdf', '50', '610', '7.0', '400', '3', '825 &times; 1150 &times; 562', '75', '50 &times; 1200', '50 &times; 1500'],
+                ['TSV16/75/610', 'https://elitefurnaces.com/datasheets/single-zone-tube-furnaces-tsv-16-75-610.pdf', '75', '610', '8.0', '400', '3', '825 &times; 1150 &times; 562', '75', '75 &times; 1200', '75 &times; 1500'],
+            ],
+        ],
+    ],
+    'note'     => '<p><strong>Order a work tube with this furnace.</strong> The work tube is not supplied as an integral part of the furnace and therefore needs to be purchased with the order as it is an essential accessory. See <a href="tube-furnaces-options-and-accessories">tube furnace accessories</a>.</p>',
+    'sections' => [
+        [
+            'Standard features',
+            '<ul><li>Low thermal mass insulation is used throughout for rapid response rates and maximum efficiency and stability.</li> <li>This furnace design requires the use of a separate work tube of a grade suitable for the maximum temperature rating of the respective furnace model.</li> <li>A work tube is not supplied as an integral part of the furnace and therefore needs to be purchased with the order as it is an essential accessory.</li> <li>\'R\' type Thermocouple is used in these furnaces.</li> <li>These models are supplied as separate control console remote from furnace, separated by two meters of flexible inter-connecting cable.</li> <li>High end Microprocessor PID controller.</li></ul>',
+            'Features',
+        ],
+        [
+            'Options',
+            '<ul><li>Work tubes of various materials, lengths and diameters for use in the furnace</li> <li>The work tubes are available for containment of atmosphere or protection against process contaminants.</li> <li>A variety of triple flange gas tight end seals for work tubes to allow processing under vacuum or gas atmospheres.</li> <li>Multi segment, multi program storage controllers.</li> <li>Over temperature protection controllers.</li> <li>Thermal Radiation Plugs/Screens/Shields.</li></ul>',
+            'Options',
+        ],
+        ['Heating elements', '<p>High grade silicon carbide rods mounted parallel to the worktube provide an excellent temperature uniformity.</p>', ''],
+        ['Custom designs', '<p>For all Tube furnaces, Elite Thermal manufactures <a href="precision-custom-tube-furnaces">custom-built furnaces</a>. Please write to us with your requirement.</p>', ''],
+    ],
+    'send'     => ['Model or heated length', 'Maximum temperature', 'Work tube material', 'Atmosphere'],
+    'related'  => [
+        ['single-zone-tube-furnaces-tsh-12', 'assets/images/products/single-zone-tube-furnaces-tsh-12.webp', 'TSH12', 'Single Zone Horizontal Tube Furnace, 1200&deg;C'],
+        ['single-zone-tube-furnaces-tsh-14', 'assets/images/products/single-zone-tube-furnaces-tsh-14.webp', 'TSH14', 'Single Zone Horizontal Tube Furnace, 1400&deg;C'],
+        ['single-zone-tube-furnaces-tsh-15', 'assets/images/products/single-zone-tube-furnaces-tsh-15.webp', 'TSH15', 'Single Zone Horizontal Tube Furnace, 1500&deg;C'],
+        ['single-zone-tube-furnaces-tsh-16', 'assets/images/products/single-zone-tube-furnaces-tsh-16.webp', 'TSH16', 'Single Zone Horizontal Tube Furnace, 1600&deg;C'],
+        ['single-zone-tube-furnaces-tsh-17', 'assets/images/products/single-zone-tube-furnaces-tsh-17.webp', 'TSH17', 'Single Zone Horizontal Tube Furnace, 1700&deg;C'],
+        ['single-zone-tube-furnaces-tsh-18', 'assets/images/products/single-zone-tube-furnaces-tsh-18.webp', 'TSH18', 'Single Zone Horizontal Tube Furnace, 1800&deg;C'],
+        ['single-zone-tube-furnaces-tsh-185', 'assets/images/products/single-zone-tube-furnaces-tsh-185.webp', 'TSH185', 'Single Zone Horizontal Tube Furnace, 1850&deg;C'],
+    ],
+];
 
-/* Video Css */
-/* Elite Side Panel Video */
-.elite-video-panel {
-  width: 100%;
-  max-width: 100%;
-  margin: 0 auto;
-}
-
-.elite-video-wrapper {
-  position: relative;
-  width: 100%;
-  padding-bottom: 56.25%; /* 16:9 */
-  height: 0;
-  overflow: hidden;
-  border-radius: 8px;
-  background: #000;
-}
-
-.elite-video-wrapper iframe {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  border: 0;
-  display: block;
-}
-
-/* Tablet */
-@media (max-width: 991px) {
-  .elite-video-panel {
-    margin-top: 20px;
-  }
-}
-
-/* Mobile */
-@media (max-width: 576px) {
-  .elite-video-wrapper {
-    border-radius: 6px;
-  }
-}
-
-
-</style>
-
-<div class="widget widget-banner bg-overlay " style="background:#1c3867;"> 
-        <!--<div class="bg-img"><img src="assets/images/banners/4.webp" alt="background"></div> -->
-        <div class="widget-content  text-center">
-         <h4 class="widget-title">Our Team is here to answer all your questions.</h4>
-         
-         <a href="contactus" class="btn btn-white btn-white-style2 btn-block mb-30">
-          <span>Enquire Now</span>
-         <!-- <i class="icon-arrow-right"></i> -->
-         </a>
-         <a href="tel:+441858469834" class="phone-number d-flex align-items-center">
-          <i class="icon-phone mr-20"></i> <span>+44(0)1858 469834</span>
-         </a>
-        </div><!--/.widget-content -->
-       </div>
-
-<div class="widget widget-download">
-       <!--<h5 class="widget-title">Download Brochure</h5> 
-         
-        <a href="#" target="_blank" class="btn btn-primary btn-block">
-         <i class="icon-pdf-file btn-icon"></i>
-         <span class="btn-text">Download Datasheet</span>
-        </a>-->
-        
-   
- 
-
- 
-<h4 class="widget-title mb-20" style="color:#fe293d;">Downloads</h4>
- <ul class="sidebarul">
-<li><a href="https://elitefurnaces.com/datasheets/single-zone-tube-furnaces-tsv-16-25-180.pdf"  target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">TSV16/25/180</span></a></li>
-<li><a href="https://elitefurnaces.com/datasheets/single-zone-tube-furnaces-tsv-16-50-180.pdf"  target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">TSV16/50/180</span></a></li>
-<li><a href="https://elitefurnaces.com/datasheets/single-zone-tube-furnaces-tsv-16-25-450.pdf"  target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">TSV16/25/450</span></a></li>
-<li><a href="https://elitefurnaces.com/datasheets/single-zone-tube-furnaces-tsv-16-50-450.pdf"  target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">TSV16/50/450</span></a></li>
-<li><a href="https://elitefurnaces.com/datasheets/single-zone-tube-furnaces-tsv-16-75-450.pdf"  target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">TSV16/75/450</span></a></li>
-<li><a href="https://elitefurnaces.com/datasheets/single-zone-tube-furnaces-tsv-16-25-610.pdf"  target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">TSV16/25/610</span></a></li>
-<li><a href="https://elitefurnaces.com/datasheets/single-zone-tube-furnaces-tsv-16-50-610.pdf"  target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">TSV16/50/610</span></a></li>
-<li><a href="https://elitefurnaces.com/datasheets/single-zone-tube-furnaces-tsv-16-75-610.pdf"  target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">TSV16/75/610</span></a></li>
-</ul>
-      
-        
- </div>        
-        
-      </aside> 
-     </div>
-     </div> 
-    
-    <div class="row">
-    <div class="col-sm-12 col-md-12 col-lg-12">
-        
-       
-       
-      <div id="accordion" class="mb-70">
-        
-       <div class="accordion-item opened">
-        <div class="accordion-header" data-toggle="collapse" data-target="#collapse1">
-         <a class="accordion-title" href="#">Standard Features</a>
-        </div> 
-        <div id="collapse1" class="collapse show" data-parent="#accordion">
-         <div class="accordion-body">
-<ul>
- <li>Low thermal mass insulation is used throughout for rapid response rates and maximum efficiency and stability.</li>
- <li>This furnace design requires the use of a separate work tube of a grade suitable for the maximum temperature rating of the respective furnace model.</li>
- <li>A work tube is not supplied as an integral part of the furnace and therefore needs to be purchased with the order as it is an essential accessory.</li>
- <li>'R' type Thermocouple is used in these furnaces.</li>
- <li>These models are supplied as separate control console remote from furnace, separated by two meters of flexible inter-connecting cable.</li>
- <li>High end Microprocessor PID controller.</li>
-</ul>
-         </div> 
-        </div>
-       </div> 
-       
-       <div class="accordion-item opened">
-        <div class="accordion-header" data-toggle="collapse" data-target="#collapse2">
-         <a class="accordion-title" href="#">Options</a>
-        </div>
-        <div id="collapse2" class="collapse show" data-parent="#accordion">
-         <div class="accordion-body">
-<ul>
- <li>Work tubes of various materials, lengths and diameters for use in the furnace</li>
- <li>The work tubes are available for containment of atmosphere or protection against process contaminants.</li>
- <li>A variety of triple flange gas tight end seals for work tubes to allow processing under vacuum or gas atmospheres.</li>
- <li>Multi segment, multi program storage controllers.</li>
- <li>Over temperature protection controllers.</li>
-  <li>Thermal Radiation Plugs/Screens/Shields.</li>
-</ul>
-
-     </div>
-       </div>
-       </div> 
-       
-       
-       
-       <div class="accordion-item opened">
-        <div class="accordion-header" data-toggle="collapse" data-target="#collapse3">
-         <a class="accordion-title" href="#">Technical Details</a>
-        </div>
-        <div id="collapse3" class="collapse show" data-parent="#accordion">
-         <div class="accordion-body">
-<table cellspacing="0" cellpadding="5" class="table table-bordered table-responsive">
-<thead>
-  <tr>
-    <th>Model</th>
-    <th>Max Temp (&deg;C)</th>
-    <th>Max Cont (&deg;C)</th>
-    <th>Tube Diameter (ID) (mm)</th>
-    <th>Heated Length (mm)</th>
-    <th>Nominal<br/> Power<br/> (kW)</th>
-    <th>Volts</th>
-    <th>Phase</th>
-    <th>External Dimensions (mm)<br>
-            H x W x D</th>
-    <th>Net Wt. (kg)</th>
-    <th>Worktubes<br>
-           (ID x Length) (mm)
-            Short</th>
-     <th>Worktubes<br>
-           (ID x Length) (mm) 
-            Long</th>
-  </tr>
-  </thead>
-  <tbody>
-  <tr>
-    <td>TSV16/25/180</td>
-    <td>1600</td>
-    <td>1550</td>
-    <td>25</td>
-    <td>180</td>
-    <td>1.5</td>
-    <td>230</td>
-    <td>1</td>
-    <td>610x585x415</td>
-    <td>22</td>
-    <td>25x600</td>
-    <td>25x750</td>
-  </tr>
-  <tr>
-    <td>TSV16/50/180</td>
-    <td>1600</td>
-    <td>1550</td>
-    <td>50</td>
-    <td>180</td>
-    <td>1.5</td>
-    <td>230</td>
-    <td>1</td>
-    <td>610x585x415</td>
-    <td>22</td>
-    <td>50x600</td>
-    <td>50x900</td>
-  </tr>
-  <tr>
-    <td>TSV16/25/450</td>
-    <td>1600</td>
-    <td>1550</td>
-    <td>25</td>
-    <td>450</td>
-    <td>5.0</td>
-    <td>400</td>
-    <td>3</td>
-    <td>715x1000x460</td>
-    <td>70</td>
-    <td>25x1050</td>
-    <td>25x1200</td>
-  </tr>
-  <tr>
-    <td>TSV16/50/450</td>
-    <td>1600</td>
-    <td>1550</td>
-    <td>50</td>
-    <td>450</td>
-    <td>5.0</td>
-    <td>400</td>
-    <td>3</td>
-    <td>715x1000x460</td>
-    <td>70</td>
-    <td>50x1050</td>
-    <td>50x1350</td>
-  </tr>
-  <tr>
-    <td>TSV16/75/450</td>
-    <td>1600</td>
-    <td>1550</td>
-    <td>75</td>
-    <td>450</td>
-    <td>5.0</td>
-    <td>400</td>
-    <td>3</td>
-    <td>715x1000x460</td>
-    <td>70</td>
-    <td>75x1050</td>
-    <td>75x1350</td>
-  </tr>
-  <tr>
-    <td>TSV16/25/610</td>
-    <td>1600</td>
-    <td>1550</td>
-    <td>25</td>
-    <td>610</td>
-    <td>7.0</td>
-    <td>400</td>
-    <td>3</td>
-    <td>825x1150x562</td>
-    <td>75</td>
-    <td>25x1200</td>
-    <td>25x1350</td>
-  </tr>
-  <tr>
-    <td>TSV16/50/610</td>
-    <td>1600</td>
-    <td>1550</td>
-    <td>50</td>
-    <td>610</td>
-    <td>7.0</td>
-    <td>400</td>
-    <td>3</td>
-    <td>825x1150x562</td>
-    <td>75</td>
-    <td>50x1200</td>
-    <td>50x1500</td>
-  </tr>
-  <tr>
-    <td>TSV16/75/610</td>
-    <td>1600</td>
-    <td>1550</td>
-    <td>75</td>
-    <td>610</td>
-    <td>8.0</td>
-    <td>400</td>
-    <td>3</td>
-    <td>825x1150x562</td>
-    <td>75</td>
-    <td>75x1200</td>
-    <td>75x1500</td>
-  </tr>
-  </tbody>
-</table>
- 
-<h6 style="color: #e10019;">Note:</h6>
-<ol>
-<li><b style="color: #000;">Custom Designed</b> For all Tube furnaces, Elite Thermal manufactures custom-built furnaces. Please write to us with your requirement.</li>
-<li>The work tube is not supplied as an integral part of the furnace and therefore needs to be purchased with the order as it is an essential accessory.</li>
-</ol>
-
-
-     </div>
-       </div>
-       </div>
-       
-       
-       
-       
-       
-      </div> 
-
-       
-     </div>
-    
-    </div>
-    
-      <h6 class="related-products-title text-center-xs mb-25">Related Products</h6>
-       
-       <div class="row">
-     <div class="col-12">
-      <div class="slick-carousel mb-70"
-       data-slick='{"slidesToShow": 3, "slidesToScroll": 1, "autoplay": true, "arrows": true, "dots": false, "responsive": [ {"breakpoint": 992, "settings": {"slidesToShow": 2}}, {"breakpoint": 767, "settings": {"slidesToShow": 1}}, {"breakpoint": 480, "settings": {"slidesToShow": 1}}]}'>
-       
-       
-              <div class="col-sm-6 col-md-6 col-lg-12">
-        <div class="product-item">
-         <div class="product-img">
-         <a href="single-zone-tube-furnaces-tsh-12"><img src="assets/images/products/single-zone-tube-furnaces-tsh-12.webp" alt="TSH12" loading="lazy" /></a>
-           
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="single-zone-tube-furnaces-tsh-12">TSH12</a></h4>
-           
-         </div> 
-        </div> 
-       </div>
-            
-              <div class="col-sm-6 col-md-6 col-lg-12">
-        <div class="product-item">
-         <div class="product-img">
-         <a href="single-zone-tube-furnaces-tsh-14"><img src="assets/images/products/single-zone-tube-furnaces-tsh-14.webp" alt="TSH14" loading="lazy" /></a>
-           
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="single-zone-tube-furnaces-tsh-14">TSH14</a></h4>
-           
-         </div> 
-        </div> 
-       </div>
-                       <div class="col-sm-6 col-md-6 col-lg-12">
-        <div class="product-item">
-         <div class="product-img">
-          <a href="single-zone-tube-furnaces-tsh-15"><img src="assets/images/products/single-zone-tube-furnaces-tsh-15.webp" alt="TSH15" loading="lazy" /></a>
-           
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="single-zone-tube-furnaces-tsh-15">TSH15</a></h4>
-           
-         </div> 
-        </div> 
-       </div>
-              
-              <div class="col-sm-6 col-md-6 col-lg-12">
-        <div class="product-item">
-         <div class="product-img">
-          <a href="single-zone-tube-furnaces-tsh-16"><img src="assets/images/products/single-zone-tube-furnaces-tsh-16.webp" alt="TSH16" loading="lazy" /></a>
-           
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="single-zone-tube-furnaces-tsh-16">TSH16</a></h4>
-           
-         </div> 
-        </div> 
-       </div>
-                
-               <div class="col-sm-6 col-md-6 col-lg-12">
-        <div class="product-item">
-         <div class="product-img">
-          <a href="single-zone-tube-furnaces-tsh-17"><img src="assets/images/products/single-zone-tube-furnaces-tsh-17.webp" alt="TSH17" loading="lazy" /></a>
-           
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="single-zone-tube-furnaces-tsh-17">TSH17</a></h4>
-           
-         </div> 
-        </div> 
-       </div>
-                
-               <div class="col-sm-6 col-md-6 col-lg-12">
-        <div class="product-item">
-         <div class="product-img">
-          <a href="single-zone-tube-furnaces-tsh-18"><img src="assets/images/products/single-zone-tube-furnaces-tsh-18.webp" alt="TSH18" loading="lazy" /></a>
-           
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="single-zone-tube-furnaces-tsh-18">TSH18</a></h4>
-           
-         </div> 
-        </div> 
-       </div>
-              
-              <div class="col-sm-6 col-md-6 col-lg-12">
-        <div class="product-item">
-         <div class="product-img">
-          <a href="single-zone-tube-furnaces-tsh-185"><img src="assets/images/products/single-zone-tube-furnaces-tsh-185.webp" alt="TSH185" loading="lazy" /></a>
-           
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="single-zone-tube-furnaces-tsh-185">TSH185</a></h4>
-           
-         </div> 
-        </div> 
-       </div>
-         
-        
-        
-        
-      
-      </div><!-- /.carousel -->
-     </div><!-- /.col-12 -->
-    </div>    
-  
-   </div><!-- /.container -->
-  </section>
- 
- 
- 
- 
- 
-  
- 
- 
- 
-
-
-
-
-
-
-
- 
-
- <!-- ========================
-      Footer
-    ========================== -->
-    
-<?php require __DIR__ . '/includes/footer.php'; ?>
+require __DIR__ . '/includes/templates/product.php';

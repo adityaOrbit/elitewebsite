@@ -1,567 +1,127 @@
 <?php
 $page = [
-    'title'         => 'Economy Chamber Furnace - BCF 11 | Elite Furnaces',
-    'description'   => 'The BCF11 is a cost-effective chamber furnace with a maximum operating temperature of 1100&deg;C, designed for bench mounting and energy efficiency.',
-    'keywords'      => 'Economical Chamber Furnaces, Box Furnace, chamber furnaces, laboratory furnaces, BCF 11',
-    'image'         => 'https://elitefurnaces.com/assets/images/products/economy-chamber-furnaces.webp',
-    'og_title'      => 'Economical Chamber Furnaces | Elite Furnaces',
-    'twitter_title' => 'Economical Chamber Furnaces | Elite Furnaces',
+    'title'       => 'Economy Chamber Furnace BCF11, 1100&deg;C | Elite Furnaces',
+    'description' => 'Economy chamber furnace for light laboratory work up to 1100&deg;C. The BCF11 comes in 5 and 8 litre bench models with an 8-program controller. Get a quote.',
+    'keywords'    => 'Economical Chamber Furnaces, Box Furnace, chamber furnaces, laboratory furnaces, BCF 11',
+    'image'       => 'https://elitefurnaces.com/assets/images/products/economy-chamber-furnaces.webp',
 ];
-ob_start(); ?>
-<script type="application/ld+json">{
-    "@context": "https://schema.org",
-    "@type": "Product",
-    "name": "Economy Laboratory Chamber Furnaces",
-    "description": "Cost-effective Laboratory Chamber Furnaces delivering reliable performance for routine laboratory heating, testing and thermal processing applications.",
-    "image": [
-        "https://elitefurnaces.com/assets/images/products/economy-chamber-furnaces.webp"
+
+require_once __DIR__ . '/includes/templates/parts.php';
+
+$product = [
+    'code'        => 'BCF11',
+    'h1'          => 'Economy Chamber Furnaces BCF11',
+    'intro'       => '<p>An economy chamber furnace is a small, front-loading laboratory furnace for light-duty heating. It has a simple box chamber and suits small samples and general firing work.</p>
+<p>These economy chamber furnaces are manufactured and supplied by Elite Thermal Systems (Elite Furnaces), an ISO 9001:2015 certified UK furnace manufacturer. The BCF11 comes in 5 and 8 litre bench models. Both reach 1100&deg;C, with a continuous limit of 1050&deg;C, and both have a programmable controller as standard.</p>',
+    'image'       => 'assets/images/products/economy-chamber-furnaces.webp',
+    'crumbs'      => [
+        './'                           => 'Home',
+        'chamber-heating-solutions'    => 'Chamber Furnaces',
+        'laboratory-heating-solutions' => 'Laboratory Furnaces',
     ],
-    "url": "https://elitefurnaces.com/economy-chamber-furnaces",
-    "category": "Laboratory Chamber Furnaces",
-    "brand": {
-        "@type": "Brand",
-        "name": "Elite Thermal Systems Ltd"
-    },
-    "manufacturer": {
-        "@type": "Organization",
-        "name": "Elite Thermal Systems Ltd",
-        "url": "https://elitefurnaces.com/",
-        "telephone": "+44 (0)7955 405347",
-        "email": "contact@elitefurnaces.com",
-        "logo": "https://elitefurnaces.com/assets/images/logo/elitelogo.png",
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Units F1-F2 and F3, Welland Business Park, Valley Way",
-            "addressLocality": "Market Harborough",
-            "addressRegion": "Leicestershire",
-            "postalCode": "LE16 7PS",
-            "addressCountry": "GB"
-        },
-        "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "52.4825352",
-            "longitude": "-0.90331"
-        },
-        "openingHoursSpecification": [
-            {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": [
-                    "Monday",
-                    "Tuesday",
-                    "Wednesday",
-                    "Thursday",
-                    "Friday",
-                    "Saturday"
-                ],
-                "opens": "08:30",
-                "closes": "17:00"
-            }
-        ]
-    }
-}</script>
-<script type="application/ld+json">{
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-        {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://elitefurnaces.com"
-        },
-        {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Laboratory Chamber Furnaces",
-            "item": "https://elitefurnaces.com/laboratory-heating-solutions"
-        },
-        {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Economy Laboratory Chamber Furnaces",
-            "item": "https://elitefurnaces.com/economy-chamber-furnaces"
-        }
-    ]
-}</script>
-<!-- Product Schema End -->
-<?php
-$page['head'] = ob_get_clean();
-require __DIR__ . '/includes/header.php';
-?>
-<section class="page-title-layout2 page-title-light text-center pb-0 bg-overlay bg-parallax">
-      <div class="bg-img"><img src="assets/images/page-titles/10.webp" alt="Economy Chamber Furnace" /></div>
-      <div class="container">
-        <div class="row">
-          <div class="col-sm-12 col-md-12 col-lg-6 col-xl-6"> <!--  offset-xl-2 -->
-            <h1 class="pagetitle-heading">Economy Chamber Furnace-BCF</h1>
-             
-          </div> 
-          <div class="col-sm-12 col-md-12 col-lg-6 col-xl-6">
-            <h5>1100&deg;C Maximum</h5>
-             
-          </div> 
-        </div> 
-      </div> 
-      <div class="breadcrumb-area">
-        <div class="container">
-          <nav>
-            <ol class="breadcrumb justify-content-center mb-0">
-              <li class="breadcrumb-item"><a href="./"><i class="icon-home"></i> <span>Home</span></a></li>
-              <li class="breadcrumb-item"><a href="https://elitefurnaces.com/laboratory-chamber-furnaces"><i class="icon-home"></i> <span>Laboratory Chamber Furnaces</span></a></li>
-              <li class="breadcrumb-item active" aria-current="page">Economy Chamber Furnaces - 1100&deg;C Maximum</li>
-            </ol>
-          </nav>
-        </div> 
-      </div> 
-    </section>
-    <!-- /.page-title -->
-  
-
-  <section class="pb-80">
-   <div class="container">
-    <div class="row">
-      
-      
-      
-     <div class="col-sm-12 col-md-12 col-lg-8">
-      <div class="text-block mb-50">
-       <h4 class="text-block-title">Overview</h4>
- <p class="mb-20">BCF11 Economy Chamber furnace is suitable for light-duty general laboratory work providing satisfactory performance for many firing applications and is available in various capacities ranging from 5 Litres to 8 Litres.</p>
-       
-       
-        <img src="assets/images/products/economy-chamber-furnaces.webp" alt="Economy Chamber Furnaces" loading="lazy" />
-       
-      </div> 
-     
-     </div>
-     
-     
-     <div class="col-sm-12 col-md-12 col-lg-4">
-      <aside class="sidebar has-marign-right sticky-top mb-50">
-        <style>
-    .widget:last-child {
-    margin-bottom: 0;
-    display: block;
-    margin-top: 0px;
-    padding-top: 26px;
-    text-align: center;
-    padding-bottom:26px;
-}
-.sidebarul {
-list-style:none; margin:0px; padding:5px; line-height:36px; font-size:16px;font-weight:500; text-align:left;
-}
-
-
-/* Video Css */
-/* Elite Side Panel Video */
-.elite-video-panel {
-  width: 100%;
-  max-width: 100%;
-  margin: 0 auto;
-}
-
-.elite-video-wrapper {
-  position: relative;
-  width: 100%;
-  padding-bottom: 56.25%; /* 16:9 */
-  height: 0;
-  overflow: hidden;
-  border-radius: 8px;
-  background: #000;
-}
-
-.elite-video-wrapper iframe {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  border: 0;
-  display: block;
-}
-
-/* Tablet */
-@media (max-width: 991px) {
-  .elite-video-panel {
-    margin-top: 20px;
-  }
-}
-
-/* Mobile */
-@media (max-width: 576px) {
-  .elite-video-wrapper {
-    border-radius: 6px;
-  }
-}
-
-
-</style>
-
-<div class="widget widget-banner bg-overlay " style="background:#1c3867;"> 
-        <!--<div class="bg-img"><img src="assets/images/banners/4.webp" alt="background"></div> -->
-        <div class="widget-content  text-center">
-         <h4 class="widget-title">Our Team is here to answer all your questions.</h4>
-         
-         <a href="contactus" class="btn btn-white btn-white-style2 btn-block mb-30">
-          <span>Enquire Now</span>
-         <!-- <i class="icon-arrow-right"></i> -->
-         </a>
-         <a href="tel:+441858469834" class="phone-number d-flex align-items-center">
-          <i class="icon-phone mr-20"></i> <span>+44(0)1858 469834</span>
-         </a>
-        </div><!--/.widget-content -->
-       </div>
-
-<div class="widget widget-download">
-       <!--<h5 class="widget-title">Download Brochure</h5> 
-         
-        <a href="#" target="_blank" class="btn btn-primary btn-block">
-         <i class="icon-pdf-file btn-icon"></i>
-         <span class="btn-text">Download Datasheet</span>
-        </a>-->
-        
-   
- 
-
- 
- <h4 class="widget-title mb-20" style="color:#fe293d;">Downloads</h4>
- <ul class="sidebarul">
-<!-- <li><a href="https://elitefurnaces.com/datasheets/economy-chamber-furnaces-bcf-11-3.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BCF11/3</span></a></li> -->
-<li><a href="https://elitefurnaces.com/datasheets/economy-chamber-furnaces-bcf-11-5.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BCF11/5</span></a></li>
-<li><a href="https://elitefurnaces.com/datasheets/economy-chamber-furnaces-bcf-11-8.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BCF11/8</span></a></li>
-</ul>
-      
-        
- </div>        
-        
-      </aside> 
-     </div>
-     </div> 
-    
-    <div class="row">
-    <div class="col-sm-12 col-md-12 col-lg-12">
-        
-       
-       
-      <div id="accordion" class="mb-70">
-        
-       <div class="accordion-item opened">
-        <div class="accordion-header" data-toggle="collapse" data-target="#collapse1">
-         <a class="accordion-title" href="#">Standard Features</a>
-        </div> 
-        <div id="collapse1" class="collapse show" data-parent="#accordion">
-         <div class="accordion-body">
-          
+    'facts'       => [
+        'Maximum temperature'    => '1100&deg;C',
+        'Continuous temperature' => '1050&deg;C',
+        'Chamber capacity'       => '5 or 8 litres',
+    ],
+    'tables'      => [
+        [
+            'BCF11 Economy Chamber Furnace Specifications',
+            et_table(['Specification', 'BCF11/5', 'BCF11/8'], [
+            ['Capacity', '5 litres', '8 litres'],
+            ['Maximum temperature', '1100&deg;C', '1100&deg;C'],
+            ['Maximum continuous temperature', '1050&deg;C', '1050&deg;C'],
+            ['Chamber (H x W x D)', '150 x 150 x 225 mm', '180 x 190 x 235 mm'],
+            ['Outside (H x W x D)', '593 x 400 x 505 mm', '680 x 535 x 520 mm'],
+            ['Maximum power', '2.0 kW', '2.0 kW'],
+            ['Supply', '230 V, 1-phase', '230 V, 1-phase'],
+            ['Weight', '36 kg', '41 kg'],
+            ['Thermocouple', 'Type N', 'Type N'],
+            ['Datasheet', '<a href="https://elitefurnaces.com/datasheets/economy-chamber-furnaces-bcf-11-5.pdf" target="_blank" rel="noopener" aria-label="BCF11/5 datasheet, PDF">PDF</a>', '<a href="https://elitefurnaces.com/datasheets/economy-chamber-furnaces-bcf11-8.pdf" target="_blank" rel="noopener" aria-label="BCF11/8 datasheet, PDF">PDF</a>'],
+            ['Quote', '<a href="contactus?product=BCF11%2F5">Get a quote</a>', '<a href="contactus?product=BCF11%2F8">Get a quote</a>'],
+        ])
+        . '<p>Outside sizes are indicative.</p>',
+        ],
+    ],
+    'sections'    => [
+        [
+            'What Is an Economy Chamber Furnace Used For?',
+            '<p>The BCF11 is used for light-duty, general laboratory firing at up to 1100&deg;C. &ldquo;Light-duty&rdquo; means small samples and small loads, not heavy or production work.</p>
+<p>The BCF11 is our light-duty model, but it still has a programmable controller, a door safety switch, a chimney and a hearth tile as standard.</p>
+<p>If your test follows a published method, check the temperature, sample size and airflow it asks for before you choose. For ash tests, see our <a href="precision-ashing-furnaces">ashing furnaces</a>.</p>',
+            'Which one',
+        ],
+        [
+            'Standard Features',
+            '<p>Every BCF11 economy chamber furnace has:</p>
 <ul>
-<li> Two-sided panel heating elements of ceramic fibre containing wire spirals freely radiating from sinusoidal Grooves.</li>
-<li> Outer case manufactured from standard steel sheet finished with a tough yet attractive blue epoxy powder paint.</li>
-<li> Compact bench mounted design.</li>
-<li> Energy efficient, high quality, low thermal mass insulation.</li>
-<li> Vertically lifting door keeps the hot surface away from the User.</li>
-<li> ELITE PID controller offering 8 programs with 8 segments each. In addition, furnaces with Eurotherm controllers are also available.</li>
-<li> Type ‘N’ thermocouple.</li>
-<li> Positive break door safety switch that isolates heating elements from power supply when door is open.</li>
-<li> Small ceramic chimney and Hard Ceramic hearth tile are fitted as standard.</li>
-</ul> 
-         </div> 
-        </div>
-       </div> 
-       
-       <div class="accordion-item opened">
-        <div class="accordion-header" data-toggle="collapse" data-target="#collapse2">
-         <a class="accordion-title" href="#">Options</a>
-        </div>
-        <div id="collapse2" class="collapse show" data-parent="#accordion">
-         <div class="accordion-body">
-<ul>
-<li> Other multi-segment, multi-program storage controllers are available as an option.</li> 
-<li> Powered exhaust &amp; Chimney/ Chimney with fan.</li> 
-<li> Temperature Indicator, Overtemperature protection system.</li> 
-<li> Gas Inlet, Flowmeter.</li> 
-<li> Time Switch.</li> 
-<li> Ceramic Liners.</li> 
-<li> Access / Viewing Port.</li> 
-<li> Communications Software (I-Tools).</li> 
+<li>heating panels on two sides, with open wire spirals set in grooves in ceramic fibre</li>
+<li>low thermal mass insulation, which wastes less energy</li>
+<li>a door that lifts vertically and keeps its hot face away from the user</li>
+<li>a safety switch that cuts power to the elements when the door is opened</li>
+<li>an Elite PID controller that stores 8 programs, each with 8 segments</li>
+<li>a small ceramic chimney and a hard ceramic hearth tile</li>
+<li>a bench-mounted steel case with a blue epoxy powder finish</li>
+</ul>',
+            '',
+        ],
+        [
+            'Options',
+            '<ul>
+<li><strong>Over-temperature protection:</strong> a separate system that guards the furnace and the load.</li>
+<li><strong>Controllers:</strong> Eurotherm controllers, or others that store more programs.</li>
+<li><strong>Fume removal:</strong> a powered exhaust, or a chimney with a fan.</li>
+<li><strong>Gas:</strong> a gas inlet and a flowmeter.</li>
+<li><strong>Chamber:</strong> ceramic liners, or an access or viewing port.</li>
+<li><strong>Monitoring:</strong> a temperature indicator, a time switch and i-Tools software.</li>
 </ul>
-     </div>
-       </div>
-       </div> 
-       
-       
-       
-       <div class="accordion-item opened">
-        <div class="accordion-header" data-toggle="collapse" data-target="#collapse3">
-         <a class="accordion-title" href="#">Technical Details</a>
-        </div>
-        <div id="collapse3" class="collapse show" data-parent="#accordion">
-         <div class="accordion-body">
-      <table cellspacing="0" cellpadding="5" class="table table-bordered table-responsive">
-<thead>
-<tr>
- <td><strong>Model</strong></td>
- <td><strong>Max Temp (&deg;C)</strong></td>
- <td><strong>Max Cont (&deg;C)</strong></td>
- <td><strong>Internal Chamber<br/>Dimensions (mm)<br/>HxWxD</strong></td>
- <td><strong>External Case<br/>Dimensions (mm)<br/>HxWxD</strong></td>
- <td><strong>Chamber<br />Capacity<br /> (Litres)</strong></td>
- <td><strong>Max <br />Power<br /> (kW)</strong></td>
- <td><strong>Volts</strong></td>
- <td><strong>Phase</strong></td>
- <td><strong>Net Wt. (kg)</strong></td>
-  </tr>
-  </thead>
-<tbody>  
- <tr>
- <td>BCF11/3</td>
- <td>1100</td>
- <td>1050</td>
-<!-- <td>90x150x235</td>
- <td>490x433x446</td>
- <td>3</td>
- <td>2.0</td>
- <td>230</td>
- <td>1</td>
- <td>36</td> -->
- <td colspan="7">Discontinued</td>
-  </tr> 
-  <tr>
- <td>BCF11/5</td>
- <td>1100</td>
- <td>1050</td>
- <td>150x150x225</td>
- <td>593x400x505</td>
- <td>5</td>
- <td>2.0</td>
- <td>230</td>
- <td>1</td>
- <td>36</td>  
-  
-  </tr> 
-  <tr>
-<td>BCF11/8</td>
- <td>1100</td>
- <td>1050</td>
- <td>180x190x235</td>
- <td>680x535x520</td>
- <td>8</td>
- <td>2.0</td>
- <td>230</td>
- <td>1</td>
- <td>41</td>
-  </tr>
-<tr>
-<td>BCF11/15</td>
- <td>1100</td>
- <td>1050</td>
- <td colspan="7">Discontinued</td>
-</tr>
-<tr>
-<td>BCF11/25</td>
- <td>1100</td>
- <td>1050</td>
- <td colspan="7">Discontinued</td>
-</tr>
-<tr>
-<td>BCF11/30</td>
- <td>1100</td>
- <td>1050</td>
- <td colspan="7">Discontinued</td>
-</tr>
-<tr>
-<td>BCF11/45</td>
- <td>1100</td>
- <td>1050</td>
- <td colspan="7">Discontinued</td>
-</tr>
- <!--   <tr>
- <td>BCF11/15</td>
- <td>1100</td>
- <td>1100</td>
- <td>220x220x310</td>
- <td>585x550x510</td>
- <td>15</td>
- <td>3.0</td>
- <td>230</td>
- <td>1</td>
- <td>62</td>
-  </tr>
-  <tr>
- <td>BCF11/25</td>
- <td>1100</td>
- <td>1100</td>
- <td>250x250x400</td>
- <td>780x632x692</td>
- <td>25</td>
- <td>6.0</td>
- <td>230</td>
- <td>1</td>
- <td>67</td>
-  </tr>
-   <tr>
- <td>BCF11/30</td>
- <td>1100</td>
- <td>1100</td>
- <td>203x305x454</td>
- <td>892x803x740</td>
- <td>30</td>
- <td>6.0</td>
- <td>230</td>
- <td>1</td>
- <td>115</td>
-  </tr>  
-  <tr>
- <td>BCF11/45</td>
- <td>1100</td>
- <td>1100</td>
- <td>305x305x454</td>
- <td>892x803x740</td>
- <td>45</td>
- <td>6.0</td>
- <td>230</td>
- <td>1</td>
- <td>120</td>
-  </tr>  -->
-  </tbody>
-</table>
+<p>The <a href="chamber-furnaces-options-and-accessories">chamber furnace accessories</a> page explains the options.</p>',
+            'Options',
+        ],
+        [
+            'Is the BCF11 Right for Your Work?',
+            '<p>Choose the BCF11 for small, light loads at up to 1050&deg;C for long periods. Choose another range if you need more heat, faster cycles or a stronger furnace.</p>'
+        . et_table(['Your work', 'Furnace to choose'], [
+            ['Light, general firing up to 1100&deg;C', 'Economy BCF11'],
+            ['General heat treatment up to 1200 or 1300&deg;C', '<a href="general-purpose-chamber-furnaces-bcf">General purpose BCF12 and BCF13</a>'],
+            ['Many short cycles with light to medium loads', '<a href="rapid-heating-chamber-furnaces">Rapid heating BCFR12 and BCFR13</a>'],
+            ['Work at 1400 to 1600&deg;C', '<a href="high-temperature-chamber-furnaces">High temperature chamber furnaces</a>'],
+        ])
+        . '<p>For the full choice, see all <a href="laboratory-heating-solutions">laboratory chamber furnaces</a> or every <a href="chamber-heating-solutions">chamber furnace</a> we make.</p>',
+            '',
+        ],
+    ],
+    'faq_heading' => 'FAQs &ndash; Economy Chamber Furnaces',
+    'faqs'        => [
+        [
+            'What Is an Economy Chamber Furnace?',
+            '<p>An economy chamber furnace is a small bench furnace for light laboratory heating. It has a box-shaped chamber with a door at the front. Our economy model is the BCF11, which reaches 1100&deg;C and comes with a 5 or 8 litre chamber.</p>',
+        ],
+        [
+            'What Temperature Does the BCF11 Reach?',
+            '<p>The BCF11 reaches a maximum of 1100&deg;C. Its continuous limit is 1050&deg;C, so use that figure for long holds. If you often work above 1050&deg;C, a general purpose furnace rated to 1200 or 1300&deg;C is a better choice.</p>',
+        ],
+        [
+            'What Sizes Does the BCF11 Come In?',
+            '<p>The BCF11 comes in two sizes. The BCF11/5 holds 5 litres, with a chamber 150 mm high, 150 mm wide and 225 mm deep. The BCF11/8 holds 8 litres, with a chamber 180 mm high, 190 mm wide and 235 mm deep.</p>',
+        ],
+        [
+            'Does the BCF11 Come With a Programmable Controller?',
+            '<p>Yes. The BCF11 has an Elite PID controller as standard. It stores 8 programs, and each program can have 8 segments, such as a heating step or a timed hold. Eurotherm controllers are available as an alternative.</p>',
+        ],
+        [
+            'Do I Need Over-Temperature Protection?',
+            '<p>We suggest over-temperature protection if the furnace runs unattended or the samples are valuable. It is a separate system, so it can still act if the main controller fails. It is an option on the BCF11, so ask for it when you order.</p>',
+        ],
+    ],
+    'send'        => ['Model or chamber size', 'Maximum temperature', 'What you will heat', 'Atmosphere'],
+    'related'     => [
+        ['air-re-circulating-furnace-750-c-maximum', 'assets/images/products/air-re-circulating-furnaces.webp', 'Air re-circulating furnace, 750&deg;C', ''],
+        ['chamber-furnaces-with-embedded-slab-heating-elements', 'assets/images/products/general-purpose-chamber-furnaces.webp', 'Chamber furnaces with slab heating elements', ''],
+        ['high-temperature-chamber-furnaces-1700-c-to-1800-c-maximum', 'assets/images/products/high-temperature-chamber-furnaces-1700-c-to-1800-c-maximum.webp', 'Chamber furnaces to 1800&deg;C', ''],
+        ['top-loading-chamber-furnaces', 'assets/images/products/top-loading-chamber-furnaces.webp', 'Top loading furnaces', ''],
+        ['bottom-loading-chamber-furnaces', 'assets/images/products/bottom-loading-chamber-furnaces.webp', 'Bottom loading furnaces', ''],
+    ],
+];
 
-<p style="background:#ffbebe; color:#000000; padding:5px; display:inline;"><b style="color: #e10019;">Custom Designed</b> For all Chamber furnaces, Elite Thermal manufactures custom-built furnaces. Please contact us with your requirement.</p>
-
-     </div>
-       </div>
-       </div>
-       
-       
-       
-       
-       
-      </div> 
-
-       
-     </div>
-    
-    </div>
-    
-      <h6 class="related-products-title text-center-xs mb-25">Related Products</h6>
-       
-       <div class="row">
-     <div class="col-12">
-      <div class="slick-carousel mb-70"
-       data-slick='{"slidesToShow": 3, "slidesToScroll": 1, "autoplay": true, "arrows": true, "dots": false, "responsive": [ {"breakpoint": 992, "settings": {"slidesToShow": 2}}, {"breakpoint": 767, "settings": {"slidesToShow": 1}}, {"breakpoint": 480, "settings": {"slidesToShow": 1}}]}'>
-       
-              <div class="col-sm-6 col-md-6 col-lg-3">
-        <div class="product-item">
-         <div class="product-img">
-          <a href="air-re-circulating-furnace-750-c-maximum"><img src="assets/images/products/air-re-circulating-furnaces.webp" alt="Air Re-circulating Furnaces" loading="lazy" /></a>
-           
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="air-re-circulating-furnace-750-c-maximum">Air Re-circulating Furnaces</a></h4>
-           
-         </div> 
-        </div> 
-       </div>
-                             <div class="col-sm-6 col-md-6 col-lg-3">
-        <div class="product-item">
-         <div class="product-img">
-        <a href="rapid-heating-chamber-furnaces"><img src="assets/images/products/rapid-heating-chamber-furnaces.webp" alt="Rapid Heating Chamber Furnaces" /></a>  
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="rapid-heating-chamber-furnaces">Rapid Heating Chamber Furnaces</a></h4>
-           
-         </div> 
-        </div> 
-       </div>
-                     <div class="col-sm-6 col-md-6 col-lg-3">
-        <div class="product-item">
-         <div class="product-img">
-        <a href="chamber-furnaces-with-embedded-slab-heating-elements"><img src="assets/images/products/general-purpose-chamber-furnaces.webp" alt="General Purpose Chamber Furnaces" /></a>
-           
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="chamber-furnaces-with-embedded-slab-heating-elements">General Purpose Chamber Furnaces</a></h4>
-           
-         </div> 
-        </div> 
-       </div>
-                     <div class="col-sm-6 col-md-6 col-lg-3">
-        <div class="product-item">
-         <div class="product-img">
-         <a href="high-temperature-chamber-furnaces"><img src="assets/images/products/high-temperature-chamber-furnaces.webp" alt="High Temperature Chamber Furnaces" /></a>
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="high-temperature-chamber-furnaces">High Temperature Chamber Furnaces</a></h4>
-           
-         </div> 
-        </div> 
-       </div>
-               
-                <div class="col-sm-6 col-md-6 col-lg-3">
-        <div class="product-item">
-         <div class="product-img">
-         <a href="high-temperature-chamber-furnaces-1700-c-to-1800-c-maximum"><img src="assets/images/products/high-temperature-chamber-furnaces-1700-c-to-1800-c-maximum.webp" alt="High Temperature Chamber Furnaces" /></a>
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="high-temperature-chamber-furnaces-1700-c-to-1800-c-maximum">High Temperature Chamber Furnaces</a></h4>
-           
-         </div> 
-        </div> 
-       </div>
-           
-              <div class="col-sm-6 col-md-6 col-lg-6">
-        <div class="product-item">
-         <div class="product-img">
-          <a href="top-loading-chamber-furnaces"><img src="assets/images/products/top-loading-chamber-furnaces.webp" alt="Top Loading Chamber Furnaces" loading="lazy" /></a>
-           
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="top-loading-chamber-furnaces">Top Loading Chamber Furnaces</a></h4>
-           
-         </div> 
-        </div> 
-       </div>
-                     <div class="col-sm-6 col-md-6 col-lg-6">
-        <div class="product-item">
-         <div class="product-img">
-          <a href="bottom-loading-chamber-furnaces"><img src="assets/images/products/bottom-loading-chamber-furnaces.webp" alt="Bottom Loading Chamber Furnaces" loading="lazy" /></a>
-           
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="bottom-loading-chamber-furnaces">Bottom Loading Chamber Furnaces</a></h4>
-           
-         </div> 
-        </div> 
-       </div>
-            
-       
-       
-       
-      
-      </div><!-- /.carousel -->
-     </div><!-- /.col-12 -->
-    </div>    
-  
-   </div><!-- /.container -->
-  </section>
- 
- 
- 
- 
- 
-  
- 
- 
- 
-
-
-
-
-
-
-
- 
-
- <!-- ========================
-      Footer
-    ========================== -->
-    
-<?php require __DIR__ . '/includes/footer.php'; ?>
+require __DIR__ . '/includes/templates/product.php';

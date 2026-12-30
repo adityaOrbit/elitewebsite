@@ -152,3 +152,8 @@ span.nav-title {
   color: #1f3476;
   text-transform: capitalize;
 }
+
+/* Small laptops and landscape tablets: keep the Sylab logo clear of the menu */
+@media (min-width: 992px) and (max-width: 1199px) {
+  .header .sylablogo { margin-left: 0; }
+}

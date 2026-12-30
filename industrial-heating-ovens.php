@@ -1,336 +1,147 @@
 <?php
 $page = [
-    'title'       => 'High Temperature Industrial Ovens to 600&deg;C | Elite Furnaces',
-    'description' => 'High temperature industrial ovens to 600&deg;C for drying, curing, annealing and heat treatment. 30 to 1000 litres, custom sizes. UK-made, supplied worldwide.',
+    'title'       => 'High Temperature Industrial Ovens UK | Elite Furnaces',
+    'description' => 'High temperature industrial ovens up to 600&deg;C for drying, curing and heat treatment. Capacities up to 1000 litres, with bespoke options. UK manufacturer.',
     'keywords'    => 'industrial ovens, industrial drying oven, used industrial ovens, small industrial oven, industrial convection oven, industrial curing oven, industrial electric oven, large industrial ovens, industrial baking oven, high temperature industrial oven, drying oven industrial, industrial lab oven, industrial oven service, industrial heating oven, oven for industrial use, industrial oven electric, industrial sized oven, industrial oven service near me, heating oven industrial, industrial oven companies, industrial range, industrial hot air oven, industrial small oven, industrial ovens and furnaces, industrial oven temperature, custom industrial ovens
 , best industrial ovens, hot air oven industrial, electric oven for industrial use, industrial oven safety, industrial oven baking, used industrial furnaces, best industrial oven cleaner, convection industrial oven, industrial rotary oven, industrial range oven Industrial heat treat, Heavy Duty Ovens, Minimum Free Space Ovens, BAF series, BAF Series Laboratory Ovens, Air Re-circulating Furnace',
-    'image'       => 'https://elitefurnaces.com/assets/images/products/industrial-heating-ovens.webp',
+    'image'       => 'https://elitefurnaces.com/assets/images/products/high-temperature-ovens.webp',
 ];
-ob_start(); ?>
-<script type="application/ld+json">{
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-        {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://elitefurnaces.com"
-        },
-        {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Products",
-            "item": "https://elitefurnaces.com/furnace-products"
-        },
-        {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Ovens",
-            "item": "https://elitefurnaces.com/industrial-heating-ovens"
-        }
-    ]
-}</script>
-<script type="application/ld+json">{
-    "@context": "https://schema.org",
-    "@type": "CollectionPage",
-    "name": "High Temperature Industrial Ovens to 600\u00b0C | Elite Furnaces",
-    "description": "High temperature industrial ovens to 600\u00b0C for drying, curing, annealing and heat treatment. 30 to 1000 litres, custom sizes. UK-made, supplied worldwide.",
-    "url": "https://elitefurnaces.com/industrial-heating-ovens",
-    "image": "https://elitefurnaces.com/assets/images/products/industrial-heating-ovens.webp",
-    "publisher": {
-        "@type": "Organization",
-        "name": "Elite Thermal Systems Ltd",
-        "url": "https://elitefurnaces.com/",
-        "logo": "https://elitefurnaces.com/assets/images/logo/elitelogo.png"
-    },
-    "mainEntity": {
-        "@type": "ItemList",
-        "numberOfItems": 5,
-        "itemListElement": [
-            {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "High Temperature Ovens (BAF)",
-                "url": "https://elitefurnaces.com/high-temperature-ovens"
-            },
-            {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "Heavy Duty Ovens (200\u00b0C to 600\u00b0C)",
-                "url": "https://elitefurnaces.com/heavy-duty-ovens"
-            },
-            {
-                "@type": "ListItem",
-                "position": 3,
-                "name": "General Purpose Incubators",
-                "url": "https://elitefurnaces.com/general-purpose-incubators"
-            },
-            {
-                "@type": "ListItem",
-                "position": 4,
-                "name": "General Purpose Oven"
-            },
-            {
-                "@type": "ListItem",
-                "position": 5,
-                "name": "Custom Ovens",
-                "url": "https://elitefurnaces.com/precision-custom-ovens"
-            }
-        ]
-    }
-}</script>
-<!-- Product Schema End -->
-<?php
-$page['head'] = ob_get_clean();
-require __DIR__ . '/includes/header.php';
-?>
-    <!-- ========================
-       page title 
-    =========================== -->
-    <section class="page-title-layout2 page-title-light text-center pb-0 bg-overlay bg-parallax">
-      <div class="bg-img"><img src="assets/images/page-titles/10.webp" alt="Ovens" /></div>
-      <div class="container">
-        <div class="row">
-          <div class="col-sm-12 col-md-12 col-lg-12 col-xl-6 offset-xl-3">
-            <h1 class="pagetitle-heading">High Temperature Industrial Ovens up to 600&deg;C</h1>
-             
-          </div><!-- /.col-xl-6 -->
-        </div><!-- /.row -->
-      </div><!-- /.container -->
-      <div class="breadcrumb-area">
-        <div class="container">
-          <nav>
-            <ol class="breadcrumb justify-content-center mb-0">
-              <li class="breadcrumb-item">
-                <a href="./"><i class="icon-home"></i> <span>Home</span></a>
-              </li>
-              <li class="breadcrumb-item">
-                <a href="furnace-products"><i class="icon-home"></i> <span>Products</span></a>
-              </li>
-              <li class="breadcrumb-item active" aria-current="page">Ovens</li>
-            </ol>
-          </nav>
-        </div><!-- /.container -->
-      </div><!-- /.breadcrumb-area -->
-    </section><!-- /.page-title -->
 
-    <!-- ========================
-        Services Layout 1
-    =========================== -->
-    <section class="services-layout1">
-      <div class="container">
+require_once __DIR__ . '/includes/templates/parts.php';
 
-        <div class="row">
-          <div class="col-sm-12 col-md-12 col-lg-12 text-center">
-              <p class="mb-30" style="font-size:17px;">A high temperature industrial oven circulates heated air around a load to dry, cure, anneal, temper or stress-relieve parts and materials at up to 600&deg;C. The right oven comes down to the working temperature, the chamber volume and how evenly the load has to heat. Industrial ovens from Elite Thermal (Elite Furnaces) reach 600&deg;C, with chambers from 30 to 1000 litres and larger sizes built to order.</p>
-              <p class="mb-30" style="font-size:17px;">Front-loading BAF400, BAF500 and BAF600 ovens heat with mineral-insulated elements in side ducts, and a fan recirculates the air over the load for even heating. Heavy duty ovens take larger batches, and general purpose incubators and hot air sterilisers cover low-temperature work up to 250&deg;C.</p>
-              <p class="mb-30" style="font-size:17px;">Elite Thermal also designs and builds custom industrial process ovens in the UK, from 730-litre annealing ovens to multi-compartment curing ovens, and supplies them to industry and laboratories in the UK and worldwide.</p>
-          </div>
-        </div>
-        <div class="row mt-50">
-          <div class="col-12">
-            <h2 class="fw-bold mb-4 faq-titles">Industrial Oven Range</h2>
-          </div>
-        </div>
-        <div class="row">
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="high-temperature-ovens"><img src="assets/images/products/high-temperature-ovens.webp" alt="High Temperature Ovens (BAF)" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="high-temperature-ovens">High Temperature Ovens (BAF)</a>
-                </h3>
-                <p class="service-desc">Front-loading, fan-recirculated ovens for drying, curing and tempering at 400&deg;C, 500&deg;C or 600&deg;C, in 30, 50 and 120 litres.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="heavy-duty-ovens"><img src="assets/images/products/heavy-duty-ovens.webp" alt="Heavy Duty Ovens (200&deg;C to 600&deg;C)" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="heavy-duty-ovens">Heavy Duty Ovens (200&deg;C to 600&deg;C)</a>
-                </h3>
-                <p class="service-desc">Robust batch ovens up to 1000 litres; larger chambers built to the process.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="general-purpose-incubators"><img src="assets/images/products/general-purpose-incubators.webp" alt="General Purpose Incubators" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="general-purpose-incubators">General Purpose Incubators</a>
-                </h3>
-                <p class="service-desc">Incubators and wax incubators to 100&deg;C, hot air sterilisers to 250&deg;C.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <img src="assets/images/products/general-purpose-oven.webp" alt="General Purpose Oven" />
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  General Purpose Oven
-                </h3>
-              </div>
-            </div>
-          </div>
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-                <a href="precision-custom-ovens"><img src="assets/images/products/custom-ovens.webp" alt="Custom Ovens" /></a>
-              </div>
-              <div class="service-body text-center">
-                <h3 class="service-title">
-                  <a href="precision-custom-ovens">Custom Ovens</a>
-                </h3>
-                <p class="service-desc">Ovens built around the process: chamber size, jigs, compartments, linings and controls.</p>
-              </div>
-            </div>
-          </div>
-        </div><!-- /.row -->
-        <div class="row mt-50">
-          <div class="col-12">
-            <h2 class="fw-bold mb-4 faq-titles">Which Industrial Oven Do I Need?</h2>
-            <p class="mb-20" style="font-size:16px;">Your process sets the temperature. The temperature and load size decide the oven. For work up to 250&deg;C, such as incubation, sterilising and drying, a general-purpose incubator, hot-air steriliser or BAF oven is usually enough. Curing, tempering and stress relieving up to 600&deg;C run in a BAF oven for smaller loads or a heavy-duty oven for large batches. Above 600&deg;C, the work needs a chamber furnace. The table below matches each process with the oven built for it, including custom ovens built for specific processes.</p>
-            <div class="table-responsive">
-              <table cellspacing="0" cellpadding="5" class="table table-bordered">
-                <thead>
-                  <tr><th>Process</th><th>Usual temperature</th><th>Oven</th></tr>
-                </thead>
-                <tbody>
-                    <tr><td><strong>Incubation and wax embedding</strong></td><td>Up to 100&deg;C</td><td>General purpose incubators (GPI, GPIW)</td></tr>
-                    <tr><td><strong>Hot-air sterilising of glassware and instruments</strong></td><td>Up to 250&deg;C</td><td>Hot air steriliser (GPIS)</td></tr>
-                    <tr><td><strong>Drying and moisture removal</strong></td><td>Up to 250&deg;C</td><td>BAF high temperature ovens; heavy duty ovens for large batches</td></tr>
-                    <tr><td><strong>Curing powder-coated and painted parts</strong></td><td>Around 180&ndash;250&deg;C</td><td>Heavy duty ovens; custom multi-compartment ovens (Elite built a 400&deg;C curing oven with 27-litre compartments)</td></tr>
-                    <tr><td><strong>Tempering, ageing and stress relieving metal parts</strong></td><td>Up to 600&deg;C</td><td>BAF ovens (400, 500 or 600&deg;C); heavy duty ovens for large parts</td></tr>
-                    <tr><td><strong>Annealing glass</strong></td><td>Up to 600&deg;C</td><td>Custom ovens (Elite built a 600&deg;C, 730-litre oven for annealing thermionic valve glass envelopes)</td></tr>
-                    <tr><td><strong>Thermal testing of insulation materials</strong></td><td>300&ndash;600&deg;C</td><td>Custom ovens (Elite built a dual-oven test rig for 300 &times; 300 mm samples)</td></tr>
-                    <tr><td><strong>Ashing, sintering and other work above 600&deg;C</strong></td><td>600&ndash;1800&deg;C</td><td>Chamber furnaces</td></tr>
-                </tbody>
-              </table>
-            </div>
-            <p class="mb-20" style="font-size:16px;">Work above 600&deg;C, such as ashing and sintering, runs in a <a href="chamber-heating-solutions">chamber furnace</a>, and coal moisture testing runs in a <a href="minimum-free-space-oven">minimum free space oven</a>.</p>
-          </div>
-        </div>
+$category = [
+    'name'          => 'Industrial Ovens',
+    'h1'            => 'High Temperature Industrial Ovens up to 600&deg;C',
+    'intro'         => '<p>Elite Thermal Systems (Elite Furnaces) manufactures high-temperature industrial ovens in the UK for drying, curing, tempering, and heat treatment applications. Its industrial heating ovens reach temperatures up to 600&deg;C, with chamber capacities ranging from 30 liters to 1000 liters and bespoke designs available for larger or specialized processes.</p>
+<p>The BAF high-temperature oven range offers 400&deg;C, 500&deg;C, and 600&deg;C models in 30, 50, and 120-liter capacities. Heavy-duty industrial ovens are available for larger production loads, while general-purpose ovens, incubators, and custom-built thermal process ovens support a wider range of laboratory and industrial applications.</p>',
+    'image'         => 'assets/images/products/high-temperature-ovens.webp',
+    'crumbs'        => [
+        './'               => 'Home',
+        'furnace-products' => 'Products',
+    ],
+    'facts'         => [
+        'Maximum temperature' => 'Up to 600&deg;C',
+        'Capacity'            => '30 to 1000 litres',
+    ],
+    'range_heading' => 'Industrial Ovens from Elite Thermal',
+    'cards'         => [
+        [
+            'high-temperature-ovens',
+            'assets/images/products/high-temperature-ovens.webp',
+            'High Temperature Ovens (BAF) up to 600&deg;C',
+            'Front-loading, fan-recirculated ovens for drying, curing and tempering at 400&deg;C, 500&deg;C or 600&deg;C, in 30, 50 and 120 litres.',
+            [
+                'Maximum temperature' => '400, 500 or 600&deg;C',
+                'Capacity'            => '30, 50 or 120 litres',
+                'Supply'              => '230 V single-phase',
+            ],
+        ],
+        [
+            'heavy-duty-ovens',
+            'assets/images/products/heavy-duty-ovens.webp',
+            'Heavy Duty Ovens, 200&deg;C to 600&deg;C',
+            'Robust batch ovens up to 1000 litres; larger chambers built to the process.',
+            [
+                'Maximum temperature' => '200 to 600&deg;C',
+                'Capacity'            => 'Up to 1000 litres',
+            ],
+        ],
+        [
+            'general-purpose-ovens',
+            'assets/images/products/general-purpose-oven.webp',
+            'General Purpose Ovens up to 300&deg;C',
+            '',
+            [
+                'Maximum temperature' => '250 or 300&deg;C',
+                'Air movement'        => 'Natural or fan',
+            ],
+        ],
+        [
+            'general-purpose-incubators',
+            'assets/images/products/general-purpose-incubators.webp',
+            'Incubators and Hot Air Sterilisers',
+            'Incubators and wax incubators to 100&deg;C, hot air sterilisers to 250&deg;C.',
+            [
+                'Maximum temperature' => '100 or 250&deg;C',
+                'Air movement'        => 'Natural or fan',
+            ],
+        ],
+        ['precision-custom-ovens', 'assets/images/products/custom-ovens.webp', 'Custom Ovens', 'Ovens built around the process: chamber size, jigs, compartments, linings and controls.'],
+    ],
+    'range_after'   => '<h3>Oven Range at a Glance</h3>'
+        . et_table(['Oven', 'Temperature', 'Sizes and key specifications'], [
+            ['<a href="high-temperature-ovens">BAF high temperature ovens</a>', '400&deg;C, 500&deg;C or 600&deg;C', '30, 50 and 120 litres; load heights of 200, 275 and 450 mm; rated power 2 to 6 kW on a 230 V single-phase supply'],
+            ['<a href="heavy-duty-ovens">Heavy duty ovens</a>', '200&deg;C to 600&deg;C', 'Up to 1000 litres; bigger chambers designed to order'],
+            ['<a href="general-purpose-ovens">General purpose ovens</a>', 'From 40&deg;C, with models to 250&deg;C and 300&deg;C', 'Natural convection or fan'],
+            ['<a href="general-purpose-incubators">General purpose incubators</a>', 'Up to 100&deg;C; hot air steriliser 30&deg;C to 250&deg;C', 'Includes a wax incubator'],
+            ['<a href="precision-custom-ovens">Custom ovens</a>', 'To suit the process', 'Chamber size, compartments, jigs and controls built to order'],
+        ]),
+    'sections'      => [
+        [
+            'Drying, Curing and Heat Treatment Ovens: Which Do You Need?',
+            '<p>Choose an industrial oven by the highest temperature your process needs, then by the size of the load. For processes between 600&deg;C and 700&deg;C, Elite Thermal makes the <a href="air-re-circulating-furnace-750-c-maximum">BAF7 air recirculating furnace</a> (750&deg;C maximum, 700&deg;C continuous). For higher temperatures, Elite Thermal <a href="chamber-heating-solutions">chamber furnaces</a> reach 1800&deg;C.</p>'
+        . et_table(['Process', 'Oven maximum temperature', 'Elite Thermal oven'], [
+            ['Incubation, including wax incubation', '100&deg;C', 'General purpose incubators'],
+            ['Hot air sterilising', '250&deg;C', 'Hot air steriliser'],
+            ['Drying and general heating', '250 or 300&deg;C', 'General purpose ovens'],
+            ['Drying, curing and heat treatment of small batches', '400, 500 or 600&deg;C', 'BAF high temperature ovens'],
+            ['Drying, curing and heat treatment of large batches', '200 to 600&deg;C', 'Heavy duty ovens'],
+            ['Coal and coke moisture testing to ISO and ASTM methods (at 105&deg;C)', '210&deg;C', 'Minimum free space oven'],
+            ['Lower-temperature annealing, stress relieving, tempering and normalising', '750&deg;C (700&deg;C continuous)', 'BAF7 air recirculating furnace'],
+        ]),
+        ],
+        [
+            'What Is an Industrial Oven, and How Does It Work?',
+            '<p>An industrial oven is an insulated chamber that heats a load with hot air. Most industrial ovens use a fan to move the air, which engineers call forced convection; some laboratory ovens rely on natural convection. At oven temperatures, the moving air carries heat to every surface of the load, including surfaces the heating elements cannot see. At furnace temperatures, radiation from the elements does more of the work.</p>
+<p>In an Elite Thermal BAF fan oven, a fan draws air from the rear of the chamber and passes it over heating elements in ducts on each side. The heated air enters the chamber at the front, flows over the load and returns to the fan. A small part of the air is vented from the top of the chamber, so fumes can go to the customer&rsquo;s extraction system. A microprocessor PID controller holds the set temperature.</p>',
+        ],
+        [
+            'Industrial Oven or Furnace?',
+            '<p>Choose an industrial oven for drying, curing and heat treatment up to 600&deg;C, where even heating through the load matters most. Choose a furnace for higher temperatures.</p>
+<p>The Elite Thermal BAF7 air recirculating furnace bridges ovens and furnaces. It circulates air like an oven but reaches 750&deg;C, with a maximum continuous temperature of 700&deg;C, for annealing, stress relieving, tempering and normalising.</p>',
+        ],
+        [
+            'Need an Industrial Oven Designed for Your Process?',
+            '<p>Tell us your required temperature, chamber size and load specifications. Our team can recommend a standard industrial oven or design a bespoke solution to meet your process requirements.</p>
+<p><a class="et-btn" href="contactus">Discuss Your Oven Requirements</a></p>',
+        ],
+        [
+            'Ovens for Laboratories and Coal Testing',
+            '<p>For laboratory work, Elite Thermal makes <a href="general-purpose-ovens">laboratory ovens</a> for drying and heating up to 300&deg;C, incubators up to 100&deg;C and BAF high temperature ovens up to 600&deg;C. For coal laboratories, the Elite Thermal <a href="minimum-free-space-oven">minimum free space oven</a> dries coal and coke samples at 105&deg;C for moisture testing. The MFSO-ISO uses nitrogen, to BS ISO 11722 and BS ISO 687. The MFSO-ASTM uses air, to ASTM D3173. Its maximum temperature is 210&deg;C.</p>',
+        ],
+    ],
+    'send'          => ['Maximum temperature', 'Chamber size', 'What you will heat', 'Power supply on site'],
+    'faq_heading'   => 'Industrial Oven FAQs',
+    'faqs'          => [
+        [
+            'What Temperature Can an Industrial Oven Reach?',
+            '<p>Elite Thermal industrial ovens reach up to 600&deg;C. BAF ovens are built for 400&deg;C, 500&deg;C or 600&deg;C, and heavy duty ovens for 200&deg;C to 600&deg;C. General purpose ovens reach 250&deg;C or 300&deg;C, and incubators 100&deg;C.</p>',
+        ],
+        [
+            'Can an Industrial Oven Reach 1000&deg;C?',
+            '<p>Elite Thermal industrial ovens reach temperatures up to 600&deg;C. For applications requiring higher temperatures, the BAF7 air recirculating furnace reaches 750&deg;C, while Elite Thermal chamber furnaces are available up to 1800&deg;C. The appropriate equipment depends on the required temperature and the heat treatment process.</p>',
+        ],
+        [
+            'What Is the Difference Between a Laboratory Oven and an Industrial Oven?',
+            '<p>A laboratory oven is a bench or floor-standing oven for samples and small batches. An industrial oven is built for production batches and larger loads. Elite Thermal BAF ovens, from 30 to 120 litres, suit laboratory work, and its heavy duty ovens hold up to 1000 litres for larger loads.</p>',
+        ],
+        [
+            'What Size Industrial Oven Do I Need?',
+            '<p>The right industrial oven holds your largest load with space around it for the air to flow. Check the maximum load height as well as the volume: a 120 litre BAF oven takes loads up to 450 mm high.</p>',
+        ],
+        [
+            'How Even Is the Temperature in an Industrial Oven?',
+            '<p>Temperature uniformity depends on the oven design, operating temperature, and load arrangement. Elite Thermal\'s BAF high-temperature ovens use air recirculation to promote even heating. The 50-litre BAF fan models are specified with temperature uniformity of &plusmn;5&deg;C. Contact Elite Thermal for the uniformity specifications of other models and configurations.</p>',
+        ],
+        [
+            'Can Industrial Ovens Be Customised?',
+            '<p>Yes. Elite Thermal builds ovens to suit the process, with options such as compartments, jigs, rotating fixtures and controls.</p>',
+        ],
+        [
+            'How Much Does an Industrial Oven Cost?',
+            '<p>The price of an industrial oven depends on the maximum temperature, the chamber size, the controller and options such as extra shelves or over-temperature protection. Send Elite Thermal your process details for a quote.</p>',
+        ],
+    ],
+];
 
-      </div><!-- /.container -->
-    </section><!-- /.Services Layout 1 -->
-
- <link rel="stylesheet" href="assets/css/faqs.css">
- <section class="py-7 faq-section1">
-  <div class="container">
-    <div class="row">
-      <div class="col-lg-12">
-        <h2 class="fw-bold mb-4 faq-titles">FAQs &ndash; Industrial Ovens</h2>
-
-        <div class="mb-4">
-          <h3 class="fw-bold faq-question">What is a high temperature industrial oven?</h3>
-          <p class="faq-answer">A high temperature industrial oven is an insulated, fan-assisted chamber that heats loads in circulating air, usually between 250&deg;C and 600&deg;C. Manufacturers and laboratories use it to dry, cure, anneal, temper, age and stress-relieve parts and materials. Work above about 600&deg;C moves to a furnace.</p>
-        </div>
-
-        <div class="mb-4">
-          <h3 class="fw-bold faq-question">What is the difference between an industrial oven and a furnace?</h3>
-          <p class="faq-answer">An industrial oven heats mainly by moving hot air over the load, which gives even heating up to about 600&deg;C. A furnace heats mainly by radiation from its elements and reaches 1000&deg;C to 1800&deg;C. Elite Thermal builds both: ovens to 600&deg;C and chamber furnaces to 1800&deg;C.</p>
-        </div>
-
-        <div class="mb-4">
-          <h3 class="fw-bold faq-question">What temperature can Elite Thermal industrial ovens reach?</h3>
-          <p class="faq-answer">The BAF400, BAF500 and BAF600 high temperature ovens are built for 400&deg;C, 500&deg;C or 600&deg;C. (The BAF7 is a different product: a 750&deg;C air re-circulating chamber furnace.) Heavy duty ovens work from 200&deg;C to 600&deg;C. General purpose incubators run up to 100&deg;C and hot air sterilisers up to 250&deg;C.</p>
-        </div>
-
-        <div class="mb-4">
-          <h3 class="fw-bold faq-question">What size industrial oven do I need?</h3>
-          <p class="faq-answer">Size the oven by your largest load plus room for air to flow around it, because moving air does the heating. BAF ovens come in 30, 50 and 120 litres, heavy duty ovens go up to 1000 litres, and Elite Thermal builds larger ovens to order.</p>
-        </div>
-
-        <div class="mb-4">
-          <h3 class="fw-bold faq-question">Can industrial ovens be customised?</h3>
-          <p class="faq-answer">Yes. Elite Thermal builds custom ovens around the process: chamber size, jigs, rotating fixtures, compartments, corrosion-resistant linings and controls. Past builds include a 730-litre oven for annealing glass, a 400&deg;C oven with 27-litre compartments for curing powder-coated parts, and a rotating-jig oven for acid digestion vessels.</p>
-        </div>
-
-        <div class="mb-4">
-          <h3 class="fw-bold faq-question">How much does an industrial oven cost?</h3>
-          <p class="faq-answer">The price depends on maximum temperature, chamber volume, controller and options such as extra shelves or a reinforced base. Elite Thermal quotes within 24 hours.</p>
-        </div>
-        <p class="mb-0" style="font-size:16px;"><a href="contactus">Contact Us</a></p>
-      </div>
-    </div>
-  </div>
- </section>
-
- <script type="application/ld+json">{
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-        {
-            "@type": "Question",
-            "name": "What is a high temperature industrial oven?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "A high temperature industrial oven is an insulated, fan-assisted chamber that heats loads in circulating air, usually between 250\u00b0C and 600\u00b0C. Manufacturers and laboratories use it to dry, cure, anneal, temper, age and stress-relieve parts and materials. Work above about 600\u00b0C moves to a furnace."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "What is the difference between an industrial oven and a furnace?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "An industrial oven heats mainly by moving hot air over the load, which gives even heating up to about 600\u00b0C. A furnace heats mainly by radiation from its elements and reaches 1000\u00b0C to 1800\u00b0C. Elite Thermal builds both: ovens to 600\u00b0C and chamber furnaces to 1800\u00b0C."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "What temperature can Elite Thermal industrial ovens reach?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "The BAF400, BAF500 and BAF600 high temperature ovens are built for 400\u00b0C, 500\u00b0C or 600\u00b0C. (The BAF7 is a different product: a 750\u00b0C air re-circulating chamber furnace.) Heavy duty ovens work from 200\u00b0C to 600\u00b0C. General purpose incubators run up to 100\u00b0C and hot air sterilisers up to 250\u00b0C."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "What size industrial oven do I need?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Size the oven by your largest load plus room for air to flow around it, because moving air does the heating. BAF ovens come in 30, 50 and 120 litres, heavy duty ovens go up to 1000 litres, and Elite Thermal builds larger ovens to order."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "Can industrial ovens be customised?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. Elite Thermal builds custom ovens around the process: chamber size, jigs, rotating fixtures, compartments, corrosion-resistant linings and controls. Past builds include a 730-litre oven for annealing glass, a 400\u00b0C oven with 27-litre compartments for curing powder-coated parts, and a rotating-jig oven for acid digestion vessels."
-            }
-        },
-        {
-            "@type": "Question",
-            "name": "How much does an industrial oven cost?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "The price depends on maximum temperature, chamber volume, controller and options such as extra shelves or a reinforced base. Elite Thermal quotes within 24 hours."
-            }
-        }
-    ]
-}</script>
-
-
-
-
- 
-
- <!-- ========================
-      Footer
-    ========================== -->
-    
-<?php require __DIR__ . '/includes/footer.php'; ?>
+require __DIR__ . '/includes/templates/category.php';

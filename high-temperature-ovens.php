@@ -1,479 +1,129 @@
 <?php
 $page = [
-    'title'       => 'High Temperature Ovens - BAF Series - Elite Furnaces',
-    'description' => 'The high temperature consistency offered by these lab ovens is higher than that of natural convection ones.',
+    'title'       => 'High Temperature Ovens 400&ndash;600&deg;C | BAF | Elite Furnaces',
+    'description' => 'High temperature ovens to 400, 500 or 600&deg;C with fan air recirculation. BAF series in 30, 50 and 120 litres, 230 V single phase. UK-built. Get a quote.',
     'keywords'    => 'High Temperature Ovens, BAF series, ovens, laboratory ovens,BAF Series High-Temperature Ovens, commerical ovens, High Temperature Commercial Ovens, BAF Series Laboratory Ovens, oven temperature',
     'image'       => 'https://elitefurnaces.com/assets/images/products/high-temperature-ovens.webp',
 ];
-ob_start(); ?>
-<script type="application/ld+json">{
-    "@context": "https://schema.org",
-    "@type": "Product",
-    "name": "High Temperature Ovens",
-    "description": "High temperature laboratory and industrial ovens manufactured for precision drying, curing and thermal processing applications.",
-    "image": [
-        "https://elitefurnaces.com/assets/images/products/high-temperature-ovens.webp"
+
+require_once __DIR__ . '/includes/templates/parts.php';
+
+$product = [
+    'code'        => 'BAF',
+    'h1'          => 'High Temperature Ovens &ndash; BAF Series',
+    'intro'       => '<p>A high temperature oven is a laboratory or industrial oven that heats samples and parts well above the range of a standard drying oven, often to 400&deg;C or more. It is also called a high temp oven. Most use a fan to keep hot air moving around the load.</p>
+<p>These high temperature ovens are manufactured and supplied by Elite Thermal Systems (Elite Furnaces), an ISO 9001:2015 certified UK furnace manufacturer. The BAF series has maximum temperatures of 400&deg;C, 500&deg;C and 600&deg;C, in 30, 50 and 120-litre sizes. They are front-loading ovens and part of our range of <a href="industrial-heating-ovens">industrial ovens</a>.</p>',
+    'image'       => 'assets/images/products/high-temperature-ovens.webp',
+    'crumbs'      => [
+        './'                       => 'Home',
+        'industrial-heating-ovens' => 'Industrial Ovens',
     ],
-    "url": "https://elitefurnaces.com/high-temperature-ovens",
-    "category": "Ovens",
-    "brand": {
-        "@type": "Brand",
-        "name": "Elite Thermal Systems Ltd"
-    },
-    "manufacturer": {
-        "@type": "Organization",
-        "name": "Elite Thermal Systems Ltd",
-        "url": "https://elitefurnaces.com/",
-        "telephone": "+44 (0)7955 405347",
-        "email": "contact@elitefurnaces.com",
-        "logo": "https://elitefurnaces.com/assets/images/logo/elitelogo.png",
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Units F1-F2 and F3, Welland Business Park, Valley Way",
-            "addressLocality": "Market Harborough",
-            "addressRegion": "Leicestershire",
-            "postalCode": "LE16 7PS",
-            "addressCountry": "GB"
-        },
-        "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "52.4825352",
-            "longitude": "-0.90331"
-        },
-        "openingHoursSpecification": [
-            {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": [
-                    "Monday",
-                    "Tuesday",
-                    "Wednesday",
-                    "Thursday",
-                    "Friday",
-                    "Saturday"
-                ],
-                "opens": "08:30",
-                "closes": "17:00"
-            }
-        ]
-    }
-}</script>
-<script type="application/ld+json">{
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-        {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://elitefurnaces.com"
-        },
-        {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Ovens",
-            "item": "https://elitefurnaces.com/industrial-heating-ovens"
-        },
-        {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "High Temperature Ovens",
-            "item": "https://elitefurnaces.com/high-temperature-ovens"
-        }
-    ]
-}</script>
-<!-- Product Schema End -->
-<?php
-$page['head'] = ob_get_clean();
-require __DIR__ . '/includes/header.php';
-?>
-<section class="page-title-layout2 page-title-light text-center pb-0 bg-overlay bg-parallax">
-      <div class="bg-img"><img src="assets/images/page-titles/10.webp" alt="High Temperature Ovens" /></div>
-      <div class="container">
-        <div class="row">
-            <div class="col-sm-12 col-md-12 col-lg-10 col-xl-10 offset-xl-1">
-            <h1 class="pagetitle-heading">High Temperature Ovens - BAF Series</h1>
-             
-          </div> 
-           
-        </div> 
-      </div> 
-      <div class="breadcrumb-area">
-        <div class="container">
-          <nav>
-            <ol class="breadcrumb justify-content-center mb-0">
-              <li class="breadcrumb-item"><a href="./"><i class="icon-home"></i> <span>Home</span></a></li>
-              <li class="breadcrumb-item"><a href="industrial-heating-ovens"><i class="icon-home"></i> <span>Ovens</span></a></li>
-              <li class="breadcrumb-item active" aria-current="page">High Temperature Ovens</li>
-            </ol>
-          </nav>
-        </div> 
-      </div> 
-    </section>
-    <!-- /.page-title -->
-  
-
-  <section class="pb-80">
-   <div class="container">
-       
-       
-    <div class="row">
-      
-      
-      
-     <div class="col-sm-12 col-md-12 col-lg-8">
-      <div class="text-block mb-50">
-       <h4 class="text-block-title">Overview</h4> 
- <p class="mb-20">The BAF series ovens are front-loading, high-temperature air recirculating ovens designed to the highest standards, with high-efficiency insulation in the doors and walls. Heavy-duty hinges, catches, and high-temperature seals are standard.</p>
-       
-        <img src="assets/images/products/high-temperature-ovens.webp" alt="High Temperature Ovens" loading="lazy" />
-        
-        </div>
-        </div>
-        
-       <div class="col-sm-12 col-md-12 col-lg-4">
-      <aside class="sidebar has-marign-right sticky-top mb-50">
-        <style>
-    .widget:last-child {
-    margin-bottom: 0;
-    display: block;
-    margin-top: 0px;
-    padding-top: 26px;
-    text-align: center;
-    padding-bottom:26px;
-}
-.sidebarul {
-list-style:none; margin:0px; padding:5px; line-height:36px; font-size:16px;font-weight:500; text-align:left;
-}
-
-
-/* Video Css */
-/* Elite Side Panel Video */
-.elite-video-panel {
-  width: 100%;
-  max-width: 100%;
-  margin: 0 auto;
-}
-
-.elite-video-wrapper {
-  position: relative;
-  width: 100%;
-  padding-bottom: 56.25%; /* 16:9 */
-  height: 0;
-  overflow: hidden;
-  border-radius: 8px;
-  background: #000;
-}
-
-.elite-video-wrapper iframe {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  border: 0;
-  display: block;
-}
-
-/* Tablet */
-@media (max-width: 991px) {
-  .elite-video-panel {
-    margin-top: 20px;
-  }
-}
-
-/* Mobile */
-@media (max-width: 576px) {
-  .elite-video-wrapper {
-    border-radius: 6px;
-  }
-}
-
-
-</style>
-
-<div class="widget widget-banner bg-overlay " style="background:#1c3867;"> 
-        <!--<div class="bg-img"><img src="assets/images/banners/4.webp" alt="background"></div> -->
-        <div class="widget-content  text-center">
-         <h4 class="widget-title">Our Team is here to answer all your questions.</h4>
-         
-         <a href="contactus" class="btn btn-white btn-white-style2 btn-block mb-30">
-          <span>Enquire Now</span>
-         <!-- <i class="icon-arrow-right"></i> -->
-         </a>
-         <a href="tel:+441858469834" class="phone-number d-flex align-items-center">
-          <i class="icon-phone mr-20"></i> <span>+44(0)1858 469834</span>
-         </a>
-        </div><!--/.widget-content -->
-       </div>
-
-<div class="widget widget-download">
-       <!--<h5 class="widget-title">Download Brochure</h5> 
-         
-        <a href="#" target="_blank" class="btn btn-primary btn-block">
-         <i class="icon-pdf-file btn-icon"></i>
-         <span class="btn-text">Download Datasheet</span>
-        </a>-->
-        
-   
- 
-
- 
- <h4 class="widget-title mb-20" style="color:#fe293d;">Downloads</h4>
- 
- <ul class="sidebarul">
-<li><a href="https://elitefurnaces.com/datasheets/high-temperature-ovens-baf-400-30-SS-F-DIG.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BAF400/30-SS-F-DIG</span></a></li>
-<li><a href="https://elitefurnaces.com/datasheets/high-temperature-ovens-baf-400-50-SS-DIG.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BAF400/50-SS-DIG</span></a></li>
-<li><a href="https://elitefurnaces.com/datasheets/high-temperature-ovens-baf-400-50-SS-F-DIG.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BAF400/50-SS-F-DIG</span></a></li>
-<li><a href="https://elitefurnaces.com/datasheets/high-temperature-ovens-baf-400-120-SS-F-DIG.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BAF400/120-SS-F-DIG</span></a></li>
- 
-<li><a href="https://elitefurnaces.com/datasheets/high-temperature-ovens-baf-500-30-SS-F-DIG.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BAF500/30-SS-F-DIG</span></a></li>
-<li><a href="https://elitefurnaces.com/datasheets/high-temperature-ovens-baf-500-50-SS-F-DIG.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BAF500/50-SS-F-DIG</span></a></li>
-<li><a href="https://elitefurnaces.com/datasheets/high-temperature-ovens-baf-500-120-SS-F-DIG.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BAF500/120-SS-F-DIG</span></a></li>
-
-<li><a href="https://elitefurnaces.com/datasheets/high-temperature-ovens-baf-600-120-SS-F-DIG.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BAF600/120-SS-F-DIG</span></a></li>
-<li><a href="https://elitefurnaces.com/datasheets/high-temperature-ovens-baf-600-30-SS-F-DIG.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BAF600/30-SS-F-DIG</span></a></li>
-<li><a href="https://elitefurnaces.com/datasheets/high-temperature-ovens-baf-600-50-SS-F-DIG.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BAF600/50-SS-F-DIG</span></a></li>
-</ul> 
-
-
-      
-        
- </div>        
-        
-      </aside> 
-     </div>
-     </div> 
-    
-    <div class="row">
-    <div class="col-sm-12 col-md-12 col-lg-12">
-          
-        
-          <div id="accordion" class="mb-70">
-        
-       <div class="accordion-item opened">
-        <div class="accordion-header" data-toggle="collapse" data-target="#collapse1">
-         <a class="accordion-title" href="#">Standard Features</a>
-        </div> 
-        <div id="collapse1" class="collapse show" data-parent="#accordion">
-         <div class="accordion-body">
+    'facts'       => [
+        'Maximum temperature' => '400, 500 or 600&deg;C',
+        'Capacity'            => '30, 50 or 120 litres',
+        'Supply'              => '230 V single-phase',
+    ],
+    'tables'      => [
+        [
+            'High Temperature Oven Models and Specifications',
+            '<p>There are ten BAF models: nine fan ovens and one oven without a fan. Every model works from 40&deg;C and runs on a 230 V single-phase supply.</p>'
+        . et_table(['Size', 'Chamber H &times; W &times; D', 'Outside H &times; W &times; D', 'Shelves supplied / positions', 'Maximum load height', 'Weight'], [
+            ['30 litres', '250 &times; 250 &times; 500 mm', '777 &times; 635 &times; 1020 mm', '2 / 2', '200 mm', '80 kg'],
+            ['50 litres', '350 &times; 320 &times; 450 mm', '892 &times; 805 &times; 1020 mm', '2 / 3', '275 mm', '120 kg'],
+            ['120 litres', '500 &times; 480 &times; 500 mm', '1092 &times; 1005 &times; 1020 mm', '3 / 4', '450 mm', '145 kg'],
+        ])
+        . '<p>Power depends on the chamber size and the maximum temperature. Each link opens the data sheet for that model.</p>'
+        . et_table(['Size', 'BAF400, 400&deg;C', 'BAF500, 500&deg;C', 'BAF600, 600&deg;C'], [
+            ['30 litres', '<a href="https://elitefurnaces.com/datasheets/high-temperature-ovens-baf-400-30-SS-F-DIG.pdf" target="_blank" rel="noopener">2 kW</a>', '<a href="https://elitefurnaces.com/datasheets/high-temperature-ovens-baf-500-30-SS-F-DIG.pdf" target="_blank" rel="noopener">3 kW</a>', '<a href="https://elitefurnaces.com/datasheets/high-temperature-ovens-baf-600-30-SS-F-DIG.pdf" target="_blank" rel="noopener">3 kW</a>'],
+            ['50 litres', '<a href="https://elitefurnaces.com/datasheets/high-temperature-ovens-baf-400-50-SS-F-DIG.pdf" target="_blank" rel="noopener">3 kW</a>', '<a href="https://elitefurnaces.com/datasheets/high-temperature-ovens-baf-500-50-SS-F-DIG.pdf" target="_blank" rel="noopener">4 kW</a>', '<a href="https://elitefurnaces.com/datasheets/high-temperature-ovens-baf-600-50-SS-F-DIG.pdf" target="_blank" rel="noopener">4 kW</a>'],
+            ['50 litres, no fan', '<a href="https://elitefurnaces.com/datasheets/high-temperature-ovens-baf-400-50-SS-DIG.pdf" target="_blank" rel="noopener">3 kW</a>', 'Not in the range', 'Not in the range'],
+            ['120 litres', '<a href="https://elitefurnaces.com/datasheets/high-temperature-ovens-baf-400-120-SS-F-DIG.pdf" target="_blank" rel="noopener">5 kW</a>', '<a href="https://elitefurnaces.com/datasheets/high-temperature-ovens-baf-500-120-SS-F-DIG.pdf" target="_blank" rel="noopener">6 kW</a>', '<a href="https://elitefurnaces.com/datasheets/high-temperature-ovens-baf-600-120-SS-F-DIG.pdf" target="_blank" rel="noopener">6 kW</a>'],
+        ])
+        . '<p>The 50-litre fan ovens are rated at &plusmn;5&deg;C temperature uniformity and &plusmn;1&deg;C stability. Uniformity is how even the temperature is across the chamber. Stability is how closely the oven holds its set temperature over time.</p>',
+        ],
+    ],
+    'sections'    => [
+        [
+            'How Does Air Recirculation Work in a BAF Oven?',
+            '<p>In a BAF fan oven, a fan draws air from the rear of the chamber and passes it over heating elements in ducts on each side. The heated air enters at the front, flows over the load and returns to the fan.</p>
 <ul>
-<li> Heating is by Mineral Insulated elements mounted in side  air ducts outside of the oven  chamber, aided by fan air recirculation.</li>
-<li> The air is drawn from the rear of the chamber, passes  over the heating elements to enter the chamber at the front.</li>
-<li> The heated air then passes over the load and into the fan continuously recirculating the heated air  for optimum thermal transfer and chamber temperature uniformity.</li>
-<li> The external case is constructed from sheet steel  finished in easy clean stove powder  paint. The door and chamber are fitted  with high temperature seals.</li>
-<li> A small portion of the recirculating air is vented from  the top of the chamber allowing any  fumes to be directed into the customers  extraction facility.</li>
+<li><strong>Heating elements:</strong> Incoloy-sheathed elements sit in the side ducts, outside the chamber.</li>
+<li><strong>Vent:</strong> a small part of the air leaves through the top of the chamber, so fumes can go to your own extraction system. The vent is not explosion protection.</li>
+<li><strong>Chamber:</strong> the interior is stainless steel.</li>
+<li><strong>Door:</strong> heavy duty hinges and catches are standard, with high temperature seals on the door and chamber.</li>
+</ul>',
+            'How it works',
+        ],
+        [
+            'Fan or No Fan: Which High Temperature Oven Is Better?',
+            '<p>A fan oven suits most work, because moving air heats the load faster and more evenly. An oven without a fan suits work where dust must not blow onto the sample.</p>'
+        . et_table(['Specification', 'Fan models', 'BAF400/50 without a fan'], [
+            ['Best for', 'Even heating of parts and samples', 'Dust-free work'],
+            ['Maximum temperature', '400, 500 or 600&deg;C', '400&deg;C'],
+            ['Size', '30, 50 or 120 litres', '50 litres'],
+            ['Elements', 'In ducts on each side', 'Outside the liner on both sides, top and bottom'],
+            ['Interior', 'Stainless steel', 'Fully welded stainless steel, sealed off from insulation fibres'],
+        ]),
+            '',
+        ],
+        [
+            'Which High Temperature Oven Do You Need?',
+            '<p>Start with the highest temperature your process needs, then check the size of the load. A BAF high temperature oven suits loads that fit 30 to 120 litres at up to 600&deg;C.</p>'
+        . et_table(['Your need', 'Best starting point'], [
+            ['Drying and heating up to 250 or 300&deg;C', '<a href="general-purpose-ovens">General purpose laboratory oven</a>'],
+            ['Up to 600&deg;C, with loads that fit 30 to 120 litres', 'BAF high temperature oven'],
+            ['Up to 600&deg;C, with loads that need up to 1000 litres', '<a href="heavy-duty-ovens">Heavy duty oven</a>'],
+            ['Between 600&deg;C and 700&deg;C', '<a href="air-re-circulating-furnace-750-c-maximum">BAF7 air recirculating furnace</a>, 750&deg;C maximum and 700&deg;C continuous'],
+            ['A special size, fixture or layout', '<a href="precision-custom-ovens">Custom oven</a>'],
+        ])
+        . '<p>Check the load height as well as the volume. The 30-litre oven takes loads up to 200 mm high, and the 120-litre oven takes loads up to 450 mm.</p>',
+            '',
+        ],
+        [
+            'Controls and Options for High Temperature Ovens',
+            '<p>Every BAF oven has a digital PID controller, which adjusts the power to hold the set temperature. You can add:</p>
+<ul>
+<li>independent over-temperature protection</li>
+<li>a multi-segment controller that stores several heating programs</li>
+<li>extra shelves</li>
+<li>extra vents</li>
+<li>calibration certificates</li>
 </ul>
-         </div> 
-        </div>
-       </div> 
-       <div class="accordion-item opened">
-        <div class="accordion-header" data-toggle="collapse" data-target="#collapse3">
-         <a class="accordion-title" href="#">Technical Details</a>
-        </div>
-        <div id="collapse3" class="collapse show" data-parent="#accordion">
-         <div class="accordion-body">  
-         
-<table cellspacing="0" cellpadding="5" class="table table-bordered table-responsive pt-20">
-        
-<thead>
-  <tr>
-  <th>&nbsp;</th>
-  <th>BAF-400&deg;C</th>
- 
-  <th>GPI-500&deg;C</th>
- 
-  <th>BAF-600&deg;C</th>
-  </tr>
-  </thead>
-  <tbody>
- <!-- <tr>
-  <td><strong>Heating</strong></td>
-  <td>Fan</td> 
-  <td>Fan</td>
- 
-  <td>Fan</td>
-  </tr>
-  <tr>   
-  <td><strong>Temperature Range</strong></td>
-  <td>40&deg;C  400&deg;C</td>
- 
-  <td>40&deg;C  500&deg;C</td>
-  
-  <td>40&deg;C  600&deg;C</td>
-  </tr> -->
-  <tr>
-  <td><strong>Chamber Interior</strong></td>
-  <td>ST/ST</td>
- 
-  <td>ST/ST</td>
- 
-  <td>ST/ST</td>
-  </tr>
- <!-- <tr>
-  <td><strong>Controls</strong></td>
-  <td>Digital</td>
-  <td>&nbsp;</td>
-  <td>Digital</td>
-  <td>&nbsp;</td>
-  <td>Digital</td>
-  </tr>
-  <tr>
-  <td><strong>Over temp. Protection</strong></td>
-  <td>Digital</td>
-  <td>&nbsp;</td>
-  <td>Digital</td>
-  <td>&nbsp;</td>
-  <td>Digital</td>
-  </tr> -->
-  <tr>
-  <td><strong>Electrical Supply</strong></td>
-  <td>220/230V-1ph</td>
- 
-  <td>220/230V-1ph</td>
- 
-  <td>220/230V-1ph</td>
-  </tr>
-  </tbody>
-  </table>
-        
-        
-        
-         <table cellspacing="0" cellpadding="5"  class="table table-bordered table-responsive" style="width:100%">
- <thead>
-  <tr> 
-    <th >Volume (Litres)</th>
-    <th >30</th>
-    <th>50</th>
-    <th >120</th>
-  
-    </tr>
-    </thead>
-  <tbody>
-  <tr>
-    <td >BAF-400</td>
-    <td><i class="fa fa-check"></i></td>
-    <td><i class="fa fa-check"></i></td>
-   <td><i class="fa fa-check"></i></td>
-   </tr>
-  <tr>
-    <td >BAF-500</td>
-   <td><i class="fa fa-check"></i></td>
-    <td><i class="fa fa-check"></i></td>
-   <td><i class="fa fa-check"></i></td>
-  </tr>
-  <tr>
-    <td >BAF-600</td>
-    <td><i class="fa fa-check"></i></td>
-    <td><i class="fa fa-check"></i></td>
-   <td><i class="fa fa-check"></i></td>
-    </tr>
-     <tr>
-    <td >BAF-400(Fully welded stainless steel interior, without fan)</td>
-    <td><i class="fa fa-check"></i></td>
-    <td><i class="fa fa-check"></i></td>
-   <td><i class="fa fa-check"></i></td>
-    </tr>
-  </tbody>
-</table>
- 
-     
-     </div>
-     
-     
-     <div class="col-sm-12 col-md-12 col-lg-4">
-      <aside class="sidebar has-marign-right sticky-top mb-50">
-                
-        
-      </aside> 
-     </div>
-     </div> 
-    
- 
-    
-      <h6 class="related-products-title text-center-xs mb-25">Related Products</h6>
-       
-       <div class="row">
-     <div class="col-12">
-      <div class="slick-carousel mb-70"
-       data-slick='{"slidesToShow": 3, "slidesToScroll": 1, "autoplay": true, "arrows": true, "dots": false, "responsive": [ {"breakpoint": 992, "settings": {"slidesToShow": 2}}, {"breakpoint": 767, "settings": {"slidesToShow": 1}}, {"breakpoint": 480, "settings": {"slidesToShow": 1}}]}'>
-       
-       
-              <!-- <div class="col-sm-12 col-md-12 col-lg-12">
-        <div class="product-item">
-         <div class="product-img">
-         <a href="https://elitefurnaces.com/general-purpose-incubators"><img src="assets/images/products/general-purpose-incubators.webp" alt="General Purpose Incubators (GPI)" loading="lazy" /></a>
-           
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="https://elitefurnaces.com/general-purpose-incubators">General Purpose Incubators (GPI)</a></h4>
-           
-         </div> 
-        </div> 
-       </div> -->
-              
-             <!--  <div class="col-sm-12 col-md-12 col-lg-12">
-        <div class="product-item">
-         <div class="product-img">
-         <a href="https://elitefurnaces.com/general-purpose-ovens"><img src="assets/images/products/general-purpose-ovens.webp" alt="General Purpose Ovens (GPO)" loading="lazy" /></a>
-           
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="https://elitefurnaces.com/general-purpose-ovens">General Purpose Ovens (GPO)</a></h4>
-           
-         </div> 
-        </div> 
-       </div> -->
-              
-            
-              <div class="col-sm-12 col-md-12 col-lg-12">
-        <div class="product-item">
-         <div class="product-img">
-         <a href="heavy-duty-ovens"><img src="assets/images/products/heavy-duty-ovens.webp" alt="Heavy Duty Ovens (200&deg;C to 6000&deg;C)" loading="lazy" /></a>
-           
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="heavy-duty-ovens">Heavy Duty Ovens (200&deg;C to 600&deg;C)</a></h4>
-          
-         </div> 
-        </div> 
-       </div>
-                
-        
-        
-      
-      </div><!-- /.carousel -->
-     </div><!-- /.col-12 -->
-    </div>    
-  
-   </div>
-       </div>
-        </div>
-     </div> 
-       
-        </div>
-      
-       <!-- /.container -->
-  </section>
- 
- 
- 
- 
- 
-  
- 
- 
- 
+<p>Over-temperature protection is worth adding if the oven will run unattended or hold valuable samples. For the 50-litre fan ovens, we advise heating at 5 to 10&deg;C per minute, because slower heating is kinder to the oven parts.</p>',
+            'Options',
+        ],
+    ],
+    'faq_heading' => 'FAQs &ndash; High Temperature Ovens',
+    'faqs'        => [
+        [
+            'What Is a High Temperature Oven Used For?',
+            '<p>A high temperature oven is used for drying, curing, ageing and heat treating samples or parts at temperatures a standard laboratory oven cannot reach. Laboratories use one for testing and small batches. Production teams use one for small parts that need even heat.</p>',
+        ],
+        [
+            'Can an Oven Reach 500&deg;C?',
+            '<p>Yes. A BAF500 oven reaches 500&deg;C, and a BAF600 oven reaches 600&deg;C. Both come in 30, 50 and 120-litre sizes. Most home ovens stop at around 250&deg;C, so work at 500&deg;C needs a laboratory or industrial oven built for it.</p>',
+        ],
+        [
+            'What Is the Difference Between a High Temperature Oven and a Furnace?',
+            '<p>A high temperature oven heats mainly with moving hot air, and our ovens reach 600&deg;C. A furnace is built for higher temperatures, where most of the heat reaches the load as radiation. Our <a href="chamber-heating-solutions">chamber furnaces</a> reach 1800&deg;C.</p>',
+        ],
+        [
+            'What Size Is a High Temperature Laboratory Oven?',
+            '<p>BAF high temperature laboratory ovens hold 30, 50 or 120 litres. The 30-litre oven is 777 mm high, 635 mm wide and 1020 mm deep on the outside. The 120-litre oven is 1092 mm high, 1005 mm wide and 1020 mm deep.</p>',
+        ],
+        [
+            'What Power Supply Does a High Temperature Oven Need?',
+            '<p>Every BAF high temperature oven runs on a 230 V single-phase supply. Power ranges from 2 kW for the BAF400 30-litre oven to 6 kW for the 120-litre BAF500 and BAF600. The 3 kW models are at the limit of a 13 A socket, and the 4 to 6 kW models need more than one can supply. Ask a qualified electrician about the connection.</p>',
+        ],
+        [
+            'How Much Does a High Temperature Oven Cost?',
+            '<p>The price of a high temperature oven depends on its maximum temperature, chamber size and controller. Over-temperature protection, extra shelves and calibration add to the total. Send your process and load size through the <a href="contactus">Request a Quote</a> form for a price.</p>',
+        ],
+    ],
+    'send'        => ['Model or volume', 'Maximum temperature', 'What you will heat', 'Power supply on site'],
+    'related'     => [
+        ['heavy-duty-ovens', 'assets/images/products/heavy-duty-ovens.webp', 'Heavy Duty Ovens', ''],
+    ],
+];
 
-
-
-
-
-
-
- 
-
- <!-- ========================
-      Footer
-    ========================== -->
-    
-<?php require __DIR__ . '/includes/footer.php'; ?>
+require __DIR__ . '/includes/templates/product.php';

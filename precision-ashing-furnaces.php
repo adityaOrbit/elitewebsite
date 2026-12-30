@@ -1,245 +1,162 @@
 <?php
 $page = [
-    'title'       => 'Ashing Furnaces UK Manufacturer | 1100°C | Elite Furnaces',
-    'description' => 'UK-built laboratory ashing furnaces to 1100°C. Precision ash & LOI determination. ISO 9001. Trusted by UK universities. Free quote and specs in 24 hours.',
+    'title'       => 'Laboratory Ashing Furnaces to 1200&deg;C | Elite Furnaces',
+    'description' => 'Laboratory ashing furnaces to 1200&deg;C from a UK manufacturer, for ash content and loss on ignition (LOI). Eight models, 3 to 45 litres. Get a quote.',
     'keywords'    => 'Elite Furnaces, heating furnace, industrial furnace, gas furnace, high efficiency furnace, furnace service, furnace parts, furnace near me, used furnace, types of furnace, small furnace, furnace system, industrial furnaces, hot air furnace, furnace heater service, furnace heating system, 1800 furnace, industrial heating elements, most efficient furnace, change furnace, muffle furnace specifications, furnace heating element, air furnace, furnace and heating, heating and furnace, efficient furnace, need furnace serviced, buy furnace near me, high temperature heating element, check furnace, used furnace parts near me, good furnace brands, used furnaces near me, service your furnace, sic heater, getting furnace serviced, coal furnace, furnace manufacturer, furnace parts list, high temperature furnace manufacturers, furnace models, silicon carbide heater, types of industrial furnaces, commercial furnaces, furnace components, good furnace, heating furnace parts, different types of furnaces, furnace cold air, furnace for heating, industrial heating furnace, furnace makers, furnace manufacturers list, combustion chamber furnace, atmospheric furnace, furnace information, furnace exhaust, temperature furnace, furnace element, 1200 degree oven, tubular oven, forced hot air furnaces, vacuum furnace heating elements, sic heater element, 1200 degree furnace, furnace specifications, furnace off, heat and furnace, thermal furnace, furnace is off, different kinds of furnaces, coal burning furnace, furnace testing, tube furnace parts, furnace application, furnace safety, industrial furnace temperature, furnace control, tube furnace heating elements, furnace operation, small industrial furnace, your furnace, furnace capacity, furnace rate, checking furnace, combustion furnace, furnace area, furnace assembly, heating furnace manufacturers, furnace makers list, process furnaces, temp furnace, furnace materials, high furnace, heating furnace types, inside furnace, heating element on furnace, need furnace, quality furnace, closed combustion furnace, vacuum furnace operation, universal furnace, furnace burning, single furnace, hot air coal furnace, high temperature elements, high temp heating element, furnace soot, hot furnace, small furnace heater, silicon carbide heating element furnace, us furnace, coal heating system, heating furnace near me, soot furnace, vacuum furnace process, air in furnace, coal forced air furnace, furnace down, in ground furnace, combustion chamber for furnace, heating element metal, basic furnace, name of furnaces, remove furnace, furnace time, furnace hot, forced air furnace parts, furnace load, parts of furnace system, high efficiency furnace parts, exhaust for furnace, vacuum heating, natural furnace, furnace limit, furnace cool air, two furnace system, find furnace parts, air forced furnace, general furnace, carbide heater, Precision heating for ash analysis, Ash Fusion analyzer Reliable industrial furnaces, High-precision ashing equipment',
-    'image'       => 'https://elitefurnaces.com/assets/images/products/precision-ashing-furnaces.webp',
+    'image'       => 'https://elitefurnaces.com/assets/images/products/ashing-furnaces.webp',
 ];
-ob_start(); ?>
-<script type="application/ld+json">{
-    "@context": "https://schema.org",
-    "@type": "Product",
-    "name": "Ashing Furnaces",
-    "description": "Reliable ashing furnaces for residue analysis, combustion testing, quality control and laboratory sample preparation applications.",
-    "image": [
-        "https://elitefurnaces.com/assets/images/products/precision-ashing-furnaces.webp"
+
+require_once __DIR__ . '/includes/templates/parts.php';
+
+$category = [
+    'name'          => 'Ashing Furnaces',
+    'h1'            => 'Laboratory Ashing Furnaces',
+    'intro'         => '<p>An ashing furnace is a <a href="chamber-heating-solutions">chamber furnace</a> that burns off the organic part of a sample in a flow of air, so that only the ash is left. Laboratories weigh what is left to find a sample&rsquo;s ash content, or its loss on ignition (LOI, the weight lost on heating). An ashing furnace is also called an ash furnace or ashing oven.</p>
+<p>These laboratory ashing furnaces are manufactured and supplied by Elite Thermal Systems (Elite Furnaces), an ISO 9001:2015 certified UK furnace manufacturer. Laboratories use them to test materials such as food, plastics, coal and coke. Depending on the model, they heat up to 1100&deg;C or 1200&deg;C, with chambers from 3 to 45 litres.</p>',
+    'image'         => 'assets/images/products/ashing-furnaces.webp',
+    'crumbs'        => [
+        './'                        => 'Home',
+        'chamber-heating-solutions' => 'Chamber Furnaces',
     ],
-    "url": "https://elitefurnaces.com/precision-ashing-furnaces",
-    "category": "Chamber Furnaces",
-    "brand": {
-        "@type": "Brand",
-        "name": "Elite Thermal Systems Ltd"
-    },
-    "manufacturer": {
-        "@type": "Organization",
-        "name": "Elite Thermal Systems Ltd",
-        "url": "https://elitefurnaces.com/",
-        "telephone": "+44 (0)7955 405347",
-        "email": "contact@elitefurnaces.com",
-        "logo": "https://elitefurnaces.com/assets/images/logo/elitelogo.png",
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Units F1-F2 and F3, Welland Business Park, Valley Way",
-            "addressLocality": "Market Harborough",
-            "addressRegion": "Leicestershire",
-            "postalCode": "LE16 7PS",
-            "addressCountry": "GB"
-        },
-        "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": "52.4825352",
-            "longitude": "-0.90331"
-        },
-        "openingHoursSpecification": [
-            {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": [
-                    "Monday",
-                    "Tuesday",
-                    "Wednesday",
-                    "Thursday",
-                    "Friday",
-                    "Saturday"
-                ],
-                "opens": "08:30",
-                "closes": "17:00"
-            }
-        ]
-    }
-}</script>
-<script type="application/ld+json">{
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-        {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://elitefurnaces.com"
-        },
-        {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Chamber Furnaces",
-            "item": "https://elitefurnaces.com/furnace-products"
-        },
-        {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Ashing Furnaces",
-            "item": "https://elitefurnaces.com/precision-ashing-furnaces"
-        }
-    ]
-}</script>
-<!-- Product Schema End -->
-<link rel="stylesheet" href="assets/css/faqs.css">
-<?php
-$page['head'] = ob_get_clean();
-require __DIR__ . '/includes/header.php';
-?>
-    <!-- ========================
-       page title 
-    =========================== -->
-    <section class="page-title-layout2 page-title-light text-center pb-0 bg-overlay bg-parallax">
-      <div class="bg-img"><img src="assets/images/page-titles/10.webp" alt="background"></div>
-      <div class="container">
-        <div class="row">
-          <div class="col-sm-12 col-md-12 col-lg-12 col-xl-6 offset-xl-3">
-            <h1 class="pagetitle-heading"> Ashing Furnaces for Precision Heating Solutions</h1>
-             
-          </div><!-- /.col-xl-6 -->
-        </div><!-- /.row -->
-      </div><!-- /.container -->
-      <div class="breadcrumb-area">
-        <div class="container">
-          <nav>
-            <ol class="breadcrumb justify-content-center mb-0">
-              <li class="breadcrumb-item"><a href="./"><i class="icon-home"></i> <span>Home</span></a></li>
-              <li class="breadcrumb-item"><a href="chamber-heating-solutions"><i class="icon-home"></i> <span>Chamber Furnaces</span></a></li>
-              <li class="breadcrumb-item active" aria-current="page">Ashing Furnaces</li>
-            </ol>
-          </nav>
-        </div><!-- /.container -->
-      </div><!-- /.breadcrumb-area -->
-    </section><!-- /.page-title -->
+    'facts'         => [
+        'Maximum temperature' => '1100 or 1200&deg;C',
+        'Chamber capacity'    => '3 to 45 litres',
+        'Standard models'     => 'Eight',
+    ],
+    'range_heading' => 'Ashing Furnace Range',
+    'cards'         => [
+        [
+            'laboratory-ashing-furnaces-bmf',
+            'assets/images/products/muffle-furnaces.webp',
+            'BMF11 Ashing Furnaces, 1100&deg;C',
+            '',
+            [
+                'Maximum temperature'    => '1100&deg;C',
+                'Continuous temperature' => '1050&deg;C',
+                'Chamber capacity'       => '3 to 7 litres',
+            ],
+        ],
+        [
+            'laboratory-ashing-furnaces-bsfa',
+            'assets/images/products/laboratory-ashing-furnaces.webp',
+            'BSF12/A Ashing Furnaces, 1200&deg;C',
+            '',
+            [
+                'Maximum temperature'    => '1200&deg;C',
+                'Continuous temperature' => '1150&deg;C',
+                'Chamber capacity'       => '4 to 45 litres',
+            ],
+        ],
+    ],
+    'range_intro'   => '<p>We make eight standard ashing furnaces: two BMF11 models and six BSF12/A models.</p>',
+    'range_after'   => '<h3>Ashing Furnace Sizes and Specifications</h3>'
+        . et_table(['Model', 'Max temperature', 'Max continuous temperature', 'Chamber H &times; W &times; D (mm)', 'Capacity', 'Power'], [
+            ['BMF11/3', '1100&deg;C', '1050&deg;C', '90 &times; 150 &times; 235', '3 litres', '2.0 kW'],
+            ['BMF11/7', '1100&deg;C', '1050&deg;C', '130 &times; 180 &times; 310', '7 litres', '3.0 kW'],
+            ['BSF12/4A', '1200&deg;C', '1150&deg;C', '101 &times; 152 &times; 254', '4 litres', '1.5 kW'],
+            ['BSF12/6A', '1200&deg;C', '1150&deg;C', '127 &times; 152 &times; 305', '6 litres', '2.0 kW'],
+            ['BSF12/10A', '1200&deg;C', '1150&deg;C', '127 &times; 178 &times; 406', '10 litres', '2.5 kW'],
+            ['BSF12/15A', '1200&deg;C', '1150&deg;C', '220 &times; 220 &times; 310', '15 litres', '3.0 kW'],
+            ['BSF12/21A', '1200&deg;C', '1150&deg;C', '203 &times; 228 &times; 454', '21 litres', '5.0 kW'],
+            ['BSF12/45A', '1200&deg;C', '1150&deg;C', '300 &times; 300 &times; 500', '45 litres', '6.0 kW'],
+        ]),
+    'sections'      => [
+        [
+            'Which Ashing Furnace Do You Need?',
+            '<p>Match the furnace to your sample, the weight of the load and the number of crucibles (small heat-proof cups) in each run:</p>'
+        . et_table(['Your need', 'Model'], [
+            ['A few small samples per run', 'BMF11/3 or BSF12/4A'],
+            ['Coal and coke samples', 'BMF11, or BSF12/A for heavier loads'],
+            ['Food, plastics and hydrocarbon materials', 'BSF12/A'],
+            ['Samples that could spill onto the heating elements', 'BSF12/A'],
+            ['Heavy loads or a metal retort (a metal box inside the chamber)', 'BSF12/A with optional four-side heating. Metal retort limits: 1050&deg;C in stainless steel, 1100&deg;C in Inconel'],
+            ['Large batches', 'BSF12/21A or BSF12/45A'],
+            ['Work above 1050&deg;C for long periods', 'BSF12/A, up to 1150&deg;C continuous'],
+            ['A size not listed here', 'A <a href="custom-chamber-furnaces">custom chamber furnace</a>'],
+        ])
+        . '<p>Not sure which model fits? <a href="contactus">Send us your sample type, test temperature and crucible size</a>.</p>',
+        ],
+        [
+            'How Does an Ashing Furnace Work?',
+            '<p>An ashing furnace works by moving fresh air through a hot chamber while the sample burns. The air supplies oxygen, and the chimney carries away smoke and fumes.</p>
+<p>In our ashing furnaces, the process has three steps:</p>
+<ul>
+<li><strong>Air is heated on the way in.</strong> Pre-heating stops the incoming air from cooling the samples nearest the inlet.</li>
+<li><strong>Hot air rises through the chamber.</strong> Natural airflow changes the chamber air 4 to 5 times a minute and helps keep the temperature even.</li>
+<li><strong>The chimney draws the fumes out.</strong> As the smoke leaves, fresh air takes its place.</li>
+</ul>
+<p>To measure ash content, the laboratory weighs the sample, burns it at the method temperature, lets the ash cool and weighs what is left.</p>',
+        ],
+        [
+            'Ashing Furnace vs Muffle Furnace',
+            '<p>An ashing furnace is a muffle furnace (a type of chamber furnace) with extra airflow and a larger chimney for burning samples. A general muffle furnace can reach the same temperatures, but it may not clear smoke as well.</p>'
+        . et_table(['Specification', 'Ashing furnace', 'General muffle furnace'], [
+            ['Main job', 'Burning off organic material', 'Heat treatment, firing and general heating'],
+            ['Airflow', 'A steady flow of fresh air through the chamber', 'Little airflow unless a vent or exhaust is fitted'],
+            ['Fumes', 'Large chimney as standard', 'Usually a small vent or small chimney'],
+            ['Choose it for', 'Regular ash and loss on ignition tests', 'Clean work that gives off little smoke'],
+        ]),
+        ],
+        [
+            'Ashing Furnace Applications',
+            '<p>Ashing furnaces are used to measure ash content and loss on ignition, and to prepare samples for further analysis:</p>
+<ul>
+<li><strong>Food and animal feed:</strong> total ash for quality control</li>
+<li><strong>Plastics:</strong> filler and other inorganic content</li>
+<li><strong>Coal and coke:</strong> ash content, one of several <a href="advanced-coal-coke-testing-equipment">coal and coke tests</a></li>
+<li><strong>Sample preparation:</strong> ash for later chemical analysis</li>
+</ul>
+<h3>Typical Ashing Temperatures</h3>
+<p>The test method sets the temperature. These examples show the range:</p>'
+        . et_table(['Sample', 'Ashing temperature'], [
+            ['Animal feed', '550&deg;C'],
+            ['Biomass (wood, crop residues and similar)', '575&deg;C &plusmn; 25&deg;C'],
+            ['Solid recovered fuels', '550&deg;C or 815&deg;C'],
+            ['Coal and coke', '815&deg;C &plusmn; 10&deg;C'],
+        ])
+        . '<p>Always follow the current edition of your test method.</p>
+<p>To measure moisture, volatile matter (gases given off on heating) and ash in one instrument, see the <a href="advanced-thermo-gravimetric-analyzers">thermogravimetric analyser</a>, which weighs samples as they heat.</p>',
+        ],
+        [
+            'Ashing Furnace Features and Options',
+            '<p>Every BMF11 and BSF12/A ashing furnace has:</p>
+<ul>
+<li>a vertically lifting door that keeps the hot face away from the user</li>
+<li>a safety switch that cuts power to the chamber when the door opens</li>
+<li>a large metal chimney</li>
+<li>a temperature controller: the BMF11 stores 8 programs of 8 steps each, and the BSF12/A heats at one set rate to one set temperature, with a process timer</li>
+</ul>
+<p>Ashing furnace options include over-temperature protection, a powered exhaust or a chimney with a fan, and multi-program controllers. You can also add a gas inlet with a flowmeter (gas flow gauge), a time switch and i-Tools communications software. Four-side heating is available on the BSF12/A. See <a href="chamber-furnaces-options-and-accessories">chamber furnace accessories</a> for more on powered exhausts, software and other extras.</p>',
+        ],
+    ],
+    'send'          => ['Maximum temperature', 'Chamber size', 'What you will heat', 'Atmosphere'],
+    'faq_heading'   => 'FAQs &ndash; Ashing Furnaces',
+    'faqs'          => [
+        [
+            'What Is an Ashing Furnace Used For?',
+            '<p>An ashing furnace is used to burn off the organic part of a sample so the remaining ash can be weighed or analysed. Laboratories use ashing furnaces for food, animal feed, plastics, coal, coke and hydrocarbon materials. The same furnace can be used for loss on ignition tests.</p>',
+        ],
+        [
+            'What Temperature Does an Ashing Furnace Need?',
+            '<p>The test method sets the ashing temperature. Animal feed is ashed at 550&deg;C under Regulation (EC) No 152/2009, and the 2010 edition of ISO 1171, since replaced, set 815&deg;C for coal and coke. Our ashing furnaces run continuously at up to 1050&deg;C (BMF11) or 1150&deg;C (BSF12/A), so check your method against those limits.</p>',
+        ],
+        [
+            'Can I Use a Muffle Furnace for Ashing?',
+            '<p>Yes, if your test method allows it and the muffle furnace has enough airflow and a way to remove smoke. An ashing furnace is the better choice for regular tests, because its steady airflow feeds the burn and its large chimney carries fumes out of the chamber.</p>',
+        ],
+        [
+            'What Size Ashing Furnace Do I Need?',
+            '<p>Choose the chamber by the number of crucibles in each run. Lay out the crucibles with space between them for air, then compare that area with the chamber width and depth. Our ashing furnaces range from 3 to 45 litres. Send us your crucible size and the number of crucibles per run for advice.</p>',
+        ],
+        [
+            'Is Loss on Ignition the Same as Ash Content?',
+            '<p>No. Loss on ignition (LOI) is the weight a sample loses when it is heated. Ash content is the weight that remains, usually given as a percentage of the original sample. Both come from weighing the sample before and after heating, but each test method sets its own temperature and time.</p>',
+        ],
+        [
+            'How Much Does an Ashing Furnace Cost?',
+            '<p>The price of an ashing furnace depends on the chamber size, maximum temperature, controller and options such as a powered exhaust or over-temperature protection. Custom chambers are quoted individually. Send your sample type, temperature and batch size through the <a href="contactus">quote form</a> for a price.</p>',
+        ],
+    ],
+];
 
-    <!-- ========================
-        Services Layout 1
-    =========================== -->
-    <section class="services-layout1">
-      <div class="container">
-         <div class="row">
-<div class="col-sm-12 col-md-12 col-lg-12 text-center">
-<p class="mb-30" style="font-size:17px;">Elite Furnaces' ashing furnaces are engineered to deliver accurate, repeatable results for laboratories and industries requiring precise combustion and heating processes. From thermogravimetric analysis (TGA) to loss on ignition (LOI) testing, our furnaces provide uniform temperature distribution, advanced safety features, and customizable chamber sizes. Trusted worldwide, they are the ideal choice for laboratories, universities.</p>
-</div>
-</div>
- 
-        <div class="row">
-          <!-- service item #1 -->
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-               <a href="laboratory-ashing-furnaces-bsfa"><img src="assets/images/products/laboratory-ashing-furnaces.webp" alt="Laboratory Ashing Furnaces" /></a>
-              </div>
-              <div class="service-body text-center">
-              <!--  <div class="service-category">
-                  <a href="#">Pediatric</a>
-                  <a href="#">Vaccine</a>
-                </div>-->
-                <h4 class="service-title">
-                  <a href="laboratory-ashing-furnaces-bsfa">Laboratory Ashing Furnaces</a>
-                </h4>
-                <p class="service-desc">Model: BSF/A<br />
-Max Temp: 1200&deg;C<br />
-Chamber Volumes: 4 to 45 Litres.
-                </p> 
-                <a href="laboratory-ashing-furnaces-bsfa" class="btn btn-link btn-primary">
-                  <i class="plus-icon">+</i>
-                  <span>Read More</span>
-                </a>
-              </div> 
-            </div> 
-          </div> 
-          
-          
-          <div class="col-sm-12 col-md-6 col-lg-4">
-            <div class="service-item">
-              <div class="service-img">
-              <a href="laboratory-ashing-furnaces-bmf"><img src="assets/images/products/muffle-furnaces.webp" alt="Laboratory Ashing Furnaces" /></a>
-              </div>
-              <div class="service-body text-center">
-               
-                <h4 class="service-title">
-                  <a href="laboratory-ashing-furnaces-bmf">Laboratory Ashing Furnaces</a>
-                </h4>
-                <p class="service-desc">Model: BMF<br />
-Max Temp: 1100&deg;C<br />
-Chamber Volumes: 3 to 7 Litres 
-                </p> 
-                <a href="laboratory-ashing-furnaces-bmf" class="btn btn-link btn-primary">
-                  <i class="plus-icon">+</i>
-                  <span>Read More</span>
-                </a>
-              </div> 
-            </div> 
-          </div>
-
-         </div><!-- /.row -->
-       </div><!-- /.container -->
-    </section><!-- /.Services Layout 1 -->
-
-<section class="py-7 faq-section1">
-  <div class="container">
-    <div class="row">
-      <div class="col-lg-12">
-        <h2 class="fw-bold mb-4 faq-titles">FAQ's – Ashing Furnaces for Precision Heating Solutions</h2>
-
-<div class="mb-4">
-  <h5 class="fw-bold faq-question">1. What is an ashing furnace used for?</h5>
-  <p class="faq-answer">
-    An <a href="precision-ashing-furnaces" target="_blank">ashing furnace</a> is designed to provide the controlled high-temperature conditions required for the complete combustion of organic and inorganic samples. They are widely used for loss on ignition (LOI), <a href="advanced-thermo-gravimetric-analyzers" target="_blank">thermogravimetric analysis (TGA)</a>, and quality testing across industries such as coal, cement, food, plastics, and environmental analysis.
-  </p>
-</div>
-
-<div class="mb-4">
-  <h5 class="fw-bold faq-question">2. How does an ashing furnace ensure precision in results?</h5>
-  <p class="faq-answer">
-    Elite Furnaces’ ashing furnaces are built with advanced insulation, uniform heat distribution, and precise temperature control systems. This ensures that every sample undergoes consistent heating, enabling reliable, repeatable, and accurate measurements for critical laboratory and industrial applications.
-  </p>
-</div>
-
-<div class="mb-4">
-  <h5 class="fw-bold faq-question">3. What temperature ranges can an ashing furnace achieve?</h5>
-  <p class="faq-answer">
-    Depending on the model, ashing furnaces typically operate from 200°C up to 1,200°C or higher. Elite Furnaces offers a wide range of models tailored for routine laboratory analysis as well as high-performance industrial testing, ensuring the right solution for different applications.
-  </p>
-</div>
-
-<div class="mb-4">
-  <h5 class="fw-bold faq-question">4. What features should I look for when buying an ashing furnace?</h5>
-  <p class="faq-answer">
-    When purchasing an ashing furnace, key considerations include:
-  </p>
-  <ul>
-    <li>Chamber size and capacity (based on sample or batch volume)</li>
-    <li>Maximum operating temperature</li>
-    <li>Temperature uniformity and accuracy</li>
-    <li>Safety features such as door interlocks and over-temperature protection</li>
-    <li>Optional integral balances for direct <a href="advanced-thermo-gravimetric-analyzers" target="_blank">TGA</a> and LOI applications</li>
-  </ul>
-</div>
-
-
-      </div>
-   </div>
- </div>
-</section>
-
- 
- 
- 
- 
-
-
-
-
-
-
-
- 
-
- <!-- ========================
-      Footer
-    ========================== -->
-    
-<?php require __DIR__ . '/includes/footer.php'; ?>
+require __DIR__ . '/includes/templates/category.php';

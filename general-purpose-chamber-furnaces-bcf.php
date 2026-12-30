@@ -88,676 +88,78 @@ ob_start(); ?>
 <!-- Product Schema End -->
 <?php
 $page['head'] = ob_get_clean();
-require __DIR__ . '/includes/header.php';
-?>
-<section class="page-title-layout2 page-title-light text-center pb-0 bg-overlay bg-parallax">
-      <div class="bg-img"><img src="assets/images/page-titles/10.webp" alt="General Purpose Chamber Furnace" /></div>
-      <div class="container">
-        <div class="row">
-          <div class="col-sm-12 col-md-12 col-lg-6 col-xl-6"> <!--  offset-xl-2 -->
-            <h1 class="pagetitle-heading">General Purpose Chamber Furnaces - BCF12 &  BCF13</h1>
-             
-          </div> 
-          <div class="col-sm-12 col-md-12 col-lg-6 col-xl-6">
-            <h5>1200&deg;C - 1300&deg;C Maximum</h5>
-             
-          </div> 
-        </div> 
-      </div> 
-      <div class="breadcrumb-area">
-        <div class="container">
-          <nav>
-            <ol class="breadcrumb justify-content-center mb-0">
-              <li class="breadcrumb-item"><a href="./"><i class="icon-home"></i> <span>Home</span></a></li>
-              <li class="breadcrumb-item"><a href="https://elitefurnaces.com/laboratory-chamber-furnaces"><i class="icon-home"></i> <span>Laboratory Chamber Furnaces</span></a></li>
-              <li class="breadcrumb-item active" aria-current="page">General Purpose Chamber Furnaces - BCF</li>
-            </ol>
-          </nav>
-        </div> 
-      </div> 
-    </section>
-    <!-- /.page-title -->
-  
 
-  <section class="pb-80">
-   <div class="container">
-    <div class="row">
-      
-      
-      
-     <div class="col-sm-12 col-md-12 col-lg-8">
-      <div class="text-block mb-50">
-       <h4 class="text-block-title">Overview</h4>
- <p class="mb-20">BCF12  and BCF13 are general purpose chamber furnace is designed for General purpose laboratory applications and providing satisfactory performance for many firing applications and is available in various capacities ranging from 5 litres to 45 litres in standard versions. Other chamber capacities/volumes are offered in custom-built models.</p>
-       
-       
-        <img src="assets/images/products/general-purpose-chamber-furnaces-1200-c-to-1300-c-maximum.webp" alt="General Purpose Chamber Furnaces" loading="lazy" />
-       
-      </div> 
-     
-     </div>
-     
-     
-     <div class="col-sm-12 col-md-12 col-lg-4">
-      <aside class="sidebar has-marign-right sticky-top mb-50">
-        <style>
-    .widget:last-child {
-    margin-bottom: 0;
-    display: block;
-    margin-top: 0px;
-    padding-top: 26px;
-    text-align: center;
-    padding-bottom:26px;
-}
-.sidebarul {
-list-style:none; margin:0px; padding:5px; line-height:36px; font-size:16px;font-weight:500; text-align:left;
-}
+require_once __DIR__ . '/includes/templates/parts.php';
 
+$product = [
+    'code'     => 'BCF12 and BCF13',
+    'h1'       => 'BCF12 and BCF13 General Purpose Chamber Furnaces, 1200&deg;C and 1300&deg;C',
+    'intro'    => '<p>BCF12 and BCF13 are general purpose chamber furnace is designed for General purpose laboratory applications and providing satisfactory performance for many firing applications and is available in various capacities ranging from 5 litres to 45 litres in standard versions. Other chamber capacities/volumes are offered in custom-built models.</p>',
+    'image'    => 'assets/images/products/general-purpose-chamber-furnaces-1200-c-to-1300-c-maximum.webp',
+    'crumbs'   => [
+        './'                           => 'Home',
+        'chamber-heating-solutions'    => 'Chamber Furnaces',
+        'laboratory-heating-solutions' => 'Laboratory Furnaces',
+    ],
+    'facts'    => [
+        'Maximum temperature'    => '1200 to 1300&deg;C',
+        'Continuous temperature' => '1150 to 1250&deg;C',
+        'Chamber capacity'       => '5 to 45 litres',
+    ],
+    'tables'   => [
+        [
+            'BCF12 sizes and specifications',
+            ['Max temp<br>(&deg;C)', 'Max continuous<br>(&deg;C)', 'Chamber<br>H &times; W &times; D (mm)', 'External<br>H &times; W &times; D (mm)', 'Capacity<br>(litres)', 'Max power<br>(kW)', 'Volts', 'Phase', 'Weight<br>(kg)'],
+            [
+                ['BCF12/5', 'https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-12-5.pdf', '1200', '1150', '150 &times; 150 &times; 225', '593 &times; 400 &times; 505', '5', '2.0', '230', '1', '36'],
+                ['BCF12/8', 'https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-12-8.pdf', '1200', '1150', '180 &times; 190 &times; 235', '680 &times; 535 &times; 520', '8', '2.0', '230', '1', '41'],
+                ['BCF12/12', 'https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-12-12.pdf', '1200', '1150', '200 &times; 200 &times; 300', '730 &times; 585 &times; 645', '12', '3.0', '230', '1', '54'],
+                ['BCF12/15', 'https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-12-15.pdf', '1200', '1150', '220 &times; 220 &times; 310', '675 &times; 532 &times; 520', '15', '3.0', '230', '1', '62'],
+                ['BCF12/25', 'https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-12-25.pdf', '1200', '1150', '250 &times; 250 &times; 400', '780 &times; 635 &times; 695', '25', '6.0', '230', '1', '67'],
+                ['BCF12/42', 'https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-12-42.pdf', '1200', '1150', '305 &times; 305 &times; 450', '890 &times; 805 &times; 765', '42', '6.0', '230', '1', '117'],
+                ['BCF12/45', 'https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-12-45.pdf', '1200', '1150', '300 &times; 300 &times; 500', '890 &times; 805 &times; 765', '45', '6.0', '230', '1', '120'],
+            ],
+        ],
+        [
+            'BCF13 sizes and specifications',
+            ['Max temp<br>(&deg;C)', 'Max continuous<br>(&deg;C)', 'Chamber<br>H &times; W &times; D (mm)', 'External<br>H &times; W &times; D (mm)', 'Capacity<br>(litres)', 'Max power<br>(kW)', 'Volts', 'Phase', 'Weight<br>(kg)'],
+            [
+                ['BCF13/5', 'https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-13-5.pdf', '1300', '1250', '150 &times; 150 &times; 225', '593 &times; 400 &times; 505', '5', '2.0', '230', '1', '36'],
+                ['BCF13/8', 'https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-13-8.pdf', '1300', '1250', '180 &times; 190 &times; 235', '680 &times; 535 &times; 520', '8', '2.0', '230', '1', '41'],
+                ['BCF13/12', 'https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-13-12.pdf', '1300', '1250', '200 &times; 200 &times; 300', '730 &times; 585 &times; 645', '12', '3.0', '230', '1', '54'],
+                ['BCF13/15', 'https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-13-15.pdf', '1300', '1250', '220 &times; 220 &times; 310', '727 &times; 582 &times; 645', '15', '3.0', '230', '1', '62'],
+                ['BCF13/25', 'https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-13-25.pdf', '1300', '1250', '250 &times; 250 &times; 400', '780 &times; 635 &times; 695', '25', '6.0', '230', '1', '67'],
+                ['BCF13/42', 'https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-13-42.pdf', '1300', '1250', '305 &times; 305 &times; 450', '890 &times; 805 &times; 765', '42', '6.0', '400', '3', '117'],
+                ['BCF13/45', 'https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-13-45.pdf', '1300', '1250', '300 &times; 300 &times; 500', '890 &times; 805 &times; 765', '45', '6.0', '400', '3', '120'],
+            ],
+        ],
+    ],
+    'note'     => '<p>Discontinued sizes: BCF12/3, BCF12/30, BCF13/3, BCF13/30.</p>',
+    'sections' => [
+        [
+            'Standard features',
+            '<ul><li>Two-sided panel heating elements of ceramic fibre containing wire spirals freely radiating from sinusoidal Grooves.</li> <li>Outer case manufactured from standard steel sheet finished with a tough yet attractive blue epoxy powder paint.</li> <li>Compact bench mounted design.</li> <li>Energy efficient, high quality, low thermal mass insulation.</li> <li>Vertically lifting door keeps the hot surface away from the User.</li> <li>ELITE PID controller offering 8 programs with 8 segments each. In addition, furnaces with Eurotherm controllers are also available.</li> <li>Type &lsquo;N&rsquo; thermocouple.</li> <li>Positive break door safety switch that isolates heating elements from power supply when door is open.</li> <li>Small ceramic chimney and Hard Ceramic hearth tile are fitted as standard.</li></ul>',
+            'Features',
+        ],
+        [
+            'Options',
+            '<ul><li>Other multi-segment, multi-program storage controllers are available as an option.</li> <li>Powered exhaust &amp; Chimney / Chimney with fan.</li> <li>Temperature Indicator, Overtemperature protection system.</li> <li>Gas Inlet, Flowmeter.</li> <li>Time Switch.</li> <li>Ceramic Liners.</li> <li>Access/ Viewing Port.</li> <li>Communications Software (I-Tools).</li></ul>',
+            'Options',
+        ],
+        ['More datasheets', '<ul><li><a href="https://elitefurnaces.com/datasheets/gastight-retort.pdf" target="_blank" rel="noopener">Gas Tight Retort (PDF)</a></li><li><a href="https://elitefurnaces.com/datasheets/sand-seal-retort.pdf" target="_blank" rel="noopener">Sand Seal Retort (PDF)</a></li></ul>', ''],
+        ['Custom designs', '<p>For all Chamber furnaces, Elite Thermal manufactures <a href="custom-chamber-furnaces">custom-built furnaces</a>. Please contact us with your requirement.</p>', ''],
+    ],
+    'send'     => ['Model or chamber size', 'Maximum temperature', 'What you will heat', 'Atmosphere'],
+    'related'  => [
+        ['air-re-circulating-furnace-750-c-maximum', 'assets/images/products/air-re-circulating-furnaces.webp', 'BAF7', 'Air Re-circulating Furnace, 750&deg;C'],
+        ['economy-chamber-furnaces', 'assets/images/products/economy-chamber-furnaces.webp', 'BCF11', 'Economy Chamber Furnace, 1100&deg;C'],
+        ['rapid-heating-chamber-furnaces', 'assets/images/products/rapid-heating-chamber-furnaces.webp', 'BCFR12 and BCFR13', 'Rapid Heating Chamber Furnaces, 1200&deg;C and 1300&deg;C'],
+        ['chamber-furnaces-with-embedded-slab-heating-elements', 'assets/images/products/general-purpose-chamber-furnaces.webp', 'BSF12', 'Chamber Furnace with Slab Heating Elements, 1200&deg;C'],
+        ['high-temperature-chamber-furnaces', 'assets/images/products/high-temperature-chamber-furnaces.webp', 'BRF14, BRF15 and BRF16', 'High Temperature Chamber Furnaces, 1400&deg;C to 1600&deg;C'],
+        ['high-temperature-chamber-furnaces-1700-c-to-1800-c-maximum', 'assets/images/products/high-temperature-chamber-furnaces-1700-c-to-1800-c-maximum.webp', 'BRF17 and BRF18', 'High Temperature Chamber Furnaces, 1700&deg;C and 1800&deg;C'],
+        ['top-loading-chamber-furnaces', 'assets/images/products/top-loading-chamber-furnaces.webp', 'TLCF12', 'Top Loading Chamber Furnace, 1200&deg;C'],
+        ['bottom-loading-chamber-furnaces', 'assets/images/products/bottom-loading-chamber-furnaces.webp', 'BEB17 and BEB18', 'Bottom Loading Chamber Furnaces, 1700&deg;C and 1800&deg;C'],
+    ],
+];
 
-/* Video Css */
-/* Elite Side Panel Video */
-.elite-video-panel {
-  width: 100%;
-  max-width: 100%;
-  margin: 0 auto;
-}
-
-.elite-video-wrapper {
-  position: relative;
-  width: 100%;
-  padding-bottom: 56.25%; /* 16:9 */
-  height: 0;
-  overflow: hidden;
-  border-radius: 8px;
-  background: #000;
-}
-
-.elite-video-wrapper iframe {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  border: 0;
-  display: block;
-}
-
-/* Tablet */
-@media (max-width: 991px) {
-  .elite-video-panel {
-    margin-top: 20px;
-  }
-}
-
-/* Mobile */
-@media (max-width: 576px) {
-  .elite-video-wrapper {
-    border-radius: 6px;
-  }
-}
-
-
-</style>
-
-<div class="widget widget-banner bg-overlay " style="background:#1c3867;"> 
-        <!--<div class="bg-img"><img src="assets/images/banners/4.webp" alt="background"></div> -->
-        <div class="widget-content  text-center">
-         <h4 class="widget-title">Our Team is here to answer all your questions.</h4>
-         
-         <a href="contactus" class="btn btn-white btn-white-style2 btn-block mb-30">
-          <span>Enquire Now</span>
-         <!-- <i class="icon-arrow-right"></i> -->
-         </a>
-         <a href="tel:+441858469834" class="phone-number d-flex align-items-center">
-          <i class="icon-phone mr-20"></i> <span>+44(0)1858 469834</span>
-         </a>
-        </div><!--/.widget-content -->
-       </div>
-
-<div class="widget widget-download">
-       <!--<h5 class="widget-title">Download Brochure</h5> 
-         
-        <a href="#" target="_blank" class="btn btn-primary btn-block">
-         <i class="icon-pdf-file btn-icon"></i>
-         <span class="btn-text">Download Datasheet</span>
-        </a>-->
-        
-   
- 
-
- 
- <h4 class="widget-title mb-20" style="color:#fe293d;">Downloads</h4>
- <ul class="sidebarul">
-<!-- <li><a href="https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-12-3.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BCF12/3</span></a></li>
-<li><a href="https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-12-15.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BCF12/15</span></a></li>
--->
-<li><a href="https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-12-5.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BCF12/5</span></a></li>
-
-<li><a href="https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-12-8.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BCF12/8</span></a></li>
-
-<li><a href="https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-12-12.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BCF12/12</span></a></li>
-
-<li><a href="https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-12-15.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BCF12/15</span></a></li>
-
-<li><a href="https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-12-25.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BCF12/25</span></a></li>
-
-<li><a href="https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-12-42.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BCF12/42</span></a></li>
-
-<li><a href="https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-12-45.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BCF12/45</span></a></li>
-
-<!-- <li><a href="https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-13-3.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BCF13/3</span></a></li> -->
-<li><a href="https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-13-5.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BCF13/5</span></a></li>
-<li><a href="https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-13-8.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BCF13/8</span></a></li>
-
-<li><a href="https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-13-12.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BCF13/12</span></a></li>
-<li><a href="https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-13-15.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BCF13/15</span></a></li>  
-<li><a href="https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-13-25.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BCF13/25</span></a></li>
-
-<li><a href="https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-13-42.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BCF13/42</span></a></li>
-<li><a href="https://elitefurnaces.com/datasheets/general-purpose-chamber-furnaces-bcf-13-45.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">BCF13/45</span></a></li>
-
-<li><a href="https://elitefurnaces.com/datasheets/gastight-retort.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">Gas Tight Retort</span></a></li>
-<li><a href="https://elitefurnaces.com/datasheets/sand-seal-retort.pdf" target="_blank"><i class="icon-pdf-file btn-icon"></i> <span class="btn-text">Sand Seal Retort</span></a></li>
-</ul>
-      
-        
- </div>        
-        
-      </aside> 
-     </div>
-     </div> 
-    
-    <div class="row">
-    <div class="col-sm-12 col-md-12 col-lg-12">
-        
-       
-       
-      <div id="accordion" class="mb-70">
-        
-       <div class="accordion-item opened">
-        <div class="accordion-header" data-toggle="collapse" data-target="#collapse1">
-         <a class="accordion-title" href="#">Standard Features</a>
-        </div> 
-        <div id="collapse1" class="collapse show" data-parent="#accordion">
-         <div class="accordion-body">
-<ul>
-<li> Two-sided panel heating elements of ceramic fibre containing wire spirals freely radiating from sinusoidal Grooves.</li>
-<li> Outer case manufactured from standard steel sheet finished with a tough yet attractive blue epoxy powder paint.</li>
-<li> Compact bench mounted design.</li>
-<li> Energy efficient, high quality, low thermal mass insulation.</li>
-<li> Vertically lifting door keeps the hot surface away from the User.</li>
-<li> ELITE PID controller offering 8 programs with 8 segments each. In addition, furnaces with Eurotherm controllers are also available.</li>
-<li> Type ‘N’ thermocouple.</li>
-<li> Positive break door safety switch that isolates heating elements from power supply when door is open.</li>
-<li> Small ceramic chimney and Hard Ceramic hearth tile are fitted as standard.</li>
-</ul>
-         </div> 
-        </div>
-       </div> 
-       
-       <div class="accordion-item opened">
-        <div class="accordion-header" data-toggle="collapse" data-target="#collapse2">
-         <a class="accordion-title" href="#">Options</a>
-        </div>
-        <div id="collapse2" class="collapse show" data-parent="#accordion">
-         <div class="accordion-body">
-<ul>
-<li> Other multi-segment, multi-program storage controllers are available as an option.</li>
-<li> Powered exhaust &amp; Chimney / Chimney with fan.</li>
-<li> Temperature Indicator, Overtemperature protection system.</li>
-<li> Gas Inlet, Flowmeter.</li>
-<li> Time Switch.</li>
-<li> Ceramic Liners.</li>
-<li> Access/ Viewing Port.</li>
-<li> Communications Software (I-Tools).</li>
-</ul>
-
-     </div>
-       </div>
-       </div> 
-       
-       
-       
-       <div class="accordion-item opened">
-        <div class="accordion-header" data-toggle="collapse" data-target="#collapse3">
-         <a class="accordion-title" href="#">Technical Details</a>
-        </div>
-        <div id="collapse3" class="collapse show" data-parent="#accordion">
-         <div class="accordion-body">
-         
-
-<h3>BCF12</h3>         
-<table cellspacing="0" cellpadding="5" class="table table-bordered table-responsive">
-<thead>
-<tr>
- <th>Model</th>
- <th>Max Temp (&deg;C)</th>
- <th>Max Cont (&deg;C)</th>
- <th>Internal Chamber<br/>Dimensions (mm)<br/>HxWxD</th>
- <th>External Case<br/>Dimensions (mm)<br/>HxWxD</th>
- <th>Chamber <br/>Capacity <br/>(Litres)</th>
- <th>Max<br/>Power<br/>(kW)</th>
- <th>Volts</th>
- <th>Phase</th>
- <th>Net Wt. (kg)</th>
-  </tr>
-  </thead>
-<tbody>  
-   <tr>
-    <td>BCF12/3</td>
-    <td>1200</td>
-    <td>1150</td>
-   <!-- <td>90x150x235</td>
-    <td>675x532x520</td>
-    <td>3</td>
-    <td>2.0</td>
-    <td>230</td>
-    <td>1</td>
-    <td>36</td> -->
-    <td colspan="7">Discontinued</td>
-  </tr> 
-    <tr>
-    <td>BCF12/5</td>
-    <td>1200</td>
-    <td>1150</td>
-    <td>150x150x225</td>
-    <td>593x400x505</td>
-    <td>5</td>
-    <td>2.0</td>
-    <td>230</td>
-    <td>1</td>
-    <td>36</td>
-  </tr> 
-  <tr>
-    <td>BCF12/8</td>
-    <td>1200</td>
-    <td>1150</td>
-    <td>180x190x235</td>
-    <td>680x535x520</td>
-    <td>8</td>
-    <td>2.0</td>
-    <td>230</td>
-    <td>1</td>
-    <td>41</td>
-  </tr>
-  <tr>
-    <td>BCF12/12</td>
-    <td>1200</td>
-    <td>1150</td>
-    <td>200x200x300</td>
-    <td>730x585x645</td>
-    <td>12</td>
-    <td>3.0</td>
-    <td>230</td>
-    <td>1</td>
-    <td>54</td>  
-  </tr>
-  <tr>
-    <td>BCF12/15</td>
-    <td>1200</td>
-    <td>1150</td>
-    <td>220x220x310</td>
-    <td>675x532x520</td>
-    <td>15</td>
-    <td>3.0</td>
-    <td>230</td>
-    <td>1</td>
-    <td>62</td> 
-    <!-- <td colspan="7">Discontinued</td> -->
-  </tr>
-  <tr>
-    <td>BCF12/25</td>
-    <td>1200</td>
-    <td>1150</td>
-    <td>250x250x400</td>
-    <td>780x635x695</td>
-    <td>25</td>
-    <td>6.0</td>
-    <td>230</td>
-    <td>1</td>
-    <td>67</td>
-  </tr>
-   <tr>
-    <td>BCF12/30</td>
-    <td>1200</td>
-    <td>1150</td>
-    <td colspan="7">Discontinued</td>
-  </tr>  
-   <tr>
-    <td>BCF12/42</td>
-    <td>1200</td>
-    <td>1150</td>
-    <td>305x305x450</td>
-    <td>890x805x765</td>
-    <td>42</td>
-    <td>6.0</td>
-    <td>230</td>
-    <td>1</td>
-    <td>117</td>
-  </tr>
-  <tr>
-    <td>BCF12/45</td>
-    <td>1200</td>
-    <td>1150</td>
-    <td>300x300x500</td>
-    <td>890x805x765</td>
-    <td>45</td>
-    <td>6.0</td>
-    <td>230</td>
-    <td>1</td>
-    <td>120</td>
-  </tr>
-  </tbody>
-</table>
-<p style="background:#ffbebe; color:#000000; padding:5px; display:inline;"><b style="color: #e10019;">Custom Designed</b> For all Chamber furnaces, Elite Thermal manufactures custom-built furnaces. Please contact us with your requirement.</p>
-
-<h3>BCF13</h3>
-
-<table cellspacing="0" cellpadding="5" class="table table-bordered table-responsive">
-<thead>
-<tr>
- <th>Model</th>
- <th>Max Temp (&deg;C)</th>
- <th>Max Cont (&deg;C)</th>
- <th>Internal Chamber<br/>Dimensions (mm)<br/>HxWxD</th>
- <th>External Case<br/>Dimensions (mm)<br/>HxWxD</th>
- <th>Chamber<br/> Capacity<br/> (Litres)</th>
- <th>Max<br/> Power<br/> (kW)</th>
- <th>Volts</th>
- <th>Phase</th>
- <th>Net Wt. (kg)</th>
-  </tr>
-  </thead>
-<tbody>  
-  <tr>
-    <td>BCF13/3</td>
-    <td>1300</td>
-    <td>1250</td>
-    <!-- <td>90x150x235</td>
-    <td>675x532x520</td>
-    <td>3</td>
-    <td>2.0</td>
-    <td>230</td>
-    <td>1</td>
-    <td>30</td> -->
-    <td colspan="7">Discontinued</td>
-  </tr> 
-  <tr>
-    <td>BCF13/5</td>
-    <td>1300</td>
-    <td>1250</td>
-    <td>150x150x225</td>
-    <td>593x400x505</td>
-    <td>5</td>
-    <td>2.0</td>
-    <td>230</td>
-    <td>1</td>
-    <td>36</td>
-  </tr> 
-  <!--  <tr>
-    <td>BCF13/5</td>
-    <td>1300</td>
-    <td>1250</td>
-    <td colspan="7">Discontinued</td>
-  </tr>  -->
-  <tr>
-    <td>BCF13/8</td>
-    <td>1300</td>
-    <td>1250</td>
-    <td>180x190x235</td>
-    <td>680x535x520</td>
-    <td>8</td>
-    <td>2.0</td>
-    <td>230</td>
-    <td>1</td>
-    <td>41</td>
-  </tr>
-<!--   <tr>
-    <td>BCF13/12</td>
-    <td>1300</td>
-    <td>1250</td>
-    <td colspan="7">Discontinued</td>
-  </tr>   -->
- <tr>
-    <td>BCF13/12</td>
-    <td>1300</td>
-    <td>1250</td>
-    <td>200x200x300</td>
-    <td>730x585x645</td>
-    <td>12</td>
-    <td>3.0</td>
-    <td>230</td>
-    <td>1</td>
-    <td>54</td>
-  </tr>
-  <tr>
-    <td>BCF13/15</td>
-    <td>1300</td>
-    <td>1250</td>
-   <!--  <td colspan="7">Discontinued</td> -->
-    <td>220x220x310</td>
-    <td>727x582x645</td>
-    <td>15</td>
-    <td>3.0</td>
-    <td>230</td>
-    <td>1</td>
-    <td>62</td> 
-  </tr>
-  <tr>
-    <td>BCF13/25</td>
-    <td>1300</td>
-    <td>1250</td>
-    <td>250x250x400</td>
-    <td>780x635x695</td>
-    <td>25</td>
-    <td>6.0</td>
-    <td>230</td>
-    <td>1</td>
-    <td>67</td>
-  </tr>
-  <tr>
-    <td>BCF13/30</td>
-    <td>1300</td>
-    <td>1250</td>
-    <td colspan="7">Discontinued</td>
-  </tr>  
- <!-- <tr>
-    <td>BCF13/42</td>
-    <td>1300</td>
-    <td>1250</td>
-    <td colspan="7">Discontinued</td>
-  </tr>  
-  <tr>
-    <td>BCF13/30</td>
-    <td>1300</td>
-    <td>1250</td>
-    <td>203x305x454</td>
-    <td>892x803x740</td>
-    <td>30</td>
-    <td>6.0</td>
-    <td>230</td>
-    <td>1</td>
-    <td>115</td>
-  </tr> -->
-  <tr>
-    <td>BCF13/42</td>
-    <td>1300</td>
-    <td>1250</td>
-    <td>305x305x450</td>
-    <td>890x805x765</td>
-    <td>42</td>
-    <td>6.0</td>
-    <td>400</td>
-    <td>3</td>
-    <td>117</td>
-  </tr>  
-  <tr>
-    <td>BCF13/45</td>
-    <td>1300</td>
-    <td>1250</td>
-    <td>300x300x500</td>
-    <td>890x805x765</td>
-    <td>45</td>
-    <td>6.0</td>
-    <td>400</td>
-    <td>3</td>
-    <td>120</td>
-  </tr>
-  </tbody>
-</table>
-
-
-<p style="background:#ffbebe; color:#000000; padding:5px; display:inline;"><b style="color: #e10019;">Custom Designed</b> For all Chamber furnaces, Elite Thermal manufactures custom-built furnaces. Please contact us with your requirement.</p>
-
-
-     </div>
-       </div>
-       </div>
-       
-       
-       
-       
-       
-      </div> 
-
-       
-     </div>
-    
-    </div>
-    
-      <h6 class="related-products-title text-center-xs mb-25">Related Products</h6>
-       
-       <div class="row">
-     <div class="col-12">
-      <div class="slick-carousel mb-70"
-       data-slick='{"slidesToShow": 3, "slidesToScroll": 1, "autoplay": true, "arrows": true, "dots": false, "responsive": [ {"breakpoint": 992, "settings": {"slidesToShow": 2}}, {"breakpoint": 767, "settings": {"slidesToShow": 1}}, {"breakpoint": 480, "settings": {"slidesToShow": 1}}]}'>
-       
-              <div class="col-sm-6 col-md-6 col-lg-3">
-        <div class="product-item">
-         <div class="product-img">
-          <a href="air-re-circulating-furnace-750-c-maximum"><img src="assets/images/products/air-re-circulating-furnaces.webp" alt="Air Re-circulating Furnaces" loading="lazy" /></a>
-           
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="air-re-circulating-furnace-750-c-maximum">Air Re-circulating Furnaces</a></h4>
-           
-         </div> 
-        </div> 
-       </div>
-                      <div class="col-sm-6 col-md-6 col-lg-3">
-        <div class="product-item">
-         <div class="product-img">
-         <a href="economy-chamber-furnaces"><img src="assets/images/products/economy-chamber-furnaces.webp" alt="Economy Chamber Furnaces" loading="lazy" /></a>
-           
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="economy-chamber-furnaces">Economy Chamber Furnaces</a></h4>
-           
-         </div> 
-        </div> 
-       </div>
-                     <div class="col-sm-6 col-md-6 col-lg-3">
-        <div class="product-item">
-         <div class="product-img">
-        <a href="rapid-heating-chamber-furnaces"><img src="assets/images/products/rapid-heating-chamber-furnaces.webp" alt="Rapid Heating Chamber Furnaces" /></a>  
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="rapid-heating-chamber-furnaces">Rapid Heating Chamber Furnaces</a></h4>
-           
-         </div> 
-        </div> 
-       </div>
-                     <div class="col-sm-6 col-md-6 col-lg-3">
-        <div class="product-item">
-         <div class="product-img">
-        <a href="chamber-furnaces-with-embedded-slab-heating-elements"><img src="assets/images/products/general-purpose-chamber-furnaces.webp" alt="General Purpose Chamber Furnaces" /></a>
-           
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="chamber-furnaces-with-embedded-slab-heating-elements">General Purpose Chamber Furnaces</a></h4>
-           
-         </div> 
-        </div> 
-       </div>
-                     <div class="col-sm-6 col-md-6 col-lg-3">
-        <div class="product-item">
-         <div class="product-img">
-         <a href="high-temperature-chamber-furnaces"><img src="assets/images/products/high-temperature-chamber-furnaces.webp" alt="High Temperature Chamber Furnaces" /></a>
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="high-temperature-chamber-furnaces">High Temperature Chamber Furnaces</a></h4>
-           
-         </div> 
-        </div> 
-       </div>
-               
-                <div class="col-sm-6 col-md-6 col-lg-3">
-        <div class="product-item">
-         <div class="product-img">
-         <a href="high-temperature-chamber-furnaces-1700-c-to-1800-c-maximum"><img src="assets/images/products/high-temperature-chamber-furnaces-1700-c-to-1800-c-maximum.webp" alt="High Temperature Chamber Furnaces" /></a>
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="high-temperature-chamber-furnaces-1700-c-to-1800-c-maximum">High Temperature Chamber Furnaces</a></h4>
-           
-         </div> 
-        </div> 
-       </div>
-           
-              <div class="col-sm-6 col-md-6 col-lg-6">
-        <div class="product-item">
-         <div class="product-img">
-          <a href="top-loading-chamber-furnaces"><img src="assets/images/products/top-loading-chamber-furnaces.webp" alt="Top Loading Chamber Furnaces" loading="lazy" /></a>
-           
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="top-loading-chamber-furnaces">Top Loading Chamber Furnaces</a></h4>
-           
-         </div> 
-        </div> 
-       </div>
-                     <div class="col-sm-6 col-md-6 col-lg-6">
-        <div class="product-item">
-         <div class="product-img">
-          <a href="bottom-loading-chamber-furnaces"><img src="assets/images/products/bottom-loading-chamber-furnaces.webp" alt="Bottom Loading Chamber Furnaces" loading="lazy" /></a>
-           
-         </div> 
-         <div class="product-info">
-          <h4 class="product-title"><a href="bottom-loading-chamber-furnaces">Bottom Loading Chamber Furnaces</a></h4>
-           
-         </div> 
-        </div> 
-       </div>
-            
-       
-       
-       
-      
-      </div><!-- /.carousel -->
-     </div><!-- /.col-12 -->
-    </div>    
-  
-   </div><!-- /.container -->
-  </section>
- 
- 
- 
- 
- 
-  
- 
- 
- 
-
-
-
-
-
-
-
- 
-
- <!-- ========================
-      Footer
-    ========================== -->
-    
-<?php require __DIR__ . '/includes/footer.php'; ?>
+require __DIR__ . '/includes/templates/product.php';
