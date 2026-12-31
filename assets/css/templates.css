@@ -160,35 +160,19 @@
   .et--category .et-card:not(:has(dl)) { grid-template-columns:190px minmax(0,1fr); grid-template-areas:"photo title" "photo about" "photo more"; }
   .et--category .et-card--text { grid-template-columns:minmax(0,1fr) !important; grid-template-areas:"title" "about" "more" !important; }
 }
-@media (max-width:1100px) {
-  /* Things built before (no page to open): photo on top, two cards to a row */
-  .et--category .et-cards:not(:has(h3 a)) { grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
-  .et--category .et-cards:not(:has(h3 a)) > .et-card { display:flex; padding:0; }
-  .et--category .et-cards:not(:has(h3 a)) .et-card__text { display:flex; }
-  .et--category .et-cards:not(:has(h3 a)) .et-card img { align-self:auto; height:auto; padding:16px 16px 0; aspect-ratio:4/3; object-fit:contain; -webkit-mask-image:none; mask-image:none; } /* cut-outs: show the whole product */
-  .et--category .et-cards:not(:has(h3 a)) .et-card__about { display:block; }
-  .et--category .et-cards:not(:has(h3 a)) .et-card__more { margin-top:auto; }
-  .et--category .et-cards:not(:has(h3 a)) .et-card__specs { display:block; align-self:auto; margin:0 0 16px; padding:0; border:0; }
-  .et--category .et-cards:not(:has(h3 a)) .et-card__specs div { display:flex; justify-content:space-between; align-items:baseline; gap:12px; padding:6px 0; border-top:1px solid var(--line); }
-  .et--category .et-cards:not(:has(h3 a)) .et-card__specs dt { width:auto; }
-  .et--category .et-cards:not(:has(h3 a)) .et-card__specs dd { font-size:15px; white-space:normal; text-align:right; }
+@media (min-width:768px) and (max-width:1100px) {
+  /* Things built before, photo and name only: two to a row, photo at the side */
+  .et--category .et-cards:not(:has(h3 a)):not(:has(dl,p)) { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .et--category .et-cards:not(:has(h3 a)):not(:has(dl,p)) > .et-card { grid-template-columns:130px minmax(0,1fr); column-gap:18px; padding:14px 18px; }
+  .et--category .et-cards:not(:has(h3 a)):not(:has(dl,p)) .et-card img { height:130px; }
 }
 @media (max-width:767px) {
-  .et--category .et-cards:not(:has(h3 a)) { gap:12px; }
-  .et--category .et-cards:not(:has(h3 a)) .et-card img { padding:10px 10px 0; aspect-ratio:1; }
-  .et--category .et-cards:not(:has(h3 a)) .et-card__text { padding:10px 12px 14px; }
-  .et--category .et-cards:not(:has(h3 a)) .et-card h3 { font-size:15px; line-height:1.3; }
-  .et--category .et-cards:not(:has(h3 a)) .et-card p { font-size:14px; line-height:1.45; }
-  .et--category .et-cards:not(:has(h3 a)) .et-card__more { font-size:14px; }
   /* The whole card opens the quote form, so "Ask about a similar build" is not shown (screen readers still get it) */
   .et--category .et-cards:not(:has(h3 a)) .et-card__more::after { content:""; position:absolute; inset:0; }
   .et--category .et-cards:not(:has(h3 a)) .et-card__more:focus-visible { outline:none; }
   .et--category .et-cards:not(:has(h3 a)) .et-card__more:focus-visible::after { outline:3px solid var(--navy); outline-offset:-3px; }
   .et--category .et-cards:not(:has(h3 a)) .et-card__more[aria-label^="Ask about a similar build"] { font-size:0; line-height:0; }
-  .et--category .et-cards:not(:has(h3 a)) .et-card:has([aria-label^="Ask about a similar build"]) :is(h3,p,.et-card__specs):nth-last-child(2) { margin-bottom:0; }
-  .et--category .et-cards:not(:has(h3 a)) .et-card__specs div { display:block; padding:5px 0; } /* label above value: no room side by side */
-  .et--category .et-cards:not(:has(h3 a)) .et-card__specs dt { font-size:12px; }
-  .et--category .et-cards:not(:has(h3 a)) .et-card__specs dd { font-size:14px; text-align:left; overflow-wrap:anywhere; }
+  .et--category .et-cards:not(:has(h3 a)):not(:has(dl,p)) .et-card:has([aria-label^="Ask about a similar build"]) h3 { grid-row:1 / -1; align-self:center; margin:0; }
 }
 @media (max-width:991px) {
   .et .container { padding-right:24px; padding-left:24px; }

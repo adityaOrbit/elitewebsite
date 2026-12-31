@@ -134,7 +134,7 @@ $category = [
         [
             'https://elitefurnaces.com/assets/images/consumables/world-of-products-to-use-with-macro-protein-analyzers.pdf',
             'https://elitefurnaces.com/assets/images/consumables/world-of-products-to-use-with-macro-protein-analyzers.jpg',
-            'A world of products for Macro CN/CHN/CNS/N/protein analysis',
+            'A world of products for Macro CN/CHN/CNS/N/<wbr>protein analysis',
             '',
             [],
             'Download the guide (PDF)',
