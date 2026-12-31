@@ -96,7 +96,7 @@ foreach ($cards as $i => $card):
 <?php if ($href === ''): $ask = et_plain($specs['Model'] ?? $title); $link = $card[5] ?? 'Ask about a similar build'; ?>
               <a class="et-card__more" href="<?= et_quote_url($ask) ?>" aria-label="<?= $link ?>: <?= htmlspecialchars($ask) ?>"><?= $link ?></a>
 <?php else: ?>
-              <span class="et-card__more" aria-hidden="true"><?= $card[5] ?? 'View models' ?></span>
+              <span class="et-card__more<?= str_ends_with($href, '.pdf') ? ' et-card__more--file' : '' ?>" aria-hidden="true"><?= $card[5] ?? 'View models' ?></span>
 <?php endif; ?>
             </div>
           </article>
