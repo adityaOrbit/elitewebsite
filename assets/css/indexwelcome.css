@@ -397,3 +397,25 @@
   .elite-location strong,.elite-location span{font-size:10px}
 }
 
+
+/* Welcome block: same left and right edges as the rest of the page, and the text stays clear of the photo */
+@media(min-width:901px){
+  .elite-container{max-width:1280px;padding:0 15px}
+  .elite-copy{left:0}
+  .elite-features{left:15px;right:15px}
+  .elite-photo-wrap{width:min(54%,calc(100% - 575px))}
+}
+@media(min-width:901px) and (max-width:1200px){
+  .elite-container{padding:0 15px}
+  .elite-photo-wrap{width:calc(100% - 510px)}
+  .elite-location{right:12px;width:calc(100% - 24px)}
+  .elite-about{min-height:1014px}
+  .elite-container{height:1010px}
+}
+@media(min-width:601px) and (max-width:900px){
+  .elite-container{padding:0 15px 45px}
+  .elite-feature:first-child{padding-left:18px}
+}
+@media(max-width:600px){
+  .elite-container{padding:0 15px 35px}
+}

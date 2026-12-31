@@ -723,3 +723,22 @@
   .tp-models small { display:inline; }
 }
 @media (prefers-reduced-motion:reduce) { .et * { transition:none !important; } }
+
+/* Even space under every section: the last item adds none of its own */
+.et.tp section > .container > :last-child,
+.et.tp section > .container > :last-child > :last-child:not(li,article,a,details,tbody),
+.et.tp section > .container > .et-group:last-child > :last-child { margin-bottom:0; }
+
+/* Footer keeps the same left edge as the page above it */
+@media (min-width:768px) and (max-width:991px) {
+  .footer .container { padding-right:24px; padding-left:24px; }
+}
+@media (max-width:767px) {
+  .footer .container { padding-right:16px; padding-left:16px; }
+  /* a single related model uses the full width */
+  .tp-related article:only-child { grid-column:1/-1; display:grid; grid-template-columns:40% minmax(0,1fr); align-items:center; }
+  .tp-related article:only-child:not(:has(img)) { grid-template-columns:minmax(0,1fr); }
+  .tp-related article:only-child img { margin-bottom:0; }
+  /* five options: every card full width on phones, the fourth one too */
+  .tp .tp-options:not(.tp-options--even) li:nth-child(4):nth-last-child(2) { grid-column:1/-1 !important; }
+}

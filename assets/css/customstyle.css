@@ -157,3 +157,72 @@ h5, h6 {
   .navbar .dropdown-menu.mega-dropdown-menu .nav-block-featured { padding: 40px 20px 40px 90px; }
   .navbar .dropdown-menu.mega-dropdown-menu .nav-block-featured .btn { min-width: 0; width: 100%; padding: 0 8px; }
 }
+
+/* ---- Spacing and alignment on the older pages ---- */
+
+/* No empty strip between the banner and the page */
+.page-title-layout4:has(+ .work-process, + .careers, + .contact-layout1) .breadcrumb-area { margin-bottom: 0; }
+
+/* Services: cards in a row share one height */
+.process-item { height: calc(100% - 30px); }
+.process-desc br { display: none; }
+section.work-process { padding-bottom: 30px; }
+section.work-process + .contact-layout2 { padding-top: 0; padding-bottom: 0; }
+
+/* Contact: the map only takes up room once it is allowed to load */
+.contact-layout1 iframe:not([src]) { display: none; }
+.contact-layout1 .text-block-desc { text-align: left !important; }
+
+/* Careers: text keeps clear of the screen edges, the job card sits in the middle */
+.careers .row > [class*="col-"] { width: 100%; padding-right: 15px; padding-left: 15px; }
+
+section.careers > .row { margin-right: 0; margin-left: 0; }
+
+/* About: cards in a row share one height, and the blue block fits a phone */
+.elite-fancybox { display: flex; flex-direction: column; height: 100%; }
+.elite-fancybox .elite-box { flex: 1 1 auto; }
+.fancybox-layout1 .fancybox-item { height: calc(100% - 40px); }
+.fancybox-layout1 .fancybox-desc br { display: none; }
+section.fancybox-layout1 { padding-top: 60px; margin-bottom: 0 !important; }
+
+/* Home: product, application and event cards in a row share one height */
+.team-layout1 .member { height: calc(100% - 30px); }
+.fancybox-layout4 .row > [class*="col-"] .fancybox-item, .fancybox-layout4 .slick-carousel > [class*="col-"] .fancybox-item { height: 100%; }
+.blog-layout1 .post-item { height: calc(100% - 30px); }
+
+/* Home: client quotes share one height */
+.services-carousel .slick-track { display: flex; }
+.services-carousel .slick-slide { height: auto; }
+
+/* Footer: "Get Directions" lines up with the address on every page */
+.footer .btn.btn-link { padding-left: 0; }
+
+@media (min-width: 992px) {
+  .elite-fancybox { display: grid; grid-template-rows: 1fr 1fr; }
+}
+@media (min-width: 768px) and (max-width: 991px) {
+  .blog-layout1 .row { justify-content: center; }
+}
+@media (min-width: 576px) and (max-width: 991px) {
+  .careers .row > .offset-lg-3 { margin-right: auto; margin-left: auto; }
+  .fancybox-layout1 .row > [class*="col-"]:last-child { flex: 0 0 100%; max-width: 100%; }
+}
+@media (max-width: 991px) {
+  section.work-process, section.contact-layout1, section.careers { padding-top: 60px; padding-bottom: 60px; }
+  section.work-process { padding-bottom: 30px; }
+}
+@media (max-width: 767px) {
+  section.work-process, section.contact-layout1, section.careers, section.fancybox-layout1 { padding-top: 44px; padding-bottom: 44px; }
+  section.work-process { padding-bottom: 14px; }
+  .process-item { height: auto; padding: 26px 24px; margin-bottom: 16px; }
+  section.work-process + .contact-layout2 { margin-bottom: 44px !important; }
+  .banner-layout3 .banner-content { padding: 40px 20px; }
+  .banner-layout3 .banner-img { min-height: 0; }
+  .banner-layout3 .btn { width: 100%; min-width: 0; height: auto; min-height: 54px; padding: 12px 16px; line-height: 1.4; white-space: normal; }
+}
+@media (max-width: 1199px) {
+  .banner-layout3 .container-fluid { padding-right: 15px; padding-left: 15px; }
+}
+@media (min-width: 992px) and (max-width: 1199px) {
+  .services-carousel .slick-arrow.slick-prev, .services-carousel .slick-arrow.slick-next { left: -10px; }
+}
