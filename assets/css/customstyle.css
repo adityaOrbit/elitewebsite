@@ -143,17 +143,17 @@ h5, h6 {
     }
 }
 
-/* Menu headings changed from h2 to span (SEO): keep the old h2 look */
-span.nav-title {
-  display: block;
-  font-family: "Titillium Web", sans-serif;
-  font-weight: 600;
-  line-height: 1.4;
-  color: #1f3476;
-  text-transform: capitalize;
-}
+/* Products menu, as on the live site: closer rows */
+.navbar .dropdown-menu .nav-item > .nav-item-link { line-height: 28px !important; }
 
 /* Small laptops and landscape tablets: keep the Sylab logo clear of the menu */
 @media (min-width: 992px) and (max-width: 1199px) {
   .header .sylablogo { margin-left: 0; }
+}
+
+/* Products menu: room for the longest link, and the button inside the blue box */
+@media (min-width: 992px) and (max-width: 1299px) {
+  .navbar .dropdown-menu.mega-dropdown-menu .nav-block { padding-right: 0; }
+  .navbar .dropdown-menu.mega-dropdown-menu .nav-block-featured { padding: 40px 20px 40px 90px; }
+  .navbar .dropdown-menu.mega-dropdown-menu .nav-block-featured .btn { min-width: 0; width: 100%; padding: 0 8px; }
 }

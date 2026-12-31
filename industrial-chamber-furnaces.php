@@ -11,8 +11,8 @@ require_once __DIR__ . '/includes/templates/parts.php';
 $category = [
     'name'          => 'Industrial Chamber Furnaces',
     'h1'            => 'Industrial Chamber Furnaces',
-    'intro'         => '<p>An industrial chamber furnace is a furnace that heats parts in batches (one load at a time) inside a closed, insulated space called the chamber. An industrial chamber furnace is also called a box furnace or a batch furnace. Industrial models are larger than most laboratory furnaces, so they can heat bigger parts or more parts in one load.</p>
-<p>These industrial chamber furnaces are manufactured and supplied by Elite Thermal Systems (Elite Furnaces), an ISO 9001:2015 certified UK furnace manufacturer. Our standard BIF models are electric <a href="chamber-heating-solutions">chamber furnaces</a> with 72 to 227 litre chambers. They heat treat metals and fire technical ceramics at up to 1700&deg;C.</p>',
+    'intro'         => '<p>An industrial chamber furnace is a furnace that heats parts in batches (one load at a time) inside a closed, insulated space called the chamber. An industrial chamber furnace is also called a box furnace, and it is one type of batch furnace. Industrial models are larger than most laboratory furnaces, so they can heat bigger parts or more parts in one load.</p>
+<p>These industrial chamber furnaces are manufactured and supplied by Elite Thermal Systems (Elite Furnaces), an ISO 9001:2015 certified UK furnace manufacturer.</p>',
     'image'         => 'assets/images/products/industrial-chamber-furnaces.webp',
     'crumbs'        => [
         './'                        => 'Home',
@@ -58,11 +58,11 @@ $category = [
             ],
         ],
     ],
-    'range_intro'   => '<p>We make light industrial chamber furnaces in three BIF groups. For long runs, use the continuous temperature (the highest temperature for long use). It is 50&deg;C below the maximum on every model.</p>',
+    'range_intro'   => '<p>We make light industrial <a href="chamber-heating-solutions">chamber furnaces</a> in three BIF groups. The temperature in each name is the maximum. For long runs, stay 50&deg;C below it.</p>',
     'sections'      => [
         [
             'Which Industrial Heat Treatment Furnace Suits Your Process?',
-            '<p>Industrial chamber furnaces are used to heat treat metals, sinter ceramics and melt glass. Start with the temperature your material needs. Then choose a model with a continuous temperature at or above that figure.</p>'
+            '<p>Industrial chamber furnaces are used to heat treat metals, sinter ceramics and melt glass. Start with the temperature your material needs. For long runs, the BIF12 works up to 1150&deg;C, the BIF14 up to 1350&deg;C, the BIF15 up to 1450&deg;C and the BIF17 up to 1650&deg;C.</p>'
         . et_table(['Process', 'What it does', 'Models to consider'], [
             ['Stress relieving', 'Reduces stress left by welding, machining or forming', 'BIF12, BIF14, BIF15'],
             ['Normalising', 'Refines the grain of steel, which then cools in air', 'BIF12, BIF14, BIF15'],
@@ -72,16 +72,6 @@ $category = [
             ['Melting and processing glass', 'Melts or reheats glass', 'BIF14, BIF15, BIF17'],
         ])
         . '<p>For drying, curing and other lower temperature work, see our <a href="industrial-heating-ovens">industrial ovens</a>.</p>',
-        ],
-        [
-            'Will an Industrial Chamber Furnace Fit Your Site?',
-            '<p>Check your room and power supply before you order an industrial chamber furnace. Each product page lists the full sizes. Ask us to confirm them before you plan the installation.</p>
-<ul>
-<li><strong>Height:</strong> the BIF12/72 is 860 mm high. The other models are 1800 to 2150 mm high. The door opens upward, so allow extra height.</li>
-<li><strong>Door:</strong> the BIF12 has a manual door that also moves outward, so leave space in front. The BIF14, BIF15 and BIF17 have an electric door.</li>
-<li><strong>Power:</strong> every model needs a 400 V three-phase supply. Nominal (rated) power is 14 to 45 kW. Peak power can be higher, so ask us for the figure before you plan the supply.</li>
-<li><strong>Fumes:</strong> a small ceramic chimney is fitted as standard. Parts that give off fumes also need suitable extraction.</li>
-</ul>',
         ],
         [
             'Controls, Safety and Options',
@@ -97,12 +87,12 @@ $category = [
         ],
         [
             'How to Choose Between a Laboratory, Industrial and Custom Chamber Furnace',
-            '<p>Start with the size of your load. Then check that the furnace reaches your temperature.</p>'
+            '<p>Check the temperature you need first, then the size of your load.</p>'
         . et_table(['What you need', 'Best furnace to choose'], [
             ['To heat samples or small batches', '<a href="laboratory-heating-solutions">Laboratory chamber furnace</a>'],
-            ['To heat small batches at 1700&deg;C to 1800&deg;C', '<a href="high-temperature-chamber-furnaces-1700-c-to-1800-c-maximum">1700&ndash;1800&deg;C chamber furnace</a>'],
-            ['To heat larger batches in a chamber of 72 to 227 litres', 'Standard BIF industrial chamber furnace'],
-            ['A large chamber furnace above 227 litres, a different shape or special loading', '<a href="custom-chamber-furnaces">Custom chamber furnace</a>'],
+            ['To heat small batches with a maximum of 1700&deg;C or 1800&deg;C (1650&deg;C or 1750&deg;C for long runs)', '<a href="high-temperature-chamber-furnaces-1700-c-to-1800-c-maximum">1700&ndash;1800&deg;C chamber furnace</a>'],
+            ['To heat larger batches in a chamber of 72 to 203 litres (up to 227 litres in the BIF17)', 'Standard BIF industrial chamber furnace'],
+            ['A large chamber furnace above these sizes, a different shape or special loading', '<a href="custom-chamber-furnaces">Custom chamber furnace</a>'],
         ])
         . '<p>For example, we have built a custom BIF12 with a 384-litre chamber and a maximum temperature of 1200&deg;C.</p>',
         ],
@@ -116,7 +106,7 @@ $category = [
         ],
         [
             'Can an Industrial Chamber Furnace Run with Protective Gas?',
-            '<p>Yes. Our BIF industrial chamber furnaces can be built with a <a href="chamber-furnaces-options-and-accessories">retort</a> (a metal box that holds gas around the load) and gas control for a protective gas (also called inert gas) or a reducing gas. Stainless steel retorts work up to 1050&deg;C and Inconel (nickel alloy) retorts up to 1100&deg;C, even in a hotter furnace. Hydrogen and other flammable gases also need a gas safety system.</p>',
+            '<p>Yes. Our BIF industrial chamber furnaces can be built with a <a href="chamber-furnaces-options-and-accessories">retort</a> (a metal box that holds gas around the load) and gas control. The gas can be inert, such as nitrogen or argon, or a reducing gas. Stainless steel retorts work up to 1050&deg;C and Inconel (nickel alloy) retorts up to 1100&deg;C, even in a hotter furnace. Hydrogen and other flammable gases also need a gas safety system.</p>',
         ],
         [
             'How Much Does an Industrial Chamber Furnace Cost?',

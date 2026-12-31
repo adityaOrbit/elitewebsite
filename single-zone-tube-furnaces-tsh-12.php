@@ -125,6 +125,7 @@ $product = [
         ],
     ],
     'note'     => '<p><strong>Note:</strong> The TSH12 comes with an integral work tube. The additional worktubes are for use with in the integral work tube.</p>',
+    'marks'       => [0 => [7.5, 28], 1 => [55, 22], 5 => [39, 75], 7 => [53.5, 70.5]],
     'sections' => [
         [
             'Standard features',
