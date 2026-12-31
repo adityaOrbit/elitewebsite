@@ -16,3 +16,12 @@ function nav_active(string $slug): string
 {
     return page_slug() === $slug ? 'active ' : '';
 }
+
+// Adds a version to our own style and script links, so browsers fetch a file again as soon as it changes.
+function versioned(string $html): string
+{
+    return preg_replace_callback('~(?<=["\'])(?:assets/[\w./-]+|tipuesearch)\.(?:css|js)(?=["\'])~', static function (array $m): string {
+        $file = dirname(__DIR__) . '/' . $m[0];
+        return is_file($file) ? $m[0] . '?v=' . substr(md5_file($file), 0, 8) : $m[0];
+    }, $html);
+}

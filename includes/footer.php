@@ -179,9 +179,10 @@
   <!-- <span class="whatsapp-text">Chat</span> -->
 </a>
  
-  <script src="assets/js/jquery-3.5.1.min.js"></script>
+<?= versioned('  <script src="assets/js/jquery-3.5.1.min.js"></script>
   <script src="assets/js/plugins.js"></script>
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js"></script>') ?>
+
  <!-- Zoho Chat (correctly) -->
 <!-- <script type="text/plain" data-cookieconsent="marketing">
 window.$zoho=window.$zoho || {};

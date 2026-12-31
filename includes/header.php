@@ -53,13 +53,15 @@ $page += [
     href="https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap"
     rel="stylesheet">
 <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.1/css/all.css">
-<link rel="stylesheet" href="assets/css/libraries.css">
-<link rel="stylesheet" href="assets/css/style.css">
+<?= versioned('<link rel="stylesheet" href="assets/css/libraries.css">
+<link rel="stylesheet" href="assets/css/style.css">') ?>
+
 <link rel="icon" href="assets/images/favicon/favicon.png" sizes="72x72">
-<?= $page['head'] ?>
-<link rel="stylesheet" type="text/css" href="tipuesearch.css">
+<?= versioned($page['head']) ?>
+<?= versioned('<link rel="stylesheet" type="text/css" href="tipuesearch.css">
 <link rel="stylesheet" type="text/css" href="assets/css/customstyle.css">
-<link rel="stylesheet" type="text/css" href="assets/css/mobilemenu.css">
+<link rel="stylesheet" type="text/css" href="assets/css/mobilemenu.css">') ?>
+
 <style>
     .mobile-search input {
 
