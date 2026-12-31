@@ -20,7 +20,13 @@ function et_table(array $head, array $rows): string
         $words += 2 + max(array_map('strlen', preg_split('/\\s+/', et_plain(implode(' ', array_map(static fn($cell) => is_array($cell) ? '' : $cell, $cells))))));
     }
     $class = 'et-scroll' . (count($head) === 2 ? ' et-scroll--pair' : ($longest < 65 ? (count($head) <= 4 && $words <= 42 ? ' et-scroll--grid' : ' et-scroll--short') : ''));
-    $html = "<div class=\"$class\"><table role=\"table\">\n<thead role=\"rowgroup\"><tr role=\"row\">";
+    // Two columns share the width by how much text each one holds.
+    $first = '';
+    if (count($head) === 2) {
+        $length = static fn($column) => max(array_map(static fn($row) => mb_strlen(et_plain($row[$column] ?? '')), $rows)) ?: 1;
+        $first = ' style="--first:' . max(34, min(56, (int) round(100 * $length(0) / ($length(0) + $length(1))))) . '%"';
+    }
+    $html = "<div class=\"$class\"$first><table role=\"table\">\n<thead role=\"rowgroup\"><tr role=\"row\">";
     foreach ($head as $cell) {
         $html .= "<th role=\"columnheader\" scope=\"col\">$cell</th>";
     }
@@ -81,7 +87,7 @@ foreach ($cards as $i => $card):
               <p<?= $specs && $href !== '' ? ' class="et-card__about"' : '' ?>><?= $text ?></p>
 <?php endif; ?>
 <?php if ($specs): ?>
-              <dl class="et-card__specs<?= et_long($specs) ? ' et-card__specs--long' : '' ?>">
+              <dl class="et-card__specs">
 <?php foreach ($specs as $label => $value): ?>
                 <div><dt><?= $label ?></dt><dd><?= $value ?></dd></div>
 <?php endforeach; ?>
@@ -97,13 +103,6 @@ foreach ($cards as $i => $card):
 <?php endforeach; ?>
         </div>
 <?php }
-
-// Three figures side by side on a phone only fit when they are short.
-function et_long(array $values): bool
-{
-    $values = array_map(static fn($value) => mb_strlen(et_plain($value)), $values);
-    return $values && (max($values) > 16 || array_sum($values) > 42);
-}
 
 function et_faqs(string $heading, array $faqs): void
 { ?>
@@ -221,7 +220,7 @@ function et_figures(array $facts): void
     <section class="tp-heat" aria-label="Key figures">
       <div class="tp-heatline"></div>
       <div class="container">
-        <dl class="tp-heat__facts<?= et_long($facts) || count($facts) < 3 ? ' tp-heat__facts--long' : '' ?>">
+        <dl class="tp-heat__facts">
 <?php foreach ($facts as $label => $value): ?>
           <div><dt><?= $label ?></dt><dd><?= $value ?></dd></div>
 <?php endforeach; ?>

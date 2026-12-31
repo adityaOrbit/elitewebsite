@@ -236,17 +236,11 @@
   .et--category .et-card img { height:112px; align-self:start; -webkit-mask-image:none; mask-image:none; }
   .et--category .et-card h3 { font-size:19px; line-height:1.25; margin-bottom:8px; }
   .et--category .et-card__about { display:none; } /* "Which type" says it below */
-  .et--category .et-card__specs { display:flex; justify-content:space-between; gap:8px; margin-top:12px; padding:10px 0 0; border:0; border-top:1px solid var(--line); }
-  .et--category .et-card__specs div { padding:0; }
-  .et--category .et-card__specs dt { width:min-content; line-height:1.3; }
-  .et--category .et-card__specs dd { font-size:14px; white-space:nowrap; }
-
-  /* Longer figures: one per line, label beside value */
-  .et--category .et-card__specs--long { display:block; }
-  .et--category .et-card__specs--long div { display:flex; justify-content:space-between; align-items:baseline; gap:12px; }
-  .et--category .et-card__specs--long dt { width:auto; flex:none; }
-  .et--category .et-card__specs--long dd { font-size:15px; white-space:normal; text-align:right; }
-  .et--category .et-card__specs--long div { padding:3px 0; }
+  /* Figures: always one per line, label left and value right */
+  .et--category .et-card__specs { display:block; margin-top:12px; padding:8px 0 0; border:0; border-top:1px solid var(--line); }
+  .et--category .et-card__specs div { display:flex; justify-content:space-between; align-items:baseline; gap:12px; padding:3px 0; }
+  .et--category .et-card__specs dt { flex:none; max-width:60%; }
+  .et--category .et-card__specs dd { font-size:15px; text-align:right; }
 
   /* Range straight after the hero */
   .et--category { display:flex; flex-direction:column; }
@@ -273,7 +267,7 @@
   .et-scroll:not(.et-scroll--grid) tbody td::before { content:attr(data-label); font-size:13px; line-height:1.35; padding-top:2px; color:var(--muted); }
 
   /* Two columns: name | value */
-  .et-scroll--pair tbody tr { display:grid !important; grid-template-columns:34% minmax(0,1fr); gap:12px; margin:0 !important; padding:9px 0 !important; border-width:1px 0 0 !important; border-radius:0 !important; }
+  .et-scroll--pair tbody tr { display:grid !important; grid-template-columns:var(--first,34%) minmax(0,1fr); gap:12px; margin:0 !important; padding:9px 0 !important; border-width:1px 0 0 !important; border-radius:0 !important; }
   .et-scroll--pair tbody th { margin:0 !important; font-size:16px !important; line-height:1.4 !important; }
   .et-scroll--pair tbody td { display:block !important; }
   .et-scroll--pair tbody td::before { display:none; }
@@ -294,17 +288,6 @@
   .et-models td.et-models__quote::before { display:none; }
   .et-models .et-btn { display:flex; min-height:46px; font-size:16px; }
 
-}
-@media (max-width:374px) {
-  .et--category .et-card__specs { gap:6px; }
-  .et--category .et-card__specs dd { font-size:13px; }
-}
-@media (max-width:355px) {
-  /* Three figures don't fit side by side: one per line */
-  .et--category .et-card__specs { display:block; }
-  .et--category .et-card__specs div { display:flex; justify-content:space-between; align-items:baseline; gap:12px; }
-  .et--category .et-card__specs dt { width:auto; }
-  .et--category .et-card__specs div { padding:3px 0; }
 }
 /* ---- Page bands: white, tinted, dark and blue, with the heat line running through ---- */
 .tp { --night:#101a33; --ember:#ff8a2b; }
@@ -391,7 +374,7 @@
   .tp .et-scroll:not(.et-models) :is(th,td) { padding:15px 22px 15px 0; border:0; border-bottom:1px solid var(--line); font-size:16px; vertical-align:middle; }
   .tp .et-scroll:not(.et-models) thead th { padding-top:0; padding-bottom:8px; border-bottom:2px solid var(--navy); background:none; color:var(--muted); font-size:15px; font-weight:400; vertical-align:bottom; }
   .tp .et-scroll:not(.et-models) tbody th { font:700 18px/1.35 "Titillium Web",sans-serif; }
-  .tp .et-scroll--pair tbody th { width:33%; }
+  .tp .et-scroll--pair tbody th { width:var(--first,33%); }
   .tp .et-scroll--grid tbody td { color:var(--navy); font-weight:600; }
   .tp .tp-night .et-scroll:not(.et-models) :is(th,td) { border-color:#34415f; color:#fff; }
   .tp .tp-night .et-scroll:not(.et-models) thead th { border-color:#5a6a92; color:#aab6d0; }
@@ -610,17 +593,11 @@
   .et.tp section { padding:44px 0; }
   .tp h2, .tp .tp-h2 { font-size:26px; }
   .tp-heat .container { padding-top:18px; padding-bottom:18px; }
-  .tp-heat dl { display:grid; grid-auto-flow:row; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px 0; }
-  .tp-heat dl:has(> :last-child:nth-child(3)) { grid-template-columns:repeat(3,minmax(0,1fr)); }
-  .tp-heat dt { font-size:13px; line-height:1.3; }
-  .tp-heat dd { font-size:19px; }
-  .tp-heat dl div + div { padding-left:12px; }
-  .tp-heat dl:not(:has(> :last-child:nth-child(3))) div:nth-child(odd) { padding-left:0; border:0; }
-  .tp-heat .tp-heat__facts--long:has(> :last-child:nth-child(-n+3)) { display:block; }
-  .tp-heat .tp-heat__facts--long:has(> :last-child:nth-child(-n+3)) div { display:flex; justify-content:space-between; align-items:baseline; gap:12px; padding:7px 0; border:0; border-top:1px solid #34415f; }
-  .tp-heat .tp-heat__facts--long:has(> :last-child:nth-child(-n+3)) div:first-child { border:0; }
-  .tp-heat__facts--long:has(> :last-child:nth-child(-n+3)) dt { font-size:14px; }
-  .tp-heat__facts--long:has(> :last-child:nth-child(-n+3)) dd { text-align:right; }
+  .tp-heat dl { display:block; }
+  .tp-heat dl div, .tp-heat dl div + div { display:flex; justify-content:space-between; align-items:baseline; gap:12px; padding:7px 0; border:0; border-top:1px solid #34415f; }
+  .tp-heat dl div:first-child { border:0; }
+  .tp-heat dt { flex:none; max-width:60%; font-size:14px; line-height:1.3; }
+  .tp-heat dd { font-size:19px; text-align:right; }
   .tp-heat ul { display:grid; grid-template-columns:auto auto; gap:2px 16px; }
   .tp-heat li, .tp-heat li a { font-size:14px; }
 
