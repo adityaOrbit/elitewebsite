@@ -116,3 +116,6 @@ html:has(.cr-pop[open]) { overflow:hidden; }
   .lg-doc { margin:-44px auto 44px; padding:28px 20px; } .hm .lg-doc h2 { margin-top:28px; font-size:22px; }
   .hm .lg-doc thead { display:none; } .hm .lg-doc :is(tbody,tr,td) { display:block; width:100%; } .hm .lg-doc td { padding:12px 16px 0; } .hm .lg-doc td:last-child { padding-bottom:12px; } .lg-doc td::before { content:attr(data-label); display:block; color:var(--navy); font-size:14px; font-weight:700; }
 }
+
+/* Products */
+.pr-hero { --lap:0px; } .hm .pr-hero .hm-hero__text { max-width:860px; } .pr-hero h1 + p { margin-top:16px; } .hm .pr-hero a { color:#fff; font-weight:700; } .hm .pr-hero a:hover { color:#c9dafb; } .pr-hero::after { background:rgba(9,22,60,.62); }

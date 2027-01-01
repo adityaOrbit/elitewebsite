@@ -7,114 +7,85 @@ $page = [
 ];
 
 require_once __DIR__ . '/includes/templates/parts.php';
-
-$category = [
-    'name'          => 'Products',
-    'h1'            => 'Laboratory and Industrial Furnaces and Ovens',
-    'intro'         => '<p>These laboratory and industrial furnaces and ovens are manufactured and supplied by <a href="./">Elite Thermal Systems (Elite Furnaces)</a>, an ISO 9001:2015 certified UK furnace manufacturer. This page lists every product group, from standard furnaces to test instruments, accessories and custom builds.</p>',
-    'image'         => 'assets/images/hero/tube-furnaces.webp',
-    'crumbs'        => [
-        './' => 'Home',
-    ],
-    'facts'         => [],
-    'range_heading' => 'Our Product Range',
-    'cards'         => [
-        [
-            'chamber-heating-solutions',
-            'assets/images/Chamber-Furnaces.webp',
-            'Chamber Furnaces',
-            'Laboratory and industrial chamber furnaces up to 1800&deg;C, with front, top or bottom loading.',
-            [],
-            'See the range',
-        ],
-        [
-            'tube-furnaces',
-            'assets/images/hero/tube-furnaces.webp',
-            'Tube Furnaces',
-            'Horizontal tube furnaces up to 1850&deg;C and vertical up to 1800&deg;C: single zone, multi zone, split and vacuum.',
-            [],
-            'See the range',
-        ],
-        [
-            'industrial-heating-ovens',
-            'assets/images/Ovens.webp',
-            'Ovens',
-            'Laboratory and industrial ovens up to 600&deg;C for drying, curing and heat treatment.',
-            [],
-            'See the range',
-        ],
-        [
-            'tailored-custom-furnace-solutions',
-            'assets/images/Custom-Designed.webp',
-            'Custom Designed Furnaces',
-            'Furnaces and ovens built around your process, load and space.',
-            [],
-            'See the range',
-        ],
-        [
-            'advanced-thermal-analyzers',
-            'assets/images/Thermal-Analysers.webp',
-            'Thermal Analysers',
-            'Thermogravimetric analysers up to 1100&deg;C and ash fusion determinators up to 1700&deg;C.',
-            [],
-            'See the range',
-        ],
-        [
-            'advanced-coal-coke-testing-equipment',
-            'assets/images/advanced-coal-coke-testing-equipments.webp',
-            'Coal, Coke and Mineral Testing Equipment',
-            'Ovens and furnaces for moisture, volatile matter, swelling index, Gray-King and ashing tests.',
-            [],
-            'See the range',
-        ],
-        [
-            'high-quality-ceramics-accessories',
-            'assets/images/Ceramics-Accessories.webp',
-            'Ceramics and Accessories',
-            'Work tubes, crucibles, end seals and spare parts for chamber and tube furnaces.',
-            [],
-            'See the range',
-        ],
-        [
-            'fire-assay-furnaces',
-            'assets/images/products/cupellation-furnace.webp',
-            'Fire Assay Furnaces',
-            'Fusion furnace up to 1400&deg;C and cupellation furnace up to 1200&deg;C for precious metal testing.',
-            [],
-            'See the range',
-        ],
-        [
-            'consumables-and-reference-materials',
-            'https://elitefurnaces.com/assets/images/consumables-and-reference-materials.webp',
-            'Consumables and Reference Materials',
-            'Certified reference materials and supplies for elemental analysis.',
-            [],
-            'See the range',
-        ],
-    ],
-    'range_intro'   => '<p>Choose a product group to see its models, sizes and temperatures.</p>',
-    'sections'      => [
-        [
-            'Which Product Do You Need?',
-            '<p>Start with the job you need to do, then open the page beside it.</p>'
-        . et_table(['What you want to do', 'Go to'], [
-            ['Heat treat, sinter or fire parts in a box-shaped chamber', '<a href="chamber-heating-solutions">Chamber furnaces</a>'],
-            ['Heat small samples in a tube, in gas or under vacuum', '<a href="tube-furnaces">Tube furnaces</a>'],
-            ['Dry, cure or warm at up to 600&deg;C', '<a href="industrial-heating-ovens">Ovens</a>'],
-            ['Burn samples to ash', '<a href="precision-ashing-furnaces">Ashing furnaces</a>'],
-            ['Measure moisture, volatile matter and ash, or ash melting', '<a href="advanced-thermal-analyzers">Thermal analysers</a>'],
-            ['Test coal and coke to a named standard', '<a href="advanced-coal-coke-testing-equipment">Coal and coke testing equipment</a>'],
-            ['Test ore for gold, silver or platinum', '<a href="fire-assay-furnaces">Fire assay furnaces</a>'],
-            ['Replace a work tube, crucible or seal', '<a href="high-quality-ceramics-accessories">Ceramics and accessories</a>'],
-            ['Solve a job that no standard model fits', '<a href="tailored-custom-furnace-solutions">Custom furnaces</a>'],
-        ]),
-        ],
-        [
-            'Do You Need a Furnace or an Oven?',
-            '<p>Choose an oven for drying, curing and other work up to 600&deg;C. Choose a furnace for hotter work, such as sintering, ashing or fire assay. Our chamber furnaces go up to 1800&deg;C and our tube furnaces up to 1850&deg;C.</p>',
-        ],
-    ],
-    'send'          => ['What you will heat', 'Maximum temperature', 'Load or sample size', 'Atmosphere'],
+$img = 'assets/images/';
+// [page, photo, name, text]
+$groups = [
+    ['chamber-heating-solutions', 'cutouts/Chamber-Furnaces.webp', 'Chamber Furnaces',
+     'Laboratory and industrial chamber furnaces up to 1800&deg;C, with front, top or bottom loading.'],
+    ['tube-furnaces', 'cutouts/tube-furnaces.webp', 'Tube Furnaces',
+     'Horizontal tube furnaces up to 1850&deg;C and vertical up to 1800&deg;C: single zone, multi zone, split and vacuum.'],
+    ['industrial-heating-ovens', 'cutouts/Ovens.webp', 'Ovens',
+     'Laboratory and industrial ovens up to 600&deg;C for drying, curing and heat treatment.'],
+    ['tailored-custom-furnace-solutions', 'cutouts/Custom-Designed.webp', 'Custom Designed Furnaces',
+     'Furnaces and ovens built around your process, load and space.'],
+    ['advanced-thermal-analyzers', 'cutouts/Thermal-Analysers.webp', 'Thermal Analysers',
+     'Thermogravimetric analysers up to 1100&deg;C and ash fusion determinators up to 1700&deg;C.'],
+    ['advanced-coal-coke-testing-equipment', 'cutouts/advanced-coal-coke-testing-equipments.webp', 'Coal, Coke and Mineral Testing Equipment',
+     'Ovens and furnaces for moisture, volatile matter, swelling index, Gray-King and ashing tests.'],
+    ['high-quality-ceramics-accessories', 'cutouts/Ceramics-Accessories.webp', 'Ceramics and Accessories',
+     'Work tubes, crucibles, end seals and spare parts for chamber and tube furnaces.'],
+    ['fire-assay-furnaces', 'cutouts/cupellation-furnace.webp', 'Fire Assay Furnaces',
+     'Fusion furnace up to 1400&deg;C and cupellation furnace up to 1200&deg;C for precious metal testing.'],
+    ['consumables-and-reference-materials', 'home/consumables.webp', 'Consumables and Reference Materials',
+     'Certified reference materials and supplies for elemental analysis.'],
 ];
+$items = [];
+foreach ($groups as $i => [$href, , $name]) {
+    $items[] = ['@type' => 'ListItem', 'position' => $i + 1, 'name' => et_plain($name), 'url' => et_address($href)];
+}
+$page['head'] = et_json([
+    '@type' => 'CollectionPage',
+    'name' => et_plain($page['title']),
+    'description' => et_plain($page['description']),
+    'url' => et_address(page_slug()),
+    'image' => $page['image'],
+    'publisher' => ['@type' => 'Organization', 'name' => 'Elite Thermal Systems Ltd', 'url' => et_address('./'), 'telephone' => '+44 (0)1858 469834', 'email' => 'contact@elitefurnaces.com'],
+    'mainEntity' => ['@type' => 'ItemList', 'numberOfItems' => count($items), 'itemListElement' => $items],
+]) . et_trail_json(['./' => 'Home'], 'Products')
+    . '<link rel="stylesheet" href="assets/css/home.css"><link rel="stylesheet" href="assets/css/about-contact.css"><link rel="stylesheet" href="assets/css/inner-pages.css">' . "\n";
+$page['quote_url'] = et_quote_url('Products'); // used by the phone bar in footer.php
+require __DIR__ . '/includes/header.php';
+?>
+<main class="hm">
 
-require __DIR__ . '/includes/templates/category.php';
+  <section class="hm-hero hm-hero--video hm-hero--page hm-hero--short pr-hero">
+    <picture><img class="hm-video" src="<?= $img ?>home/custom-furnaces-centre.webp" alt=""></picture>
+    <div class="hm-wrap">
+      <div class="hm-hero__text">
+        <h1>Laboratory and Industrial Furnaces and Ovens</h1>
+        <p>These laboratory and industrial furnaces and ovens are manufactured and supplied by <a href="./">Elite Thermal Systems (Elite Furnaces)</a>, an ISO 9001:2015 certified UK furnace manufacturer. This page lists every product group, from standard furnaces to test instruments, accessories and custom builds.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="hm-sec hm-sec--grey">
+    <div class="hm-wrap">
+      <div class="hm-head"><h2>Our Product Range</h2></div>
+      <div class="hm-main">
+<?php foreach ($groups as [$href, $src, $name, $text]): ?>
+        <a class="hm-card" href="<?= $href ?>">
+          <span class="hm-card__pic"><img src="<?= $img . $src ?>" alt="<?= $name ?>" loading="lazy"></span>
+          <span class="hm-card__body">
+            <h3 class="hm-card__name"><?= $name ?></h3>
+            <span class="hm-card__text"><?= $text ?></span>
+          </span>
+        </a>
+<?php endforeach; ?>
+      </div>
+    </div>
+  </section>
+
+  <section class="hm-close">
+    <img src="<?= $img ?>home/building.webp" alt="" loading="lazy">
+    <div class="hm-wrap">
+      <h2>Tell us what you need to heat or test, the temperature and the size.</h2>
+      <p>Elite Thermal will recommend a standard model or a custom build.</p>
+      <div class="hm-actions">
+        <a class="hm-btn hm-btn--red" href="contactus">Request a Free Consultation</a>
+        <a class="hm-btn hm-btn--white" href="tel:+441858469834">Call us</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+<?php require __DIR__ . '/includes/footer.php'; ?>
