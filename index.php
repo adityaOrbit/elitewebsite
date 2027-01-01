@@ -60,7 +60,7 @@ $page['head'] = ob_get_clean();
 $img = 'assets/images/';
 $products = [
     ['chamber-heating-solutions', 'cutouts/Chamber-Furnaces.webp', 'Chamber Furnaces'],
-    ['tube-furnaces', 'cutouts/Tube-Furnaces.webp', 'Tube Furnaces'],
+    ['tube-furnaces', 'cutouts/tube-furnaces.webp', 'Tube Furnaces'],
     ['industrial-heating-ovens', 'cutouts/Ovens.webp', 'Ovens'],
     ['tailored-custom-furnace-solutions', 'cutouts/Custom-Designed.webp', 'Custom Designed Furnaces'],
     ['advanced-thermal-analyzers', 'cutouts/Thermal-Analysers.webp', 'Thermal Analysers'],
