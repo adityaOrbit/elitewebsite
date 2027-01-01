@@ -70,17 +70,14 @@ function et_gallery(array $photos): string
 function et_cards(array $cards): void
 { ?>
         <div class="et-cards">
-<?php // Two cards on the last row have a narrow photo at the side. Where it would be cropped, use the cutout.
-$pair = count($cards) % 3 === 2 ? array_slice(array_keys($cards), -2) : [];
-$cut = in_array('fusion-furnace', array_map(static fn($i) => $cards[$i][0], $pair), true) ? 'all' : '(max-width:1299px)';
-foreach ($cards as $i => $card):
+<?php foreach ($cards as $card):
     [$href, $image, $title, $text] = $card;
     $specs = $card[4] ?? [];
     $class = 'et-card' . ($image === '' ? ' et-card--text' : '') . ($text === '' && $specs ? ' et-card--specs' : '');
     $target = str_contains($href, '://') ? ' target="_blank" rel="noopener"' : ''; ?>
           <article class="<?= $class ?>">
 <?php if ($image !== ''): ?>
-            <?= et_picture($image, $href === '' ? et_plain($title) : '', in_array($i, $pair, true) ? $cut : '(max-width:1100px)', ' loading="lazy"') ?>
+            <?= et_picture($image, $href === '' ? et_plain($title) : '', 'all', ' loading="lazy"') ?>
 
 <?php endif; ?>
             <div class="et-card__text">

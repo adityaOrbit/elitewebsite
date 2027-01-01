@@ -718,6 +718,16 @@
         z-index: 99980;
 
         background: #172b68;
+
+        transition: transform .25s ease, visibility .25s;
+    }
+
+
+    .mobile-bottom-bar.is-hidden {
+
+        transform: translateY(100%);
+
+        visibility: hidden;
     }
 
 

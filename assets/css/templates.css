@@ -367,9 +367,6 @@
   .et-panel__contact a:hover { color:var(--red); }
   .tp-rail > section > .container { padding-right:355px; }
 }
-@media (min-width:1101px) and (max-width:1299px) { /* narrow photo column: show the whole photo */
-  .tp .et-cards:has(> :last-child:nth-child(3n+2)) > :nth-last-child(-n+2) source + img { padding:16px 0 16px 16px; object-fit:contain; }
-}
 
 /* Tables: ruled lines in place of boxes */
 @media (min-width:768px) {
@@ -749,4 +746,9 @@
   .et-models:not(.et-models--sheets) thead th { white-space:normal; }
   .et-models:not(.et-models--sheets) tr > :last-child { position:sticky; right:0; z-index:1; box-shadow:-1px 0 0 var(--line); }
   .et-models:not(.et-models--sheets) tbody tr > :last-child { background:#fff; }
+}
+
+/* Range cards on desktop: the whole product shows, trimmed photo inside the same frame */
+@media (min-width:1101px) {
+  .et-card source + img { padding:16px 16px 0; object-fit:contain; }
 }

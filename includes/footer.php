@@ -210,6 +210,20 @@ src="https://salesiq.zohopublic.in/widget?wc=siq90cd41826a61a667deca7a58991cb062
     </a>
 
 </div>
+<script>
+/* Bottom bar: shown once 25% of the page has been scrolled; pages too short to scroll always show it */
+(function () {
+    var bar = document.querySelector('.mobile-bottom-bar'), root = document.documentElement;
+    function update() {
+        var room = root.scrollHeight - window.innerHeight;
+        bar.classList.toggle('is-hidden', room > 100 && window.pageYOffset < room * 0.25);
+    }
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    window.addEventListener('load', update);
+})();
+</script>
 
 <script>
 
