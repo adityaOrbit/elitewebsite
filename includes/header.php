@@ -142,7 +142,7 @@ $page += [
                     <i class="icon-phone"></i><a href="tel:+441858469834"> +44(0)1858 469834</a>
                   </li>
                   <li>
-                    <i class="icon-location"></i><a href="#" target="_blank"> Market Harborough, UK</a>
+                    <i class="icon-location"></i><a href="https://maps.app.goo.gl/Ket2kU7F867GzEmA6" target="_blank"> Market Harborough, UK</a>
                   </li>
                   <li>
                     <i class="icon-clock"></i><a href="contactus"> Mon - Fri: 8:30 am - 5:00 pm</a>
@@ -152,7 +152,7 @@ $page += [
                   <ul class="social-icons list-unstyled  mb-0 mr-30">
                     <li><a href="https://www.facebook.com/elitethermalsystems" target="_blank"><i class="fab fa-facebook-f"></i></a></li>
                     <li><a href="https://www.linkedin.com/company/elitethermalsystems" target="_blank"><i class="fab fa-linkedin"></i></a></li>
-                    <li><a href="https://www.youtube.com/@elitefurnaces" target="_blank"><i class="fab fa-youtube"></i></a></li>
+                    <!-- YouTube hidden: this address is not found. Put the right one in and uncomment. <li><a href="https://www.youtube.com/@elitefurnaces" target="_blank"><i class="fab fa-youtube"></i></a></li> -->
                    
                   </ul><!-- /.social-icons -->
                  

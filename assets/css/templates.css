@@ -742,3 +742,11 @@
   .et--category .et-card:has(dl):has(h3 a) h3 { align-self:center; }
   .et--category .et-card:has(h3 a) .et-card__specs { align-self:center; margin:0; padding:0 0 0 20px; border:0; border-left:1px solid var(--line); }
 }
+
+/* Size tables: the quote button stays in view at the right while a wide table scrolls */
+@media (min-width:768px) {
+  .et-models:not(.et-models--sheets) :is(th,td) { padding-right:10px; padding-left:10px; }
+  .et-models:not(.et-models--sheets) thead th { white-space:normal; }
+  .et-models:not(.et-models--sheets) tr > :last-child { position:sticky; right:0; z-index:1; box-shadow:-1px 0 0 var(--line); }
+  .et-models:not(.et-models--sheets) tbody tr > :last-child { background:#fff; }
+}

@@ -37,6 +37,8 @@ function et_table(array $head, array $rows): string
         foreach ($row as $cell) {
             [$cell, $span] = is_array($cell) ? $cell : [$cell, 1];
             $label = implode(', ', array_map('et_label', array_slice($head, $column, $span)));
+            // On phones a cell is a grid: keep text and links together as one item.
+            $cell = str_contains($cell, '<') ? "<div>$cell</div>" : $cell;
             $html .= '<td role="cell"' . ($span > 1 ? " colspan=\"$span\"" : '') . " data-label=\"$label\">$cell</td>";
             $column += $span;
         }

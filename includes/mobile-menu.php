@@ -253,9 +253,9 @@
             <i class="fab fa-linkedin-in"></i>
         </a>
 
-        <a href="https://www.youtube.com/@elitefurnaces" aria-label="YouTube" target="_blank">
+        <!-- YouTube hidden: this address is not found. Put the right one in and uncomment. <a href="https://www.youtube.com/@elitefurnaces" aria-label="YouTube" target="_blank">
             <i class="fab fa-youtube"></i>
-        </a>
+        </a> -->
 
         <a href="mailto:contact@elitefurnaces.com"
            aria-label="Email">

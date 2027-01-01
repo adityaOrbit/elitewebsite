@@ -45,8 +45,7 @@ ob_start(); ?>
     ],
     "sameAs": [
         "https://www.facebook.com/elitethermalsystems",
-        "https://www.linkedin.com/company/elitethermalsystems",
-        "https://www.youtube.com/@elitefurnaces"
+        "https://www.linkedin.com/company/elitethermalsystems"
     ],
     "areaServed": {
         "@type": "Country",
@@ -279,7 +278,7 @@ require __DIR__ . '/includes/header.php';
                   <h2 class="slide-title">Laboratory & Industrial <br />Chamber Furnaces up to 1800&deg;C</h2>
                   <p class="slide-desc">Elite Thermal offers a wide range of Standard and Custom - Designed Chamber Furnaces.</p>
                   <div class="d-flex flex-wrap align-items-center">
-                    <a href="https://elitefurnaces.com/chamber-furnaces" class="btn btn-secondary mr-30">  <!-- btn-white btn-white-style2 -->
+                    <a href="chamber-heating-solutions" class="btn btn-secondary mr-30">  <!-- btn-white btn-white-style2 -->
                       <span>Learn more</span>
                       <i class="icon-arrow-right"></i>
                     </a>
@@ -382,7 +381,7 @@ require __DIR__ . '/includes/header.php';
                   <h2 class="slide-title">Thermogravimetric Analysers</h2>
                   <p class="slide-desc">Elite's Thermogravimetric Analysers (TGA) are high - performance proximate Analysers.</p>
                   <div class="d-flex flex-wrap align-items-center">
-                    <a href="https://elitefurnaces.com/thermo-gravimetric-analyser" class="btn btn-secondary mr-30">  <!-- btn-white btn-white-style2 -->
+                    <a href="advanced-thermo-gravimetric-analyzers" class="btn btn-secondary mr-30">  <!-- btn-white btn-white-style2 -->
                       <span>Learn more</span>
                       <i class="icon-arrow-right"></i>
                     </a>
@@ -540,11 +539,11 @@ require __DIR__ . '/includes/header.php';
           <div class="col-sm-6 col-md-4 col-lg-4">
             <div class="member">
               <div class="member-img">
-                <a href="https://elitefurnaces.com/chamber-furnaces"><img src="assets/images/Chamber-Furnaces.webp" alt="Chamber Furnaces" /></a>
+                <a href="chamber-heating-solutions"><img src="assets/images/Chamber-Furnaces.webp" alt="Chamber Furnaces" /></a>
               </div> 
               <div class="member-info"> <!--  d-flex align-items-center justify-content-between -->
                 <div>
-                  <h5 class="member-name text-center"><a href="https://elitefurnaces.com/chamber-furnaces">Chamber Furnaces</a></h5>
+                  <h5 class="member-name text-center"><a href="chamber-heating-solutions">Chamber Furnaces</a></h5>
                 <!--  <!-- <p class="member-desc">Your focus is on providing patients the best possible care and we’re here to help. </p> 
     <div class="mt-20" align="center"><a href="" class="btn-secondary btn-md mr-30" style="padding:5px; display:block; text-align:center;">View</a></div> -->
                 </div>
@@ -588,7 +587,7 @@ require __DIR__ . '/includes/header.php';
                    <!-- <p class="member-desc">Your focus is on providing patients the best possible care and we’re here to help. </p> -->
                 </div>
                 <!--  <ul class="social-icons list-unstyled mb-0">
-                  <li><a href="https://elitefurnaces.com/industrial-heating-ovens"><i class="fa fa-arrow-right"></i></a></li>
+                  <li><a href="industrial-heating-ovens"><i class="fa fa-arrow-right"></i></a></li>
                    
                 </ul> -->
               </div> 
@@ -609,7 +608,7 @@ require __DIR__ . '/includes/header.php';
                    <!-- <p class="member-desc">Your focus is on providing patients the best possible care and we’re here to help. </p> -->
                 </div>
                  <!-- <ul class="social-icons list-unstyled mb-0">
-                  <li><a href="https://elitefurnaces.com/tailored-custom-furnace-solutions"><i class="fa fa-arrow-right"></i></a></li>
+                  <li><a href="tailored-custom-furnace-solutions"><i class="fa fa-arrow-right"></i></a></li>
                    
                 </ul> -->
               </div> 
@@ -627,7 +626,7 @@ require __DIR__ . '/includes/header.php';
                   <!-- <p class="member-desc">Your focus is on providing patients the best possible care and we’re here to help. </p> -->
                 </div>
               <!--   <ul class="social-icons list-unstyled mb-0">
-                  <li><a href="https://elitefurnaces.com/advanced-thermal-analyzers"><i class="fa fa-arrow-right"></i></a></li>
+                  <li><a href="advanced-thermal-analyzers"><i class="fa fa-arrow-right"></i></a></li>
                    
                 </ul> -->
               </div> 
@@ -645,7 +644,7 @@ require __DIR__ . '/includes/header.php';
                
                 </div>
               <!--   <ul class="social-icons list-unstyled mb-0">
-                  <li><a href="https://elitefurnaces.com/advanced-coal-coke-testing-equipment"><i class="fa fa-arrow-right"></i></a></li>
+                  <li><a href="advanced-coal-coke-testing-equipment"><i class="fa fa-arrow-right"></i></a></li>
                    
                 </ul> -->
               </div> 
@@ -655,15 +654,15 @@ require __DIR__ . '/includes/header.php';
           <div class="col-sm-6 col-md-3 col-lg-3">
             <div class="member">
               <div class="member-img">
-               <a href="https://elitefurnaces.com/ceramics-and-accessories"> <img src="assets/images/Ceramics-Accessories.webp" alt="Ceramics & Accessories" />  </a>
+               <a href="high-quality-ceramics-accessories"> <img src="assets/images/Ceramics-Accessories.webp" alt="Ceramics & Accessories" />  </a>
               </div>
               <div class="member-info">
                 <div><br />
-                  <h5 class="member-name text-center"><a href="https://elitefurnaces.com/ceramics-and-accessories">Ceramics & Accessories</a><br /><br /></h5>
+                  <h5 class="member-name text-center"><a href="high-quality-ceramics-accessories">Ceramics & Accessories</a><br /><br /></h5>
                   
                 </div>
                 <!-- <ul class="social-icons list-unstyled mb-0">
-                  <li><a href="https://elitefurnaces.com/ceramics-and-accessories"><i class="fa fa-arrow-right"></i></a></li>
+                  <li><a href="high-quality-ceramics-accessories"><i class="fa fa-arrow-right"></i></a></li>
                    
                 </ul> -->
               </div> 
@@ -971,7 +970,7 @@ require __DIR__ . '/includes/header.php';
               <div class="post-body">
                 <div class="post-meta d-flex align-items-center">
                   <div class="post-meta-cat">
-                    <a href="https://elitefurnaces.com/news-and-events">Global Science & Research Infrastructure Exchange 2026</a>
+                    <a href="events">Global Science & Research Infrastructure Exchange 2026</a>
                      
                   </div> 
                   
@@ -1002,7 +1001,7 @@ require __DIR__ . '/includes/header.php';
         <div class="post-body">
             <div class="post-meta d-flex align-items-center">
                 <div class="post-meta-cat">
-                    <a href="https://elitefurnaces.com/news-and-events">IATE 2027</a>
+                    <a href="events">IATE 2027</a>
                 </div>
             </div>
 
@@ -1030,7 +1029,7 @@ require __DIR__ . '/includes/header.php';
         <div class="post-body">
             <div class="post-meta d-flex align-items-center">
                 <div class="post-meta-cat">
-                    <a href="https://elitefurnaces.com/news-and-events">The Advanced Materials Show 2027</a>
+                    <a href="events">The Advanced Materials Show 2027</a>
                 </div>
             </div>
 
@@ -1180,7 +1179,7 @@ require __DIR__ . '/includes/header.php';
                     </div>
 
                     <div class="service-care-actions">
-                        <a href="https://elitefurnaces.com/contact-us" class="service-care-book">
+                        <a href="contactus" class="service-care-book">
                             <i class="fa fa-file"></i>
                             Book Service / Lodge Complaint
                         </a>

@@ -697,6 +697,15 @@ return true;
 						</script>
 						<!-- Do not remove this --- Analytics Tracking code ends. -->
 					</form>
+			<script>
+			// Quote links open this page as contactus?product=TSH12: put that in the "Product" box.
+			// In this Zoho form the box labelled Product has the id "Designation".
+			(function () {
+				var product = new URLSearchParams(location.search).get('product');
+				var box = document.getElementById('Designation');
+				if (product && box) box.defaultValue = product.trim().slice(0, box.maxLength);
+			})();
+			</script>
 					<!-- Do not remove this code. -->
 					<iframe name = 'captchaFrame' style = 'display:none;'>
 					</iframe>

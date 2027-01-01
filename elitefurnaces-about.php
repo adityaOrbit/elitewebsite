@@ -454,7 +454,7 @@ From initial consultation and thermal modeling to post-installation maintenance,
                 </div><!-- /.fancybox-item -->
               </div><!-- /.fancybox-layout2 -->
               <div class="mx-80 mt-20">
-                <a href="https://elitefurnaces.com/products" class="btn btn-white btn-xl">
+                <a href="furnace-products" class="btn btn-white btn-xl">
                   <span>To Know More About Our Products!</span> <i class="icon-arrow-right"></i>
                 </a>
               </div>

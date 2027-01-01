@@ -226,3 +226,15 @@ section.fancybox-layout1 { padding-top: 60px; margin-bottom: 0 !important; }
 @media (min-width: 992px) and (max-width: 1199px) {
   .services-carousel .slick-arrow.slick-prev, .services-carousel .slick-arrow.slick-next { left: -10px; }
 }
+/* The Call / Quote bar is fixed at the bottom (55px): leave room for the copyright line */
+@media (max-width: 991px) {
+  .footer .footer-secondary { padding-bottom: 75px; }
+  .footer .footer-secondary:after { bottom: 55px; }
+}
+@media (max-width: 767px) {
+  /* Book Service Visit form (Zoho): tall enough to show the Submit button */
+  .contact-panel iframe { height: 810px; }
+  /* Home banner: the heading keeps to the left half, clear of the product photo */
+  .slider-layout2 .slide-title { max-width: calc(50vw - 30px); margin-bottom: 14px; font-size: 18px; }
+  .slider-layout2 .slick-dots { bottom: 10px; }
+}
