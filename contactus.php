@@ -66,510 +66,67 @@ ob_start(); ?>
         ]
     }
 }</script>
-<style>
-.accordion-item.opened .accordion-header:not(.collapsed) .accordion-title:after {
-    content: "-";
-    background-color: #2e3192;
-	display:none;
-}.map-container .accordion-title:after {
-    left: auto;
-    right: 0;
-	display:none;
-}
-
-iframe {
-    
-    border:none;
-}
-.zcwf_title { 
-   color: #252775!important; 
-}
-</style>
-<!-- <script>function wfa_pstMesgFrmFom (evt){if(evt.origin === 'https://crm.zoho.in'|| evt.origin === 'https://crm.zohopublic.in'){var loc_obj=JSON.stringify({ origin:window.location.origin, pathname:window.location.pathname, search:window.location.search, hash:window.location.hash}); evt.source.postMessage(('prnt_wnd_pg_lc_rc_frm_prwindow_'+loc_obj), evt.origin);}}window.addEventListener('message', wfa_pstMesgFrmFom, false);</script> -->
+<link rel="stylesheet" href="assets/css/home.css"><link rel="stylesheet" href="assets/css/about-contact.css">
 <?php
 $page['head'] = ob_get_clean();
+$img = 'assets/images/';
 require __DIR__ . '/includes/header.php';
 ?>
- 
+<main class="hm">
 
+  <section class="hm-hero hm-hero--video hm-hero--page hm-hero--short">
+    <img class="hm-video" src="<?= $img ?>home/custom-furnaces-centre.webp" width="1920" height="1080" alt="">
+    <div class="hm-wrap"><div class="hm-hero__text"><h1>Contact Us</h1></div></div>
+  </section>
 
- <!-- ========================
-       page title 
-    =========================== -->
-      <section class="page-title-layout4 py-0" style="background-image:url(assets/images/about-us-banner.jpg);background-repeat: no-repeat !important; background-size: cover;">
-      <div class="breadcrumb-area">
-        <div class="container">
-        <div class="row">
-        <div class="col-xl-12">
-          <div class="inner-content pt-120 pb-120 clearfix">
-            <div class="title">
-              <h1 style="color:#fff;">Contact Us</h1>
-           <!-- <p class="mobilehide">Elite Thermal has Set The Standard For High Quality Products Since 1998 for<br /> Standard and Custom-designed Electric Furnaces, Ovens & Thermal Analysers.</p>  -->
-            </div>
-             
+  <section class="ct-main">
+    <div class="hm-wrap">
+      <div class="ct-card">
+        <div class="ct-info">
+          <div>
+            <h2>If you have any questions or need help, feel free to contact with our team.</h2>
+            <p>Our team is here to answer all your questions. For any product or service enquiry please leave your details below and we will get back to you as soon as possible.</p>
+          </div>
+          <ul>
+            <li><i class="fas fa-phone" aria-hidden="true"></i><a href="tel:+441858469834">+44 (0) 1858469834</a></li>
+            <li><i class="fab fa-whatsapp" aria-hidden="true"></i><a href="https://wa.me/447955405347" target="_blank" rel="noopener">+44 (0)7955 405347</a></li>
+            <li><i class="fas fa-envelope" aria-hidden="true"></i><a href="mailto:contact@elitefurnaces.com">contact@elitefurnaces.com</a></li>
+          </ul>
+          <div class="ct-office">
+            <h3>UK Office</h3>
+            <p>Units F1, F2 and F3 , Welland Business Park, Valley Way, Market Harborough. Leicestershire. LE16 7PS</p>
+            <p>Hours: Mon-Fri: 8:30 am – 5:00 pm</p>
+            <a class="hm-btn hm-btn--white" href="https://maps.app.goo.gl/Ket2kU7F867GzEmA6" target="_blank" rel="noopener">Get Directions</a>
           </div>
         </div>
-      </div>
-      </div>
-      </div>
-      </section>
-
-
-
-
-
-
-<section class="contact-layout1" >
-      <div class="container">
-        <!-- <div class="row">
-          <div class="col-sm-12 col-md-12 col-lg-7">
-            <div class="heading-layout2 mb-50">
-              <h2 class="heading-subtitle">Contact Us</h2> 
-            </div>
-          </div> 
-        </div> -->
-        <div class="row">
-          <div class="col-sm-12 col-md-12 col-lg-6">
-            <div class="text-block">
-                <h3>UK Office</h3>
-               <ul class="contact-list list-unstyled mb-0">
-                   <li><strong><i class="contact-icon icon-phone"></i></strong> 
-  &nbsp;
-  <a href="tel:+441858469834" style="color:#31353b;">+44 (0) 1858469834</a>
-</li>
-
-<li><img src="assets/images/whatsapp2.png" width="20" height="20" />
-    &nbsp;  <a href="https://wa.me/447955405347" target="_blank"  style="color:#31353b;">+44 (0)7955 405347
-  </a>
-</li>
-
-<li><strong><i class="contact-icon icon-email"></i></strong> 
-  &nbsp;
-  <a href="mailto:contact@elitefurnaces.com" style="color:#31353b;">contact@elitefurnaces.com</a>
-</li>
-
-                   
-                    <li><strong><i class="contact-icon icon-location"></i> </strong> &nbsp;Units F1, F2 and F3 , Welland Business Park, Valley Way, Market Harborough. Leicestershire. LE16 7PS</li>
-                    <li>Hours: Mon-Fri: 8:30 am – 5:00 pm</li>
-                  </ul>
-            </div>
-<iframe
-data-cookieconsent="marketing"
-data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2430.3240352004705!2d-0.9233203234686366!3d52.47326847204896!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4877710f11751c1f%3A0xe38244223a2bf188!2sElite%20Thermal%20Systems%20Ltd!5e0!3m2!1sen!2sus!4v1705992486365!5m2!1sen!2sus" width="100%" height="450"  loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-          </div> 
-          
-          
-  <div class="col-sm-12 col-md-12 col-lg-6">
-    <h2 class="heading-subtitle">
-        If you have any questions or need help, feel free to contact with our team.
-    </h2>
-
-    <p class="text-block-desc text-center">
-        Our team is here to answer all your questions. For any product or service enquiry please leave your details below and we will get back to you as soon as possible.
-    </p>
- 
-     
-<div id = 'crmWebToEntityForm' class = 'zcwf_lblLeft crmWebToEntityForm' style = 'background-color: white;color: black;max-width: 600px;'>
-	<meta name = 'viewport' content = 'width=device-width, initial-scale=1.0'>
-		<META HTTP-EQUIV = 'content-type' CONTENT = 'text/html;charset=UTF-8'>
-			<form id = 'webform533235000001855020' action = 'https://crm.zoho.in/crm/WebToLeadForm' name = WebToLeads533235000001855020 method = 'POST' onSubmit = 'javascript:document.charset="UTF-8"; return checkMandatory533235000001855020()' accept-charset = 'UTF-8'>
-				<input type = 'text' style = 'display:none;' name = 'xnQsjsdp' value = 'ede88db2e9f86171decb02287472d1ee284ee04426452692f96a01d72caa7e91'>
-				</input>
-				<input type = 'hidden' name = 'zc_gad' id = 'zc_gad' value = ''>
-				</input>
-				<input type = 'text' style = 'display:none;' name = 'xmIwtLD' value = '0f842e7a0d51112a3c5f5205b036bc06a7e22d88a1527d99e6ce942bcf3c0e751cbbe412c622c6afec31b28bbc67be1c'>
-				</input>
-				<input type = 'text' style = 'display:none;' name = 'actionType' value = 'TGVhZHM='>
-				</input>
-				<input type = 'text' style = 'display:none;' name = 'returnURL' value = 'https://elitefurnaces.com/thankyou'>
-				</input>
-				<!-- Do not remove this code. -->
-				<style>
-					html,body{
-						margin: 0px;
-					}
-					.formsubmit.zcwf_button{
-						color: white !important;
-						background: transparent linear-gradient(0deg, #0279FF 0%, #00A3F3 100%);
-					}
-					#crmWebToEntityForm.zcwf_lblLeft{
-						width: 100%;
-						padding: 25px;
-						margin: 0 auto;
-						box-sizing: border-box;
-					}
-					#crmWebToEntityForm.zcwf_lblLeft *{
-						box-sizing: border-box;
-					}
-					#crmWebToEntityForm{
-						text-align: left;
-					}
-					#crmWebToEntityForm *{
-						direction: ltr;
-					}
-					.zcwf_lblLeft .zcwf_title{
-						word-wrap: break-word;
-						padding: 0px 6px 10px;
-						font-weight: bold }
-					.zcwf_lblLeft.cpT_primaryBtn:hover{
-						background: linear-gradient(#02acff 0,#006be4 100%)no-repeat padding-box !important;
-						box-shadow: 0 -2px 0 0  #0159b9 inset !important;
-						border: 0 !important;
-						color:  #fff !important;
-						outline: 0 !important;
-					}
-					.zcwf_lblLeft .zcwf_col_fld input[ type  = text], input[ type  = password], .zcwf_lblLeft .zcwf_col_fld textarea{
-						width: 60%;
-						border: 1px solid  #c0c6cc !important;
-						resize: vertical;
-						border-radius: 2px;
-						float: left;
-					}
-					.zcwf_lblLeft .zcwf_col_lab{
-						width: 30%;
-						word-break: break-word;
-						padding: 0px 6px 0px;
-						margin-right: 10px;
-						margin-top: 5px;
-						float: left;
-						min-height: 1px;
-					}
-					.zcwf_lblLeft .zcwf_col_fld{
-						float: left;
-						width: 68%;
-						padding: 0px 6px 0px;
-						position: relative;
-						margin-top: 5px;
-					}
-					.zcwf_lblLeft .zcwf_privacy{
-						padding: 6px;
-					}
-					.zcwf_lblLeft .wfrm_fld_dpNn{
-						display: none;
-					}
-					.dIB{
-						display: inline-block;
-					}
-					.zcwf_lblLeft .zcwf_col_fld_slt{
-						width: 60%;
-						border: 1px solid  #ccc;
-						background:  #fff;
-						border-radius: 4px;
-						font-size: 12px;
-						float: left;
-						resize: vertical;
-						padding: 2px 5px;
-					}
-					.zcwf_lblLeft .zcwf_row:after, .zcwf_lblLeft .zcwf_col_fld:after{
-						content: '';
-						display: table;
-						clear: both;
-					}
-					.zcwf_lblLeft .zcwf_col_help{
-						float: left;
-						margin-left: 7px;
-						font-size: 12px;
-						max-width: 35%;
-						word-break: break-word;
-					}
-					.zcwf_lblLeft .zcwf_help_icon{
-						cursor: pointer;
-						width: 16px;
-						height: 16px;
-						display: inline-block;
-						background:  #fff;
-						border: 1px solid  #c0c6cc;
-						color:  #c1c1c1;
-						text-align: center;
-						font-size: 11px;
-						line-height: 16px;
-						font-weight: bold;
-						border-radius: 50%;
-					}
-					.zcwf_lblLeft .zcwf_row{
-						margin: 15px 0px;
-					}
-					.zcwf_lblLeft .formsubmit{
-						margin-right: 5px;
-						cursor: pointer;
-						color:  #313949;
-						font-size: 12px;
-					}
-					.zcwf_lblLeft .zcwf_privacy_txt{
-						width: 90%;
-						color: rgb(0, 0, 0);
-						font-size: 12px;
-						font-family: Arial;
-						display: inline-block;
-						vertical-align: top;
-						color:  #313949;
-						padding-top: 2px;
-						margin-left: 6px;
-					}
-					.zcwf_lblLeft .zcwf_button{
-						font-size: 12px;
-						color:  #313949;
-						border: 1px solid  #c0c6cc;
-						padding: 3px 9px;
-						border-radius: 4px;
-						cursor: pointer;
-						max-width: 120px;
-						overflow: hidden;
-						text-overflow: ellipsis;
-						white-space: nowrap;
-					}
-					.zcwf_lblLeft .zcwf_tooltip_over{
-						position: relative;
-					}
-					.zcwf_lblLeft .zcwf_tooltip_ctn{
-						position: absolute;
-						background:  #dedede;
-						padding: 3px 6px;
-						top: 3px;
-						border-radius: 4px;
-						word-break: break-word;
-						min-width: 100px;
-						max-width: 150px;
-						color:  #313949;
-						z-index: 100;
-					}
-					.zcwf_lblLeft .zcwf_ckbox{
-						float: left;
-					}
-					.zcwf_lblLeft .zcwf_file{
-						width: 55%;
-						box-sizing: border-box;
-						float: left;
-					}
-					.cBoth:after{
-						content: '';
-						display: block;
-						clear: both;
-					}
-					@media all and  (max-width: 600px){
-						.zcwf_lblLeft .zcwf_col_lab, .zcwf_lblLeft .zcwf_col_fld{
-							width: auto;
-							float: none !important;
-						}
-						.zcwf_lblLeft .zcwf_col_help{
-							width: 40%;
-						}
-					}
-				</style>
-				<div class = 'zcwf_title' style = 'max-width: 600px;color: black; font-family:Arial;'>Contact Us</div>
-				<div class = 'zcwf_row'>
-					<div class = 'zcwf_col_lab' style = 'font-size:12px; font-family: Arial;'>
-						<label for = 'First_Name'>First Name
-							<span style = 'color:red;'>*</span>
-						</label>
-					</div>
-					<div class = 'zcwf_col_fld'>
-						<input type = 'text' id = 'First_Name' aria-required = 'true' aria-label = 'First Name' name = 'First Name' aria-valuemax = '40' maxlength = '40'>
-						</input>
-						<div class = 'zcwf_col_help'>
-						</div>
-					</div>
-				</div>
-				<div class = 'zcwf_row'>
-					<div class = 'zcwf_col_lab' style = 'font-size:12px; font-family: Arial;'>
-						<label for = 'Last_Name'>Last Name
-							<span style = 'color:red;'>*</span>
-						</label>
-					</div>
-					<div class = 'zcwf_col_fld'>
-						<input type = 'text' id = 'Last_Name' aria-required = 'true' aria-label = 'Last Name' name = 'Last Name' aria-valuemax = '80' maxlength = '80'>
-						</input>
-						<div class = 'zcwf_col_help'>
-						</div>
-					</div>
-				</div>
-				<div class = 'zcwf_row'>
-					<div class = 'zcwf_col_lab' style = 'font-size:12px; font-family: Arial;'>
-						<label for = 'Company'>Company
-							<span style = 'color:red;'>*</span>
-						</label>
-					</div>
-					<div class = 'zcwf_col_fld'>
-						<input type = 'text' id = 'Company' aria-required = 'true' aria-label = 'Company' name = 'Company' aria-valuemax = '200' maxlength = '200'>
-						</input>
-						<div class = 'zcwf_col_help'>
-						</div>
-					</div>
-				</div>
-				<div class = 'zcwf_row'>
-					<div class = 'zcwf_col_lab' style = 'font-size:12px; font-family: Arial;'>
-						<label for = 'Website'>Designation
-							<span style = 'color:red;'>*</span>
-						</label>
-					</div>
-					<div class = 'zcwf_col_fld'>
-						<input type = 'text' id = 'Website' aria-required = 'true' aria-label = 'Website' name = 'Website' aria-valuemax = '255' maxlength = '255'>
-						</input>
-						<div class = 'zcwf_col_help'>
-						</div>
-					</div>
-				</div>
-				<div class = 'zcwf_row'>
-					<div class = 'zcwf_col_lab' style = 'font-size:12px; font-family: Arial;'>
-						<label for = 'Email'>Email
-							<span style = 'color:red;'>*</span>
-						</label>
-					</div>
-					<div class = 'zcwf_col_fld'>
-						<input type = 'text' ftype = 'email' autocomplete = 'false' id = 'Email' aria-required = 'true' aria-label = 'Email' name = 'Email' aria-valuemax = '100' crmlabel = '' maxlength = '100'>
-						</input>
-						<div class = 'zcwf_col_help'>
-						</div>
-					</div>
-				</div>
-				<div class = 'zcwf_row'>
-					<div class = 'zcwf_col_lab' style = 'font-size:12px; font-family: Arial;'>
-						<label for = 'Mobile'>Phone Number
-							<span style = 'color:red;'>*</span>
-						</label>
-					</div>
-					<div class = 'zcwf_col_fld'>
-						<input type = 'text' id = 'Mobile' aria-required = 'true' aria-label = 'Mobile' name = 'Mobile' aria-valuemax = '30' maxlength = '30'>
-						</input>
-						<div class = 'zcwf_col_help'>
-						</div>
-					</div>
-				</div>
-				<div class = 'zcwf_row'>
-					<div class = 'zcwf_col_lab' style = 'font-size:12px; font-family: Arial;'>
-						<label for = 'Designation'>Product
-							<span style = 'color:red;'>*</span>
-						</label>
-					</div>
-					<div class = 'zcwf_col_fld'>
-						<input type = 'text' id = 'Designation' aria-required = 'true' aria-label = 'Designation' name = 'Designation' aria-valuemax = '100' maxlength = '100'>
-						</input>
-						<div class = 'zcwf_col_help'>
-						</div>
-					</div>
-				</div>
-				<div class = 'zcwf_row wfrm_fld_dpNn'>
-					<div class = 'zcwf_col_lab' style = 'font-size:12px; font-family: Arial;'>
-						<label for = 'Lead_Source'>Lead Source</label>
-					</div>
-					<div class = 'zcwf_col_fld'>
-						<select class = 'zcwf_col_fld_slt' role = 'combobox' aria-expanded = 'false' aria-haspopup = 'listbox' id = 'Lead_Source' onChange = 'addAriaSelected533235000001855020()' aria-required = 'false' aria-label = 'Lead Source' name = 'Lead Source'>
-							<option value = '-None-'>-None-</option>
-							<option value = 'Advertisement'>Advertisement</option>
-							<option value = 'Analytica 2024'>Analytica 2024</option>
-							<option value = 'Analytica Lab Africa 8th to 10th July, 2025'>Analytica Lab Africa 8th to 10th July, 2025</option>
-							<option value = 'ArabLab 2023'>ArabLab 2023</option>
-							<option value = 'Chat'>Chat</option>
-							<option value = 'Cold Call'>Cold Call</option>
-							<option selected value = 'Contact Us'>Contact Us</option>
-							<option value = 'Dealer / Distributor'>Dealer / Distributor</option>
-							<option value = 'Email'>Email</option>
-							<option value = 'Employee Referral'>Employee Referral</option>
-							<option value = 'External Referral'>External Referral</option>
-							<option value = 'Facebook'>Facebook</option>
-							<option value = 'Internal Seminar'>Internal Seminar</option>
-							<option value = 'Online Store'>Online Store</option>
-							<option value = 'Partner'>Partner</option>
-							<option value = 'Public Relations'>Public Relations</option>
-							<option value = 'Service Visit'>Service Visit</option>
-							<option value = 'Trade Show'>Trade Show</option>
-							<option value = 'Twitter'>Twitter</option>
-							<option value = 'Web Download'>Web Download</option>
-							<option value = 'Web Research'>Web Research</option>
-						</select>
-						<div class = 'zcwf_col_help'>
-						</div>
-					</div>
-				</div>
-				<div class = 'zcwf_row'>
-					<div class = 'zcwf_col_lab' style = 'font-size:12px; font-family: Arial;'>
-						<label for = 'Street'>Street
-							<span style = 'color:red;'>*</span>
-						</label>
-					</div>
-					<div class = 'zcwf_col_fld'>
-						<input type = 'text' id = 'Street' aria-required = 'true' aria-label = 'Street' name = 'Street' aria-valuemax = '250' maxlength = '250'>
-						</input>
-						<div class = 'zcwf_col_help'>
-						</div>
-					</div>
-				</div>
-				<div class = 'zcwf_row'>
-					<div class = 'zcwf_col_lab' style = 'font-size:12px; font-family: Arial;'>
-						<label for = 'City'>City
-							<span style = 'color:red;'>*</span>
-						</label>
-					</div>
-					<div class = 'zcwf_col_fld'>
-						<input type = 'text' id = 'City' aria-required = 'true' aria-label = 'City' name = 'City' aria-valuemax = '100' maxlength = '100'>
-						</input>
-						<div class = 'zcwf_col_help'>
-						</div>
-					</div>
-				</div>
-				<div class = 'zcwf_row wfrm_fld_dpNn'>
-					<div class = 'zcwf_col_lab' style = 'font-size:12px; font-family: Arial;'>
-						<label for = 'LEADCF11'>ProductName</label>
-					</div>
-					<div class = 'zcwf_col_fld'>
-						<input type = 'text' id = 'LEADCF11' aria-required = 'false' aria-label = 'LEADCF11' name = 'LEADCF11' aria-valuemax = '255' maxlength = '255' value = 'NA'>
-						</input>
-						<div class = 'zcwf_col_help'>
-						</div>
-					</div>
-				</div>
-				<div class = 'zcwf_row'>
-					<div class = 'zcwf_col_lab' style = 'font-size:12px; font-family: Arial;'>
-						<label for = 'Description'>Description
-							<span style = 'color:red;'>*</span>
-						</label>
-					</div>
-					<div class = 'zcwf_col_fld'>
-						<textarea style = 'font-family: Arial, sans-serif;' aria-multiline = 'true' id = 'Description' aria-required = 'true' aria-label = 'Description' name = 'Description'></textarea>
-						<div class = 'zcwf_col_help'>
-						</div>
-					</div>
-				</div>
-				<div class = 'zcwf_row wfrm_fld_dpNn'>
-					<div class = 'zcwf_col_lab' style = 'font-size:12px; font-family: Arial;'>
-						<label for = 'Fax'>Filed</label>
-					</div>
-					<div class = 'zcwf_col_fld'>
-						<input type = 'text' id = 'Fax' aria-required = 'false' aria-label = 'Fax' name = 'Fax' aria-valuemax = '30' maxlength = '30' value = 'test'>
-						</input>
-						<div class = 'zcwf_col_help'>
-						</div>
-					</div>
-				</div>
-				<div class = 'zcwf_row'>
-					<div class = 'zcwf_col_lab' id = 'reCaptchaField' style = 'font-size:12px; font-family: Arial;'>Enter the Captcha</div>
-					<div class = 'zcwf_col_fld'>
-						<input type = 'text' id = 'captchaField533235000001855020' aria-labelledby = 'reCaptchaField' aria-valuemax = '10' maxlength = '10' name = 'enterdigest'/>
-						<div id = 'captchaErr533235000001855020' aria-live = 'polite' style = 'font-size:14px;color:red;padding-left:1px;visibility:hidden;position:absolute;padding-top:25px;'>
-						</div>
-					</div>
-				</div>
-				<!-- Do not remove this code. -->
-				<div class = 'zcwf_row'>
-					<div class = 'zcwf_col_lab'>
-					</div>
-					<div class = 'zcwf_col_fld'>
-						<img id = 'imgid533235000001855020' src = 'https://crm.zoho.in/crm/CaptchaServlet?formId=0f842e7a0d51112a3c5f5205b036bc06a7e22d88a1527d99e6ce942bcf3c0e751cbbe412c622c6afec31b28bbc67be1c&grpid=ede88db2e9f86171decb02287472d1ee284ee04426452692f96a01d72caa7e91'>
-							<a href = 'javascript:;' onclick = 'reloadImg533235000001855020();'>Reload</a>
-						</div>
-						<div class = ''>
-						</div>
-					</div>
-					<input type = 'text' type = 'hidden' style = 'display: none;' name = 'aG9uZXlwb3Q' value = ''/>
-					<div class = 'zcwf_row'>
-						<div class = 'zcwf_col_lab'>
-						</div>
-						<div class = 'zcwf_col_fld'>
-							<input type = 'submit' id = 'formsubmit' role = 'button' class = 'formsubmit zcwf_button' value = 'Submit' aria-label = 'Submit' title = 'Submit'>
-								<input type = 'reset' class = 'zcwf_button' role = 'button' name = 'reset' value = 'Reset' aria-label = 'Reset' title = 'Reset'>
-								</div>
-							</div>
-							<script>
+        <form id="webform533235000001855020" class="ct-form" action="https://crm.zoho.in/crm/WebToLeadForm" name="WebToLeads533235000001855020" method="POST" onsubmit="document.charset='UTF-8'; return checkMandatory533235000001855020()" accept-charset="UTF-8">
+          <!-- Zoho form. Do not change field names, ids or hidden values. In Zoho, "Designation" is stored as Website and "Product" as Designation. -->
+          <input type="hidden" name="xnQsjsdp" value="ede88db2e9f86171decb02287472d1ee284ee04426452692f96a01d72caa7e91">
+          <input type="hidden" name="zc_gad" id="zc_gad" value="">
+          <input type="hidden" name="xmIwtLD" value="0f842e7a0d51112a3c5f5205b036bc06a7e22d88a1527d99e6ce942bcf3c0e751cbbe412c622c6afec31b28bbc67be1c">
+          <input type="hidden" name="actionType" value="TGVhZHM=">
+          <input type="hidden" name="returnURL" value="https://elitefurnaces.com/thankyou">
+          <input type="text" name="aG9uZXlwb3Q" value="" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div hidden>
+            <select id="Lead_Source" name="Lead Source" aria-label="Lead Source"><option value="-None-">-None-</option><option value="Advertisement">Advertisement</option><option value="Analytica 2024">Analytica 2024</option><option value="Analytica Lab Africa 8th to 10th July, 2025">Analytica Lab Africa 8th to 10th July, 2025</option><option value="ArabLab 2023">ArabLab 2023</option><option value="Chat">Chat</option><option value="Cold Call">Cold Call</option><option value="Contact Us" selected>Contact Us</option><option value="Dealer / Distributor">Dealer / Distributor</option><option value="Email">Email</option><option value="Employee Referral">Employee Referral</option><option value="External Referral">External Referral</option><option value="Facebook">Facebook</option><option value="Internal Seminar">Internal Seminar</option><option value="Online Store">Online Store</option><option value="Partner">Partner</option><option value="Public Relations">Public Relations</option><option value="Service Visit">Service Visit</option><option value="Trade Show">Trade Show</option><option value="Twitter">Twitter</option><option value="Web Download">Web Download</option><option value="Web Research">Web Research</option></select>
+            <input type="text" id="LEADCF11" name="LEADCF11" maxlength="255" value="NA" aria-label="ProductName">
+            <input type="text" id="Fax" name="Fax" maxlength="30" value="test" aria-label="Filed">
+          </div>
+          <p class="ct-field"><label for="First_Name">First Name <span aria-hidden="true">*</span></label><input type="text" id="First_Name" name="First Name" maxlength="40" required autocomplete="given-name"></p>
+          <p class="ct-field"><label for="Last_Name">Last Name <span aria-hidden="true">*</span></label><input type="text" id="Last_Name" name="Last Name" maxlength="80" required autocomplete="family-name"></p>
+          <p class="ct-field"><label for="Company">Company <span aria-hidden="true">*</span></label><input type="text" id="Company" name="Company" maxlength="200" required autocomplete="organization"></p>
+          <p class="ct-field"><label for="Website">Designation <span aria-hidden="true">*</span></label><input type="text" id="Website" name="Website" maxlength="255" required autocomplete="organization-title"></p>
+          <p class="ct-field"><label for="Email">Email <span aria-hidden="true">*</span></label><input type="email" id="Email" name="Email" maxlength="100" required ftype="email" autocomplete="email"></p>
+          <p class="ct-field"><label for="Mobile">Phone Number <span aria-hidden="true">*</span></label><input type="tel" id="Mobile" name="Mobile" maxlength="30" required autocomplete="tel"></p>
+          <p class="ct-field ct-field--full"><label for="Designation">Product <span aria-hidden="true">*</span></label><input type="text" id="Designation" name="Designation" maxlength="100" required></p>
+          <p class="ct-field"><label for="Street">Street <span aria-hidden="true">*</span></label><input type="text" id="Street" name="Street" maxlength="250" required autocomplete="address-line1"></p>
+          <p class="ct-field"><label for="City">City <span aria-hidden="true">*</span></label><input type="text" id="City" name="City" maxlength="100" required autocomplete="address-level2"></p>
+          <p class="ct-field ct-field--full"><label for="Description">Description <span aria-hidden="true">*</span></label><textarea id="Description" name="Description" rows="4" required></textarea></p>
+          <p class="ct-field"><label for="captchaField533235000001855020">Enter the Captcha</label><input type="text" id="captchaField533235000001855020" name="enterdigest" maxlength="10" autocomplete="off" required></p>
+          <div class="ct-captcha"><img id="imgid533235000001855020" src="https://crm.zoho.in/crm/CaptchaServlet?formId=0f842e7a0d51112a3c5f5205b036bc06a7e22d88a1527d99e6ce942bcf3c0e751cbbe412c622c6afec31b28bbc67be1c&grpid=ede88db2e9f86171decb02287472d1ee284ee04426452692f96a01d72caa7e91" alt="Captcha"><button type="button" onclick="reloadImg533235000001855020()"><i class="fas fa-sync-alt" aria-hidden="true"></i> Reload</button><span id="captchaErr533235000001855020" aria-live="polite" hidden></span></div>
+          <p class="ct-agree">By submitting, you agree to our <a href="privacy-policy" target="_blank">Privacy Policy</a> and to receive product news and updates by email. To opt out, tell us in your message or unsubscribe at any time.</p>
+          <div class="ct-send"><input type="submit" id="formsubmit" class="formsubmit hm-btn hm-btn--red" value="Submit"></div>
+          <script>
 								function addAriaSelected533235000001855020(){
 									var optionElem = event.target;
 									var previousSelectedOption = optionElem.querySelector('[aria-selected=true]');
@@ -692,50 +249,37 @@ return true;
 									}
 								}
 							</script>
-							<!-- Do not remove this --- Analytics Tracking code starts -->
-							<script id = 'wf_anal' src = 'https://crm.zohopublic.in/crm/WebFormAnalyticsServeServlet?rid=367f4cf6884b379e77c11a3477663f82126ac08eda569f4a5c8e54dcaa37b2952aef10bdbe6f800c5c02ce7dede3d72cgid0cde3a7ecdde9d512401ae7cd5ea573364d86be49654688ed3d7dad382381b29gidc8c7a2abf04059ceba9dbcf9eb6aef2c2a709c8c992eced3eabec2817233bb74gid2a94d2feae5b54e816ba9587adf4c5a66fc2d45a807a37551c3303c4072834a7&tw=c6c7d65eea8b05a7e70b10d923486c5f255a81b8eec57d779d6218d8e280041f&version=v2'>
-						</script>
-						<!-- Do not remove this --- Analytics Tracking code ends. -->
-					</form>
-			<script>
-			// Quote links open this page as contactus?product=TSH12: put that in the "Product" box.
+          <script id="wf_anal" src="https://crm.zohopublic.in/crm/WebFormAnalyticsServeServlet?rid=367f4cf6884b379e77c11a3477663f82126ac08eda569f4a5c8e54dcaa37b2952aef10bdbe6f800c5c02ce7dede3d72cgid0cde3a7ecdde9d512401ae7cd5ea573364d86be49654688ed3d7dad382381b29gidc8c7a2abf04059ceba9dbcf9eb6aef2c2a709c8c992eced3eabec2817233bb74gid2a94d2feae5b54e816ba9587adf4c5a66fc2d45a807a37551c3303c4072834a7&tw=c6c7d65eea8b05a7e70b10d923486c5f255a81b8eec57d779d6218d8e280041f&version=v2"></script>
+        </form>
+        <script>
+// Quote links open this page as contactus?product=TSH12: put that in the "Product" box.
 			// In this Zoho form the box labelled Product has the id "Designation".
 			(function () {
 				var product = new URLSearchParams(location.search).get('product');
 				var box = document.getElementById('Designation');
 				if (product && box) box.defaultValue = product.trim().slice(0, box.maxLength);
 			})();
-			</script>
-					<!-- Do not remove this code. -->
-					<iframe name = 'captchaFrame' style = 'display:none;'>
-					</iframe>
-				</div>    
-     
-</div>
-  
-  
-        </div><!-- /.row -->
-      </div><!-- /.container -->
-    </section>
+        </script>
+        <iframe name="captchaFrame" title="" hidden></iframe>
+      </div>
+    </div>
+  </section>
 
+  <section class="ct-place">
+    <div class="hm-wrap">
+      <div class="ct-map">
+        <img src="<?= $img ?>home/building-wide.webp" width="2000" height="676" alt="Elite Thermal building in Market Harborough" loading="lazy">
+        <button type="button" class="hm-btn hm-btn--red" data-map="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2430.3240352004705!2d-0.9233203234686366!3d52.47326847204896!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4877710f11751c1f%3A0xe38244223a2bf188!2sElite%20Thermal%20Systems%20Ltd!5e0!3m2!1sen!2sus!4v1705992486365!5m2!1sen!2sus"><i class="fas fa-map-marker-alt" aria-hidden="true"></i>Show Map</button>
+      </div>
+    </div>
+    <script>
+    // Google Maps sets cookies, so it loads only when the visitor asks for it.
+    document.querySelector('[data-map]').onclick = function () {
+      var f = document.createElement('iframe'); f.src = this.dataset.map; f.title = 'Map'; f.referrerPolicy = 'no-referrer-when-downgrade';
+      this.parentNode.classList.add('is-open'); this.parentNode.appendChild(f); this.remove();
+    };
+    </script>
+  </section>
 
-   
- 
- 
- 
- 
- 
-
-
-
-
-
-
-
- 
-
- <!-- ========================
-      Footer
-    ========================== -->
-    
+</main>
 <?php require __DIR__ . '/includes/footer.php'; ?>
