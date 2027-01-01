@@ -28,7 +28,7 @@
                 </a>
               </div>
             </div>
-            <div class="col-sm-6 col-md-6 col-lg-4">
+            <div class="col-5 col-sm-6 col-md-6 col-lg-4">
               <div class="footer-widget-nav">
                 <h6 class="footer-widget-title" style="text-decoration:underline;">Quick Links</h6>
                 <nav>
@@ -44,7 +44,7 @@
                 </nav>
               </div> 
             </div> 
-            <div class="col-sm-6 col-md-6 col-lg-4">
+            <div class="col-7 col-sm-6 col-md-6 col-lg-4">
               <div class="footer-widget-nav">
                 <h6 class="footer-widget-title" style="text-decoration:underline;">Products</h6>
                 <nav>
@@ -94,7 +94,7 @@
                   </ul>
                 </nav>-->
                 <div class="mt-10">
-                  <span>&copy; 2026 Elite Furnaces, All Rights Reserved.</span> <!-- Designed by <a class="color-secondary" href="#">Mokshith</a> -->
+                  <span>&copy; 2027 Elite Furnaces, All Rights Reserved.</span> <!-- Designed by <a class="color-secondary" href="#">Mokshith</a> -->
                 </div>
               </div>
             </div><!-- /.col-lg-6 -->
