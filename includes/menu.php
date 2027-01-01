@@ -63,8 +63,8 @@
                             <li class="nav-item"><a class="nav-item-link" href="volatile-matter-furnace-VMF-ISO">Volatile Matter Furnace - ISO</a></li>
                             <li class="nav-item"><a class="nav-item-link" href="free-swelling-index-furnace">Free Swelling Index Furnace</a></li>
                             <li class="nav-item"><a class="nav-item-link" href="gray-king-coke-test-furnace">Gray King Coke Test Furnace</a></li>
-                            <li class="nav-item"><a class="nav-item-link" href="https://elitefurnaces.com/co2-reactivity-test-furnace">CO2 Reactivity Test Furnace</a></li>
-                            <li class="nav-item"><a class="nav-item-link" href="https://elitefurnaces.com/sulphur-chlorine-in-coal-and-coke">Sulphur &amp; Chlorine in Coal and Coke</a></li>
+                            <li class="nav-item"><a class="nav-item-link" href="co2-reactivity-test-furnace">CO2 Reactivity Test Furnace</a></li>
+                            <li class="nav-item"><a class="nav-item-link" href="sulphur-chlorine-in-coal-and-coke">Sulphur &amp; Chlorine in Coal and Coke</a></li>
                           </ul>
                           <a href="consumables-and-reference-materials"><span class="nav-title">Consumables &amp; Reference Materials</span></a>
                         </div>

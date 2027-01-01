@@ -76,8 +76,8 @@ $category = [
                 'Retort tubes'           => 'One or four',
             ],
         ],
-        ['https://elitefurnaces.com/co2-reactivity-test-furnace', '', 'CO2 Reactivity Test Furnace, CRF/CO2', 'Tests how fast calcined petroleum coke reacts with carbon dioxide, to ISO 12981-1.'],
-        ['https://elitefurnaces.com/sulphur-chlorine-in-coal-and-coke', '', 'Sulphur and Chlorine Tube Furnaces, TSH-CS', 'TSH12-CS and TSH14-CS tube furnaces for sulphur and chlorine content by high-temperature combustion.'],
+        ['co2-reactivity-test-furnace', 'assets/images/products/co2-reactivity-test-furnace.webp', 'CO2 Reactivity Test Furnace, CRF/CO2', 'Tests how fast calcined petroleum coke reacts with carbon dioxide, to ISO 12981-1.', ['Maximum temperature' => '1000&deg;C', 'Chamber' => '50 mm diameter &times; 180 mm height']],
+        ['sulphur-chlorine-in-coal-and-coke', 'assets/images/products/sulphur-chlorine-in-coal-and-coke.webp', 'Sulphur and Chlorine Tube Furnaces, TSH-CS', 'TSH12-CS and TSH14-CS tube furnaces for sulphur and chlorine content by high-temperature combustion.', ['Maximum temperature' => '1200 or 1400&deg;C', 'Heated length' => '180 or 300 mm']],
         [
             'precision-ashing-furnaces',
             'assets/images/products/ashing-furnaces.webp',

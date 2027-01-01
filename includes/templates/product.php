@@ -6,9 +6,10 @@
 //   note (html), sections [[heading, html, label in the page menu or '']],
 //   faq_heading, faqs [[question, html]], send [], related [[href, image, code, text]]
 //   marks [feature number, from 0 => [left %, top %]] (numbers those standard features on the photo)
-// Tables, note, sections, faqs, related and marks can be left out.
+//   photo (a second photo, shown beside the standard features instead of image)
+// Tables, note, sections, faqs, related, marks and photo can be left out.
 require_once __DIR__ . '/parts.php';
-$p = $product + ['tables' => [], 'note' => '', 'sections' => [], 'faqs' => [], 'faq_heading' => 'FAQs', 'related' => [], 'marks' => []];
+$p = $product + ['tables' => [], 'note' => '', 'sections' => [], 'faqs' => [], 'faq_heading' => 'FAQs', 'related' => [], 'marks' => [], 'photo' => ''];
 $page['head'] = ($page['head'] ?? '') . '<link rel="stylesheet" href="assets/css/templates.css">' . "\n";
 if ($p['faqs'] && !str_contains($page['head'], 'FAQPage')) {
     $page['head'] .= et_faq_json($p['faqs']);
@@ -98,7 +99,7 @@ foreach ($p['sections'] as $i => [$heading, $html]) {
     if ($drawing !== '') {
         et_section($heading, $html, $band, $id, 'tp-half', $drawing);
     } elseif (preg_match('~^(standard )?features$~i', $heading) && str_contains($html, '<ul>')) {
-        et_section($heading, et_features($html, $p['image'], 'Elite Thermal ' . $p['code'], $p['marks']), $band, $id);
+        et_section($heading, et_features($html, $p['photo'] ?: $p['image'], 'Elite Thermal ' . $p['code'], $p['marks']), $band, $id);
     } elseif (preg_match('~options~i', $heading)) {
         et_section($heading, et_options($html), $band, $id);
     } else {

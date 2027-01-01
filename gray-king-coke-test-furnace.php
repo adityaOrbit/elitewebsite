@@ -171,6 +171,8 @@ $product = [
         ['volatile-matter-furnace-VMF-ASTM-Series', 'assets/images/products/volatile-matter-furnace-VMF-ASTM-Series.webp', 'VMF/ASTM', 'Volatile Matter Furnace, VMF/ASTM'],
         ['volatile-matter-furnace-VMF-ISO', 'assets/images/products/volatile-matter-furnace-VMF-ISO.webp', 'VMF/ISO', 'Volatile Matter Furnace, VMF/ISO'],
         ['free-swelling-index-furnace', 'assets/images/products/free-swelling-index-furnace.webp', 'FSI', 'Free Swelling Index Furnace, FSI'],
+        ['co2-reactivity-test-furnace', 'assets/images/products/co2-reactivity-test-furnace.webp', 'CRF/CO<sub>2</sub>', 'CO<sub>2</sub> Reactivity Test Furnace'],
+        ['sulphur-chlorine-in-coal-and-coke', 'assets/images/products/sulphur-chlorine-in-coal-and-coke.webp', 'TSH12-CS and TSH14-CS', 'Sulphur &amp; Chlorine in Coal and Coke'],
     ],
 ];
 

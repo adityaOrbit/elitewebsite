@@ -121,8 +121,8 @@ $product = [
         ['free-swelling-index-furnace', 'assets/images/products/free-swelling-index-furnace.webp', 'Free swelling index furnace, FSI', ''],
         ['minimum-free-space-oven', 'assets/images/products/minimum-free-space-oven-iso.webp', 'Minimum free space oven, MFSO', ''],
         ['gray-king-coke-test-furnace', 'assets/images/products/gray-king-coke-test-furnace.webp', 'Gray King coke test furnace, GKF', ''],
-        ['https://elitefurnaces.com/co2-reactivity-test-furnace', '', 'CO2 reactivity test furnace', 'Tests how fast calcined petroleum coke reacts with carbon dioxide, to ISO 12981-1.'],
-        ['https://elitefurnaces.com/sulphur-chlorine-in-coal-and-coke', '', 'Sulphur and chlorine furnaces for coal and coke', 'TSH12-CS and TSH14-CS tube furnaces for sulphur and chlorine content by high-temperature combustion.'],
+        ['co2-reactivity-test-furnace', 'assets/images/products/co2-reactivity-test-furnace.webp', 'CO2 reactivity test furnace', 'Tests how fast calcined petroleum coke reacts with carbon dioxide, to ISO 12981-1.'],
+        ['sulphur-chlorine-in-coal-and-coke', 'assets/images/products/sulphur-chlorine-in-coal-and-coke.webp', 'Sulphur and chlorine furnaces for coal and coke', 'TSH12-CS and TSH14-CS tube furnaces for sulphur and chlorine content by high-temperature combustion.'],
         ['advanced-thermo-gravimetric-analyzers', 'assets/images/products/thermo-gravimetric-analyser.webp', 'Thermogravimetric analysers', ''],
     ],
 ];
