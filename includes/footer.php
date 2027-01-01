@@ -39,6 +39,7 @@
                    <!-- <li><a href="downloads">Downloads</a></li> -->
                     <li><a href="events">Events</a></li>
                      <li><a href="privacy-policy">Privacy Policy</a></li>
+                     <li><a href="terms-of-use">Terms of Use</a></li>
                     <li><a href="contactus">Contact Us</a></li>
                   </ul>
                 </nav>
