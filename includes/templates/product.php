@@ -113,7 +113,14 @@ $tint = (bool) $p['tables'];
 foreach ($p['sections'] as $i => [$heading, $html]) {
     $id = "section-$i";
     if (et_is_custom($heading, $html)) {
-        et_custom($heading, $html, implode(' ', $p['crumbs']) . ' ' . $p['h1'], $id);
+        $drawing = ca_drawing((string) array_key_last($p['crumbs']));
+        $drawing = str_contains($p['h1'], 'Vertical') ? str_replace('tube-horizontal', 'tube-vertical', $drawing) : $drawing; ?>
+    <div class="hm ca pp-custom" id="<?= $id ?>">
+      <div class="container">
+<?php ca_navy($heading, $html, $drawing, et_quote_url($p['code']), 'Request a quote'); ?>
+      </div>
+    </div>
+<?php
         $tint = false;
         continue;
     }
@@ -157,7 +164,9 @@ echo $slides ? str_replace('class="tp-slides"', 'class="tp-slides tp-slides--rel
       </div>
     </section>
 <?php endif; ?>
-<?php et_close('Not sure the ' . $p['code'] . (preg_match('/ and |Ovens$/', $p['code']) ? ' are' : ' is') . ' right for you?', $p['code'], $p['send']); ?>
+<div class="hm ca" id="order">
+<?php ca_close('Not sure the ' . $p['code'] . (preg_match('/ and |Ovens$/', $p['code']) ? ' are' : ' is') . ' right for you?', 'Tell us what you need to heat or test, the temperature and the size. Elite Thermal will recommend a standard model or a custom build.', et_quote_url($p['code']), 'Request a quote'); ?>
+</div>
 <script>
 (function () { // no button when the whole intro already shows
   const text = document.getElementById('intro-text'), more = document.querySelector('.pp .ca-more'), first = text.querySelector('p');
@@ -169,7 +178,7 @@ document.querySelector('.pp .ca-more')?.addEventListener('click', function () {
   this.setAttribute('aria-expanded', open);
   this.textContent = open ? 'Read less' : 'Read more';
 });
-// Phones: an arrow at the edge of a size table while there are more columns to swipe to.
+// Phones and tablets: an arrow at the edge of a size table while there are more columns to swipe to.
 document.querySelectorAll('#models .et-models').forEach(function (table) {
   const box = document.createElement('div');
   box.className = 'pp-swipe';
@@ -178,7 +187,9 @@ document.querySelectorAll('#models .et-models').forEach(function (table) {
   function more() { box.style.setProperty('--head', table.querySelector('thead').offsetHeight + 1 + 'px'); box.classList.toggle('has-more', table.scrollWidth - table.clientWidth - table.scrollLeft > 8); }
   more();
   table.addEventListener('scroll', more, { passive: true });
-  new ResizeObserver(more).observe(table);
+  const size = new ResizeObserver(more);
+  size.observe(table);
+  size.observe(table.firstElementChild);
 });
 </script>
 </main>

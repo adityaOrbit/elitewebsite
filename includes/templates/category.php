@@ -172,17 +172,7 @@ if ($c['faqs']): ?>
 <?php endif; ?>
   </div>
 
-  <section class="hm-close">
-    <img src="<?= $img ?>home/building.webp" alt="" loading="lazy">
-    <div class="hm-wrap">
-      <h2>Tell us what you need to heat or test, the temperature and the size.</h2>
-      <p>Elite Thermal will recommend a standard model or a custom build.</p>
-      <div class="hm-actions">
-        <a class="hm-btn hm-btn--red" href="<?= $page['quote_url'] ?>">Request a Free Consultation</a>
-        <a class="hm-btn hm-btn--white" href="tel:+441858469834">Call us</a>
-      </div>
-    </div>
-  </section>
+<?php ca_close('Tell us what you need to heat or test, the temperature and the size.', 'Elite Thermal will recommend a standard model or a custom build.', $page['quote_url']); ?>
 
 </main>
 <script>

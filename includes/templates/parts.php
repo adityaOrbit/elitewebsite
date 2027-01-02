@@ -274,34 +274,6 @@ function et_panel(string $product, array $send): void
           </aside>
 <?php }
 
-// The same last section on every page: only the question and the name in it change.
-// Product pages also list what to tell us; category pages have that in the quote box.
-function et_close(string $heading, string $product, array $send = []): void
-{ ?>
-    <section class="tp-close<?= $send ? '' : ' tp-close--plain' ?>" id="order">
-      <div class="container">
-        <div>
-          <h2><?= $heading ?></h2>
-          <p>Tell us what you need to heat or test, the temperature and the size. Elite Thermal will recommend a standard model or a custom build.</p>
-        </div>
-<?php if ($send): ?>
-        <div class="tp-close__send">
-          <p>Tell us:</p>
-          <ul>
-<?php foreach ($send as $item): ?>
-            <li><?= $item ?></li>
-<?php endforeach; ?>
-          </ul>
-        </div>
-<?php endif; ?>
-        <div class="et-actions">
-          <a class="et-btn" href="<?= et_quote_url($product) ?>">Request a quote</a>
-          <a class="et-btn et-btn--line" href="tel:+441858469834">Call us</a>
-        </div>
-      </div>
-    </section>
-<?php }
-
 // ---- Page sections -------------------------------------------------------
 // The page files hold the approved wording. These functions only lay it out:
 // they never add, drop or reword text. Drawings and photos have alt text only.
@@ -471,36 +443,6 @@ function et_faq_section(string $heading, array $faqs, bool $tint): void
     </section>
 <?php }
 
-// The blue band about furnaces built to order, with photos of earlier builds.
-function et_custom(string $heading, string $html, string $about, string $id = ''): void
-{ ?>
-    <section class="tp-custom"<?= $id === '' ? '' : " id=\"$id\"" ?>>
-      <div class="container">
-        <div>
-          <h2><?= $heading ?></h2>
-          <?= $html ?>
-
-        </div>
-<?php et_builds($about); ?>
-      </div>
-    </section>
-<?php }
-
-// Which kind of furnace the page is about, for the photos of earlier custom builds.
-function et_builds(string $about): void
-{
-    [$href, $photos] = match (true) {
-        (bool) preg_match('~oven|incubator~i', $about) => ['precision-custom-ovens', ['4000-c-capacity-730-litres' => 'Custom oven with a large front-opening chamber', 'custom-ovens' => 'Custom oven with a rotating fixture', '500degc-capacity-610-litres' => 'Set of custom ovens built for production']],
-        (bool) preg_match('~tube~i', $about) => ['precision-custom-tube-furnaces', ['rotary-reactor-furnaces' => 'Rotary reactor furnace', 'twin-tube-furnace' => 'Twin tube furnace', 'tube-furnaces-with-lift-lower-system' => 'Tube furnace with lift/lower system']],
-        default => ['custom-chamber-furnaces', ['elevator-hearth-furnaces' => 'Elevator hearth furnace', 'multi-chamber-gradient-furnace' => 'Multi-chamber gradient furnace', 'retort-furnaces' => 'Retort furnace']],
-    }; ?>
-        <div class="tp-builds">
-<?php foreach ($photos as $image => $alt): ?>
-          <a href="<?= $href ?>"><?= et_cutout($image, $alt) ?></a>
-<?php endforeach; ?>
-        </div>
-<?php }
-
 // Photos that go with a subject, two side by side: heading pattern => [photo => alt].
 function et_photos(string $heading, string $name): string
 {
@@ -663,15 +605,31 @@ function ca_content(string $html, string $quote): string
 }
 
 // The blue card with a drawing.
-function ca_navy(string $heading, string $html, string $drawing, string $quote): void
+function ca_navy(string $heading, string $html, string $drawing, string $quote, string $ask = 'Request a Free Consultation'): void
 { ?>
       <section class="ca-navy">
         <div class="ca-navy__text">
           <h2><?= str_replace('Thermogravimetric', 'Thermogravi&shy;metric', $heading) ?></h2>
           <?= ca_content(preg_replace('~\s*<p><a class="et-btn" href="contactus">.*?</a></p>~', '', $html), $quote) ?>
 
-          <a class="hm-btn hm-btn--red ca-ask" href="<?= $quote ?>">Request a Free Consultation</a>
+          <a class="hm-btn hm-btn--red ca-ask" href="<?= $quote ?>"><?= $ask ?></a>
         </div>
         <img src="<?= $drawing ?>" alt="" loading="lazy">
       </section>
+<?php }
+
+// The closing block with the building photo, the same on every category and product page.
+function ca_close(string $heading, string $text, string $quote, string $ask = 'Request a Free Consultation'): void
+{ ?>
+  <section class="hm-close">
+    <img src="assets/images/home/building.webp" alt="" loading="lazy">
+    <div class="hm-wrap">
+      <h2><?= $heading ?></h2>
+      <p><?= $text ?></p>
+      <div class="hm-actions">
+        <a class="hm-btn hm-btn--red" href="<?= $quote ?>"><?= $ask ?></a>
+        <a class="hm-btn hm-btn--white" href="tel:+441858469834">Call us</a>
+      </div>
+    </div>
+  </section>
 <?php }
