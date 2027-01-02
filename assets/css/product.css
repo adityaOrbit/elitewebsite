@@ -104,3 +104,18 @@ main.et.tp section.tp-night a:not(.et-btn) { color:#fff; font-weight:700; }
   .pp-custom { padding-top:36px; padding-bottom:36px; } .et.tp .pp-custom .ca-navy { padding:22px 20px 24px; } .et.tp .pp-custom .ca-navy h2 { margin:0; }
   .et.tp .hm-close { padding:48px 0; } .et.tp .hm-close .hm-wrap { padding:0 16px; }
 }
+/* comparison tables on phones: a real table; two models fit the screen, more swipe sideways */
+@media (max-width:767px) {
+  main.et.tp .pp-swipe > .et-scroll:not(.et-models) { overflow-x:auto; margin:14px 0 18px; border:1px solid var(--line); border-radius:var(--r); background:#fff; overscroll-behavior-x:contain; }
+  main.et.tp .pp-swipe > .et-scroll:not(.et-models) table { display:table; width:100%; border-collapse:separate; border-spacing:0; }
+  main.et.tp .pp-swipe > .et-scroll:not(.et-models) thead { display:table-header-group; position:static; width:auto; height:auto; overflow:visible; clip-path:none; } main.et.tp .pp-swipe > .et-scroll:not(.et-models) tbody { display:table-row-group; }
+  main.et.tp .pp-swipe > .et-scroll:not(.et-models) tr { display:table-row; padding:0; border:0; }
+  main.et.tp .pp-swipe > .et-scroll:not(.et-models) :is(th,td) { display:table-cell !important; margin:0; padding:10px 8px; border:0; font:400 14px/1.4 Roboto,Arial,sans-serif; text-align:left; vertical-align:top; overflow-wrap:break-word; } main.et.tp .pp-swipe > .et-scroll:not(.et-models) td::before { display:none; }
+  main.et.tp .pp-swipe > .et-scroll:not(.et-models) thead th { background:var(--navy); color:#fff; font-size:13px; font-weight:700; vertical-align:bottom; }
+  main.et.tp .pp-swipe > .et-scroll:not(.et-models) tbody th { width:34%; background:#fff; color:var(--navy); font-weight:700; } main.et.tp .pp-swipe > .et-scroll:not(.et-models) tbody tr:nth-child(even) > * { background:var(--tint); }
+  main.et.tp .pp-swipe > .et-scroll:not(.et-models) :is(th,td):first-child { position:sticky; left:-1px; z-index:1; padding-left:14px; }
+  main.et.tp .pp-swipe > .et-scroll:not(.et-models):has(th:nth-child(4)) :is(th,td) { min-width:128px; } main.et.tp .pp-swipe > .et-scroll:not(.et-models):has(th:nth-child(4)) :is(th,td):first-child { min-width:116px; max-width:132px; box-shadow:1px 0 0 var(--line); }
+  /* a value shared by several models stays in the part you see before swiping */
+  main.et.tp .pp-swipe > .et-scroll:not(.et-models) td[colspan="2"] { padding-right:max(8px,457px - 100vw); } main.et.tp .pp-swipe > .et-scroll:not(.et-models) td[colspan="3"] { padding-right:max(8px,585px - 100vw); }
+}
+.et.tp :is(h2,h3,th) :is(strong,b) { font-weight:inherit; }

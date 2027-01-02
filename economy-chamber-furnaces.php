@@ -38,7 +38,6 @@ $product = [
             ['Weight', '36 kg', '41 kg'],
             ['Thermocouple', 'Type N', 'Type N'],
             ['Datasheet', '<a href="https://elitefurnaces.com/datasheets/economy-chamber-furnaces-bcf-11-5.pdf" target="_blank" rel="noopener" aria-label="BCF11/5 datasheet, PDF">PDF</a>', '<a href="https://elitefurnaces.com/datasheets/economy-chamber-furnaces-bcf11-8.pdf" target="_blank" rel="noopener" aria-label="BCF11/8 datasheet, PDF">PDF</a>'],
-            ['Quote', '<a href="contactus?product=BCF11%2F5">Get a quote</a>', '<a href="contactus?product=BCF11%2F8">Get a quote</a>'],
         ])
         . '<p>Outside sizes are indicative.</p>',
         ],

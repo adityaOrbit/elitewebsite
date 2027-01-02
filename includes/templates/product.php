@@ -178,8 +178,8 @@ document.querySelector('.pp .ca-more')?.addEventListener('click', function () {
   this.setAttribute('aria-expanded', open);
   this.textContent = open ? 'Read less' : 'Read more';
 });
-// Phones and tablets: an arrow at the edge of a size table while there are more columns to swipe to.
-document.querySelectorAll('#models .et-models').forEach(function (table) {
+// Phones and tablets: an arrow at the edge of a size or comparison table while there are more columns to swipe to.
+document.querySelectorAll('#models .et-models, .et-scroll:not(.et-models, .et-scroll--pair, .et-scroll--grid)').forEach(function (table) {
   const box = document.createElement('div');
   box.className = 'pp-swipe';
   table.before(box);

@@ -34,7 +34,6 @@ $product = [
             ['Capacities', '5, 15 and 25 litres', '5, 15 and 25 litres'],
             ['Thermocouple', 'Type R', 'Type R'],
             ['Datasheet', '&ndash;', '&ndash;'],
-            ['Quote', '<a href="contactus?product=BCFR12">Get a quote</a>', '<a href="contactus?product=BCFR13">Get a quote</a>'],
         ]),
         ],
         [

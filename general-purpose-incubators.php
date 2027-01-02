@@ -35,7 +35,6 @@ $product = [
             ['Control', 'Hydraulic thermostat; digital option', 'Hydraulic thermostat; digital option', 'Hydraulic thermostat; digital option'],
             ['Over-temperature protection', 'Thermostat with indicator; digital option', 'Thermostat with indicator; digital option', 'Thermostat with indicator; digital option'],
             ['Supply', '220/230 V single phase', '220/230 V single phase', '220/230 V single phase'],
-            ['Quote', '<a href="contactus?product=GPI-100">Get a quote</a>', '<a href="contactus?product=GPIW-100">Get a quote</a>', '<a href="contactus?product=GPIS-250">Get a quote</a>'],
         ])
         . '<p>The lowest setting depends on the room. In a 20&deg;C laboratory, the GPI-100 works from about 30&deg;C and the GPIW-100 from about 25&deg;C. None of the three has cooling, so they cannot hold a temperature below the room.</p>',
         ],

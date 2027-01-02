@@ -33,7 +33,6 @@ $product = [
             ['Control', 'Hydraulic thermostat; digital option', 'Hydraulic thermostat; digital option', 'Hydraulic thermostat; digital option'],
             ['Over-temperature protection', 'Thermostat with indicator; digital option', 'Thermostat with indicator; digital option', 'Thermostat with indicator; digital option'],
             ['Supply', '220/230 V single phase', '220/230 V single phase', '220/230 V single phase'],
-            ['Quote', '<a href="contactus?product=GPO-250">Get a quote</a>', '<a href="contactus?product=GPI-300">Get a quote</a>', '<a href="contactus?product=MEO-250">Get a quote</a>'],
         ])
         . '<p>The GPO-250 comes in sizes from 20 to 355 litres. Tell us the size of your load and we will confirm the chamber size, outside dimensions and power for the model that fits.</p>',
         ],

@@ -38,7 +38,6 @@ $product = [
             ['Supply', '230 V, 1-phase', '400 V, 3-phase'],
             ['Working angle', 'Any, from horizontal to vertical', 'Any, from horizontal to vertical'],
             ['Datasheet', '<a href="https://elitefurnaces.com/datasheets/versatile-multi-position-tube-furnace-tsu-12-38-500.pdf" target="_blank" rel="noopener" aria-label="TSU12/38/500 datasheet, PDF">PDF</a>', '<a href="https://elitefurnaces.com/datasheets/versatile-multi-position-tube-furnace-tsu-16-50-450.pdf" target="_blank" rel="noopener" aria-label="TSU16/50/450 datasheet, PDF">PDF</a>'],
-            ['Quote', '<a href="contactus?product=TSU12%2F38%2F500">Get a quote</a>', '<a href="contactus?product=TSU16%2F50%2F450">Get a quote</a>'],
         ]),
         ],
     ],
