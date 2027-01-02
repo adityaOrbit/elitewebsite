@@ -13,6 +13,7 @@ require __DIR__ . '/includes/header.php';
 
   <section class="hm-hero hm-hero--video hm-hero--page hm-hero--short">
     <img class="hm-video" src="<?= $img ?>home/custom-furnaces-centre.webp" width="1920" height="1080" alt="">
+    <?php hero_crumbs('Thank You'); ?>
     <div class="hm-wrap"><div class="hm-hero__text"><h1>Thank You</h1></div></div>
   </section>
 

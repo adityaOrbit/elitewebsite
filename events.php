@@ -114,6 +114,7 @@ require __DIR__ . '/includes/header.php';
 
   <section class="hm-hero hm-hero--video hm-hero--page hm-hero--short in-find">
     <picture><img class="hm-video" src="<?= $img ?>home/custom-furnaces-centre.webp" alt=""></picture>
+    <?php hero_crumbs('Events'); ?>
     <div class="hm-wrap">
       <div class="hm-hero__text"><h1>Events</h1></div>
     </div>

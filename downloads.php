@@ -60,6 +60,7 @@ require __DIR__ . '/includes/header.php';
 
   <section class="hm-hero hm-hero--video hm-hero--page hm-hero--short in-find in-glow">
     <picture><img class="hm-video" src="<?= $img ?>about/glow.webp" alt=""></picture>
+    <?php hero_crumbs('Downloads'); ?>
     <div class="hm-wrap">
       <div class="hm-hero__text"><h1>Downloads</h1></div>
     </div>

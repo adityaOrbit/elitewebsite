@@ -50,6 +50,7 @@ require __DIR__ . '/includes/header.php';
 
   <section class="hm-hero hm-hero--video hm-hero--page hm-hero--short pr-hero">
     <picture><img class="hm-video" src="<?= $img ?>home/custom-furnaces-centre.webp" alt=""></picture>
+    <?php hero_crumbs('Products'); ?>
     <div class="hm-wrap">
       <div class="hm-hero__text">
         <h1>Laboratory and Industrial Furnaces and Ovens</h1>

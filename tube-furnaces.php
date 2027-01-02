@@ -114,12 +114,12 @@ $category = [
             'Choose a Tube Furnace by Temperature',
             '<p>Start with the highest temperature your process needs, because it decides the heating element and the work tube. Most standard models run continuously at 50&deg;C below their maximum, so leave a margin.</p>
 <p>In the model codes, TSH and TSV are single-zone (horizontal and vertical), TMH and TMV are multi-zone, TSHH and TSVH are split, and TSHvc is vacuum. The number shows the maximum temperature: 12 means 1200&deg;C and 185 means 1850&deg;C.</p>'
-        . et_table(['Maximum temperature', 'Heating element', 'Standard models', 'Typical uses'], [
+        . et_heat(['Maximum temperature', 'Heating element', 'Standard models', 'Typical uses'], [
             ['1100 to 1300&deg;C', 'Resistance wire', 'TSH12, TSH13, TSV12, TSV13, TMH12, TMV12, TSHH11, TSHH12, TSHH13, TSVH11, TSVH12, TSVH13, TSHvc12', 'Annealing, drying, CVD in quartz tubes (within the quartz limit below)'],
             ['1400 to 1600&deg;C', 'Silicon carbide', 'TSH14 to 16, TSV14 to 16, TMH15, TMH16, TMV15, TMV16, TSHvc15', 'Sintering, calcination, technical ceramics'],
             ['1700 to 1850&deg;C', 'Molybdenum disilicide or molybdenum tungsten disilicide', 'TSH17, TSV17, TMH17, TMV17, TSVH17, TSH18, TSV18, TMH18, TMV18, TSH185', 'Advanced ceramics, high-temperature research'],
             ['1750&deg;C', 'Lanthanum chromite', 'TSV175', 'High-temperature research'],
-        ])
+        ], 0, [3, 1, 2])
         . '<p>The TSH185 is the hottest standard tube furnace in the range. Its maximum is 1850&deg;C and its continuous rating is 1800&deg;C.</p>',
         ],
         [

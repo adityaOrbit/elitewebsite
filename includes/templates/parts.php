@@ -47,6 +47,28 @@ function et_table(array $head, array $rows): string
     return $html . '</tbody></table></div>';
 }
 
+// "Pick a temperature": the same data as et_table(), one row at a time. Without the script every row shows.
+function et_heat(array $head, array $rows, int $first = 1, array $order = [2, 1, 3]): string
+{
+    $tabs = $panels = '';
+    [$a, $b, $c] = $order; // columns for: the line in large type, the line under it, the list
+    foreach ($rows as $i => $row) {
+        [$temperature, $work, $element, $links] = [$row[0], $row[$a], $row[$b], $row[$c]];
+        $on = $i === $first;
+        $name = preg_replace('~ (\(.*\))$~', ' <span>$1</span>', $temperature);
+        $list = '<p>' . $links . '</p>';
+        if (preg_match_all('~(<a [^>]*>)(.*?)</a>~', $links, $m, PREG_SET_ORDER)) {
+            $list = '<ul>' . implode('', array_map(static fn($l) => "<li>$l[1]<span>$l[2]</span><i class=\"fas fa-arrow-right\" aria-hidden=\"true\"></i></a></li>", $m)) . '</ul>';
+        }
+        $tabs .= '<button type="button" role="tab" id="heat-tab-' . $i . '" aria-controls="heat-' . $i . '" aria-selected="' . ($on ? 'true' : 'false') . '"' . ($on ? '' : ' tabindex="-1"') . '>' . $name . '</button>';
+        $panels .= '<div class="ca-heat__panel" role="tabpanel" id="heat-' . $i . '" aria-labelledby="heat-tab-' . $i . '"' . ($on ? '' : ' hidden') . '>'
+            . '<div><span class="ca-heat__label">' . $head[$a] . '</span><p class="ca-heat__work">' . $work . '</p><span class="ca-heat__label">' . $head[$b] . '</span><p>' . $element . '</p></div>'
+            . '<div><span class="ca-heat__label">' . $head[$c] . '</span>' . $list . '</div></div>';
+    }
+    return '<div class="ca-heat" style="--n:' . count($rows) . '"><div class="ca-heat__tabs" role="tablist" aria-label="' . $head[0] . '">' . $tabs . '</div>' . $panels . '</div>'
+        . '<noscript><style>.hm .ca-heat__panel[hidden]{display:grid}</style></noscript>';
+}
+
 // Phones and tablets get the trimmed, white-background version of a photo from
 // assets/images/cutouts/ (same file name) when there is one.
 function et_picture(string $src, string $alt, string $media, string $attributes = ''): string
@@ -296,7 +318,7 @@ function et_thumb(string ...$images): string
     return '<span class="tp-thumb">' . implode('', array_map('et_cutout', $images)) . '</span>';
 }
 
-// A section's paragraphs, and the rows of each of its tables, for the designs/ files.
+// A section's paragraphs, and the rows of each of its tables.
 function et_split(string $html): array
 {
     preg_match_all('~<p>(.*?)</p>~s', $html, $p);

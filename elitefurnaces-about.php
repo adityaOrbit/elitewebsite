@@ -58,6 +58,7 @@ require __DIR__ . '/includes/header.php';
 
   <section class="hm-hero hm-hero--video hm-hero--page hm-hero--glow">
     <picture><source media="(max-width:767px)" srcset="<?= $img ?>about/glow-small.webp"><img class="hm-video" src="<?= $img ?>about/glow.webp" width="2000" height="1338" alt=""></picture>
+    <?php hero_crumbs('About'); ?>
     <div class="hm-wrap">
       <div class="hm-hero__text">
         <h1>Experts in Industrial Heating</h1>

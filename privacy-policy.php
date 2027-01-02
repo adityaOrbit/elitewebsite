@@ -49,6 +49,7 @@ require __DIR__ . '/includes/header.php';
 
   <section class="hm-hero hm-hero--video hm-hero--page hm-hero--short in-lap lg-hero">
     <picture><img class="hm-video" src="assets/images/home/building-wide.webp" alt=""></picture>
+    <?php hero_crumbs('Privacy Policy'); ?>
     <div class="hm-wrap">
       <div class="hm-hero__text"><h1>Privacy Policy</h1></div>
     </div>

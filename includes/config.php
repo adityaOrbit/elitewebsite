@@ -25,3 +25,13 @@ function versioned(string $html): string
         return is_file($file) ? $m[0] . '?v=' . substr(md5_file($file), 0, 8) : $m[0];
     }, $html);
 }
+
+/** Breadcrumb at the top left of a photo banner. $parents is [address => name] for pages between Home and this one. */
+function hero_crumbs(string $current, array $parents = []): void
+{
+    echo '<nav class="hm-wrap hm-trail" aria-label="Breadcrumb"><ol class="hm-crumbs">';
+    foreach (['./' => 'Home'] + $parents as $href => $name) {
+        echo "<li><a href=\"$href\">$name</a></li>";
+    }
+    echo "<li aria-current=\"page\">$current</li></ol></nav>";
+}

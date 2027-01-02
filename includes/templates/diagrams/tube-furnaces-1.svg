@@ -1,0 +1,12 @@
+<svg viewBox="0 0 640 410" role="img" aria-label="Cross-section of a tube furnace: a work tube runs through the centre, with heating elements and insulation around it. The sample sits in the uniform zone in the middle of the tube.">
+          <defs><radialGradient id="hot" cx=".5" cy=".5" r=".6"><stop offset="0" stop-color="#ffd9a0"/><stop offset=".35" stop-color="#ff8a2b"/><stop offset="1" stop-color="#8e1420"/></radialGradient></defs>
+          <rect x="100" y="86" width="440" height="228" rx="8" fill="#26345a" stroke="#4d5f8d" stroke-width="2"/>
+          <rect x="128" y="128" width="384" height="144" rx="4" fill="url(#hot)"/>
+          <rect x="36" y="170" width="568" height="60" fill="#fff3df" fill-opacity=".28" stroke="#fff3df" stroke-width="3"/>
+          <circle cx="152" cy="142" r="9" fill="#fff3df"/><circle cx="152" cy="258" r="9" fill="#fff3df"/><circle cx="200" cy="142" r="9" fill="#fff3df"/><circle cx="200" cy="258" r="9" fill="#fff3df"/><circle cx="248" cy="142" r="9" fill="#fff3df"/><circle cx="248" cy="258" r="9" fill="#fff3df"/><circle cx="296" cy="142" r="9" fill="#fff3df"/><circle cx="296" cy="258" r="9" fill="#fff3df"/><circle cx="344" cy="142" r="9" fill="#fff3df"/><circle cx="344" cy="258" r="9" fill="#fff3df"/><circle cx="392" cy="142" r="9" fill="#fff3df"/><circle cx="392" cy="258" r="9" fill="#fff3df"/><circle cx="440" cy="142" r="9" fill="#fff3df"/><circle cx="440" cy="258" r="9" fill="#fff3df"/><circle cx="488" cy="142" r="9" fill="#fff3df"/><circle cx="488" cy="258" r="9" fill="#fff3df"/>
+          <path d="M284 206h72l-9 17h-54z" fill="#101a33"/><path d="M292 206q28-17 56 0z" fill="#101a33"/>
+          <path d="M224 170v184M416 170v184" stroke="#fff" stroke-width="2" stroke-dasharray="6 6"/>
+          <path d="M464 52v112" stroke="#101a33" stroke-width="8"/><path d="M464 52v112" stroke="#fff" stroke-width="4"/>
+          <path d="M200 52v80M116 296v48M572 232v112" stroke="#b9c4dc" stroke-width="2"/>
+          <g fill="#fff" font-size="21" font-weight="600" text-anchor="middle"><text x="200" y="40">Heating elements</text><text x="464" y="40">Thermocouple</text><text x="100" y="370">Insulation</text><text x="320" y="352">Sample in the</text><text x="320" y="378">uniform zone</text><text x="556" y="370">Work tube</text></g>
+        </svg>

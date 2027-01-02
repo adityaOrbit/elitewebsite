@@ -60,3 +60,10 @@
   .ct-place { padding:32px 0 44px; } .ct-map { height:250px; } .ct-map img { height:100%; object-fit:cover; object-position:78% 50%; } .ct-map.is-open { height:340px; } .ct-map .hm-btn { bottom:18px; white-space:nowrap; }
 }
 @media (max-width:767px) { .ct-thanks { margin-bottom:44px; padding:34px 22px; } .hm .ct-thanks p { font-size:16px; } }
+
+/* Breadcrumb at the top left of the photo banner */
+.hm-hero .hm-trail { position:absolute; z-index:3; top:24px; right:0; left:0; }
+.hm .hm-crumbs { display:flex; flex-wrap:wrap; margin:0; padding:0; list-style:none; color:#fff; font-size:15px; line-height:1.5; }
+.hm-crumbs li + li::before { content:"/"; margin:0 9px; opacity:.7; } .hm .hm-crumbs a { color:#fff; font-weight:700; } .hm .hm-crumbs a:hover { color:#c9dafb; }
+.hm-hero--page { padding-top:64px; }
+@media (max-width:767px) { .hm-hero .hm-trail { top:16px; } .hm .hm-crumbs { font-size:14px; } .hm-hero--page { padding-top:56px; } }

@@ -59,8 +59,8 @@ $category = [
     'sections'      => [
         [
             'Choose a Chamber Furnace by Temperature',
-            '<p>Maximum temperature decides the heating element, the insulation and the model range, so it is the first figure to fix when choosing a chamber furnace. This table matches each temperature band to its heating element, typical work and Elite Thermal chamber furnace range.</p>'
-        . et_table(['Maximum temperature', 'Heating element', 'Typical work', 'Elite Thermal range'], [
+            '<p>Maximum temperature decides the heating element, the insulation and the model range, so it is the first figure to fix when choosing a chamber furnace. The card below matches each temperature band to its heating element, typical work and Elite Thermal chamber furnace range.</p>'
+        . et_heat(['Maximum temperature', 'Heating element', 'Typical work', 'Elite Thermal range'], [
             ['Up to 750&deg;C', 'Mineral-insulated (MI) sheathed elements, with fan air circulation', 'Annealing, stress relieving, tempering, normalising', '<a href="air-re-circulating-furnace-750-c-maximum">Air recirculating furnaces (BAF7)</a>'],
             ['1100&ndash;1300&deg;C', 'Resistance wire; slab-embedded elements on the BSF12', 'Ashing, annealing, general heat treatment, sample preparation', '<a href="economy-chamber-furnaces">Economy (BCF11)</a>, <a href="general-purpose-chamber-furnaces-bcf">general purpose chamber furnaces (BCF12, BCF13)</a>, <a href="rapid-heating-chamber-furnaces">rapid heating chamber furnaces (BCFR12, BCFR13)</a>, <a href="top-loading-chamber-furnaces">top loading (TLCF12)</a>, <a href="chamber-furnaces-with-embedded-slab-heating-elements">slab element (BSF12)</a>'],
             ['1200&ndash;1700&deg;C (light industrial batches)', 'Coiled wire (BIF12); silicon carbide (BIF14, BIF15); molybdenum disilicide (BIF17)', 'Production batches, stress relieving, annealing, sintering of engineering ceramics', '<a href="light-industrial-chamber-furnaces">Light industrial BIF12</a>, <a href="light-industrial-chamber-furnaces-bif14-and-bif15">BIF14 and BIF15</a>, <a href="light-industrial-chamber-furnaces-bif17">BIF17</a>'],

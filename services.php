@@ -59,6 +59,7 @@ require __DIR__ . '/includes/header.php';
 
   <section class="hm-hero hm-hero--video hm-hero--page hm-hero--short in-person in-lap">
     <picture><img class="hm-video" src="<?= $img ?>service-banner.jpg" alt=""></picture>
+    <?php hero_crumbs('Services'); ?>
     <div class="hm-wrap">
       <div class="hm-hero__text"><h1>Services</h1></div>
     </div>
