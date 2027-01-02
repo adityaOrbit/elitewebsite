@@ -40,26 +40,7 @@ require __DIR__ . '/../header.php';
 $img = 'assets/images/';
 $slug = page_slug();
 $banner = $img . "banners/$slug.webp";
-$drawing = $img . 'drawings/' . match ($slug) {
-    'advanced-ash-fusion-testing' => 'ash-fusion',
-    'advanced-coal-coke-testing-equipment', 'muffle-furnaces', 'precision-ashing-furnaces' => 'bench',
-    'advanced-thermal-analyzers', 'advanced-thermo-gravimetric-analyzers' => 'tga',
-    'fire-assay-furnaces' => 'fire-assay',
-    'industrial-heating-ovens', 'precision-custom-ovens' => 'oven',
-    'advanced-multi-zone-tube-furnaces' => 'tube-three-zone',
-    'advanced-vacuum-tube-furnaces' => 'tube-vacuum',
-    'high-performance-split-tube-furnaces' => 'tube-split',
-    'vertical-tube-furnaces' => 'tube-vertical',
-    'tube-furnaces', 'horizontal-tube-furnaces', 'precision-single-zone-tube-furnaces', 'precision-custom-tube-furnaces' => 'tube-horizontal',
-    'high-quality-ceramics-accessories', 'chamber-furnaces-options-and-accessories', 'tube-furnaces-options-and-accessories', 'consumables-and-reference-materials', 'sylab-products' => 'ceramics',
-    default => 'chamber',
-} . '.svg';
-
-function ca_photo(string $src): string
-{
-    $cutout = ET_CUT . basename($src);
-    return is_file(__DIR__ . "/../../$cutout") ? $cutout : $src;
-}
+$drawing = ca_drawing($slug);
 
 // Two cards in a row. A card without an address is something built before, with a link to ask about it.
 function ca_cards(array $cards): void
@@ -97,29 +78,6 @@ function ca_cards(array $cards): void
       </div>
 <?php }
 
-// Lays out a section's own wording: lists with bold labels become a grid, lists of links a moving row of photos.
-function ca_content(string $html, string $quote): string
-{
-    $html = preg_replace('~<a class="et-btn" href="contactus">.*?</a>~', "<a class=\"hm-btn hm-btn--red ca-ask\" href=\"$quote\">Request a Free Consultation</a>", $html);
-    $html = str_replace('class="et-btn"', 'class="hm-btn hm-btn--white"', $html);
-    $html = preg_replace_callback('~<ul>(.*?)</ul>~s', static fn($m) =>
-        substr_count($m[1], '<li>') > 1 && substr_count($m[1], '<li>') === preg_match_all('~<li>\s*<strong>~', $m[1]) ? "<ul class=\"ca-points\">$m[1]</ul>" : $m[0], $html);
-    return preg_replace_callback('~<ul>((?:\s*<li><a href="[^"]+">[^<]+</a>[^<:]*:[^<]*</li>){4,}\s*)</ul>~', static fn($m) => et_slides($m[1]), $html);
-}
-
-// The blue card with a drawing.
-function ca_navy(string $heading, string $html, string $drawing, string $quote): void
-{ ?>
-      <section class="ca-navy">
-        <div class="ca-navy__text">
-          <h2><?= str_replace('Thermogravimetric', 'Thermogravi&shy;metric', $heading) ?></h2>
-          <?= ca_content(preg_replace('~\s*<p><a class="et-btn" href="contactus">.*?</a></p>~', '', $html), $quote) ?>
-
-          <a class="hm-btn hm-btn--red ca-ask" href="<?= $quote ?>">Request a Free Consultation</a>
-        </div>
-        <img src="<?= $drawing ?>" alt="" loading="lazy">
-      </section>
-<?php }
 $custom = array_filter($c['sections'], static fn($s) => et_is_custom(...$s));
 $not_sure = ['Not sure which ' . ($c['close_name'] ?? $c['name']) . ' you need?', '<p>Tell us what you need to heat or test, the temperature and the size. Elite Thermal will recommend a standard model or a custom build.</p>'];
 $long = mb_strlen(et_plain($c['intro']));
